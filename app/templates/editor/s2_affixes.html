@@ -1,0 +1,40 @@
+{% with current = "affixes" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+<button hidden data-esc-back
+        hx-post="/editor/{{ slot.slot_id }}/step/{{ 'sum' if edit_position is not none else 'kind' }}"
+        hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'></button>
+
+{% set chosen = sel.affixes if sel and sel.kind == "crafted" else [] %}
+
+{% if edit_position is not none and edit_position < (chosen | length) %}
+  <h3 style="margin-top:0">Replace “{{ affixes[chosen[edit_position]].name }}”</h3>
+{% else %}
+  <h3 style="margin-top:0">Pick affix {{ (chosen | length) + 1 if (chosen | length) < 4 else 4 }} of 4</h3>
+{% endif %}
+
+<div class="chips">
+  {% for a in chosen %}
+  <span class="chip">{{ affixes[a].text or affixes[a].name }}
+    <button title="Remove" hx-post="/editor/{{ slot.slot_id }}/remove-affix"
+            hx-target="#se-body" hx-vals='js:{b: serializeBuild(), position: {{ loop.index0 }}}'>✕</button>
+  </span>
+  {% endfor %}
+</div>
+
+<div class="search-row">
+  <input type="search" placeholder="Search {{ pool.rollable | length }} affixes…" aria-label="Search affixes">
+</div>
+
+<div class="pick-list">
+  {% for aid in pool.rollable if aid not in chosen %}
+  {% set a = affixes[aid] %}
+  <button class="pick-row" data-search="{{ (a.text or a.name) | lower }}"
+          hx-post="/editor/{{ slot.slot_id }}/set-affix" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild(), affix_id: "{{ aid }}"{% if edit_position is not none %}, position: {{ edit_position }}{% endif %}}'>
+    <span>{{ a.text or a.name }}</span>
+  </button>
+  {% endfor %}
+</div>
+<p class="empty-state" hidden>No affixes match.</p>
+
+{% include "editor/_footer.html" %}

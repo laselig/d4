@@ -1,0 +1,25 @@
+{% with current = "temper2" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+<button hidden data-esc-back hx-post="/editor/{{ slot.slot_id }}/step/temper"
+        hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'></button>
+
+<h3 style="margin-top:0">{{ cat.name }} <span style="color:var(--muted);font-size:.8rem">({{ cat.category }})</span></h3>
+
+{% if cat.affixes | length > 8 %}
+<div class="search-row">
+  <input type="search" placeholder="Search temper affixes…" aria-label="Search temper affixes">
+</div>
+{% endif %}
+
+<div class="pick-list">
+  {% for a in cat.affixes %}
+  <button class="pick-row" data-search="{{ a.text | lower }}"
+          hx-post="/editor/{{ slot.slot_id }}/set-temper" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild(), cat_id: "{{ cat_id }}", affix_id: "{{ a.id }}"}'>
+    <span>{{ a.text }}</span>
+  </button>
+  {% endfor %}
+</div>
+<p class="empty-state" hidden>No temper affixes match.</p>
+
+{% include "editor/_footer.html" %}

@@ -1,0 +1,29 @@
+{% with current = "uniques" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+<button hidden data-esc-back hx-post="/editor/{{ slot.slot_id }}/step/kind"
+        hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'></button>
+
+<div class="search-row">
+  <input type="search" placeholder="Search {{ pool.uniques | length }} uniques for {{ slot.label }}…" aria-label="Search uniques">
+</div>
+
+<div class="card-grid">
+  {% for uid in pool.uniques %}
+  {% set u = uniques[uid] %}
+  <button class="pick-card {{ 'is-mythic' if u.rarity == 'mythic' }}"
+          data-search="{{ (u.name ~ ' ' ~ (u.power_text or '')) | lower }}"
+          hx-post="/editor/{{ slot.slot_id }}/set-unique" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild(), unique_id: "{{ uid }}"}'>
+    <img src="{{ u.icon_url or '/static/placeholder.svg' }}" alt="" loading="lazy"
+         width="40" height="60" onerror="this.src='/static/placeholder.svg'">
+    <span>
+      <span class="pc-name">{{ u.name }}</span>
+      {% if u.rarity == "mythic" %}<span class="badge mythic-badge">MYTHIC</span>{% endif %}
+      <span class="pc-text">{{ u.power_text | truncate(110) }}</span>
+    </span>
+  </button>
+  {% endfor %}
+</div>
+<p class="empty-state" hidden>No uniques match.</p>
+
+{% include "editor/_footer.html" %}

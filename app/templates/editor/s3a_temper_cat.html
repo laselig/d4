@@ -1,0 +1,21 @@
+{% with current = "temper" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+<button hidden data-esc-back
+        hx-post="/editor/{{ slot.slot_id }}/step/{{ 'affixes' if sel and sel.kind == 'crafted' else 'sum' }}"
+        hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'></button>
+
+<h3 style="margin-top:0">Pick a temper manual <span style="color:var(--muted);font-size:.8rem">(the 5th affix)</span></h3>
+
+<div class="pick-list">
+  {% for tid in pool.tempers %}
+  {% set t = tempers[tid] %}
+  <button class="pick-row"
+          hx-post="/editor/{{ slot.slot_id }}/tempers/{{ tid }}" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild()}'>
+    <span>{{ t.name }}</span>
+    <span class="cat">{{ t.category }} · {{ t.affixes | length }} affix{{ 'es' if t.affixes | length != 1 }}</span>
+  </button>
+  {% endfor %}
+</div>
+
+{% include "editor/_footer.html" %}

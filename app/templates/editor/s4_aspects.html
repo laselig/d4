@@ -1,0 +1,36 @@
+{% with current = "aspect" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+<button hidden data-esc-back hx-post="/editor/{{ slot.slot_id }}/step/sum"
+        hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'></button>
+
+<div class="search-row">
+  <input type="search" placeholder="Search {{ pool.aspects | length }} aspects…" aria-label="Search aspects">
+</div>
+
+<div class="pick-list" style="margin-bottom:10px">
+  <button class="pick-row" data-search="no aspect rare item"
+          hx-post="/editor/{{ slot.slot_id }}/set-aspect" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild(), aspect_id: ""}'>
+    <span style="color:var(--muted)">No aspect (rare item)</span>
+  </button>
+</div>
+
+<div class="card-grid">
+  {% for aid in pool.aspects %}
+  {% set a = aspects[aid] %}
+  <button class="pick-card" data-search="{{ (a.name ~ ' ' ~ (a.desc or '')) | lower }}"
+          hx-post="/editor/{{ slot.slot_id }}/set-aspect" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild(), aspect_id: "{{ aid }}"}'>
+    <img src="{{ a.icon_url or '/static/placeholder.svg' }}" alt="" loading="lazy"
+         width="40" height="40" style="height:40px"
+         onerror="this.src='/static/placeholder.svg'">
+    <span>
+      <span class="pc-name">{{ a.name }}</span>
+      <span class="pc-text">{{ (a.desc or '') | truncate(110) }}</span>
+    </span>
+  </button>
+  {% endfor %}
+</div>
+<p class="empty-state" hidden>No aspects match.</p>
+
+{% include "editor/_footer.html" %}

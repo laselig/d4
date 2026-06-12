@@ -1,0 +1,77 @@
+{% with current = "sum" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+{% set vals = 'js:{b: serializeBuild()}' %}
+
+{% if not sel %}
+<p class="empty-state">Nothing here yet.</p>
+{% elif sel.kind == "unique" %}
+{% set u = uniques[sel.unique_id] %}
+<div class="sum-card {{ u.rarity }}">
+  <div class="sum-head">
+    <img src="{{ u.icon_url or '/static/placeholder.svg' }}" alt=""
+         onerror="this.src='/static/placeholder.svg'">
+    <div>
+      <div class="sum-name">{{ u.name }}</div>
+      <div class="sum-sub">{{ "Mythic Unique" if u.rarity == "mythic" else "Unique" }} {{ u.item_type }} · {{ slot.label }}</div>
+    </div>
+  </div>
+  <div class="sum-rows">
+    <button class="sum-row" hx-post="/editor/{{ slot.slot_id }}/step/kind" hx-target="#se-body" hx-vals="{{ vals }}">
+      <span class="k">Item</span><span class="v">{{ u.name }}</span><span class="edit-hint">change ›</span>
+    </button>
+    {% for line in u.forced_affixes %}
+    <button class="sum-row" disabled>
+      <span class="k">Fixed</span><span class="v">{{ line }}</span><span class="edit-hint">fixed by unique</span>
+    </button>
+    {% endfor %}
+    <button class="sum-row" {% if not pool.tempers %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/temper" hx-target="#se-body" hx-vals="{{ vals }}">
+      <span class="k">Temper</span>
+      <span class="v">{% if sel.temper %}{{ temper_text(sel.temper) }}{% else %}<span style="color:var(--muted)">— pick the 5th affix</span>{% endif %}</span>
+      <span class="edit-hint">edit ›</span>
+    </button>
+  </div>
+  {% if u.power_text %}<div class="sum-power">{{ u.power_text }}</div>{% endif %}
+</div>
+{% else %}
+<div class="sum-card">
+  <div class="sum-head">
+    <img src="{{ slot.base_icon_url or '/static/placeholder.svg' }}" alt=""
+         onerror="this.src='/static/placeholder.svg'">
+    <div>
+      <div class="sum-name">Crafted {{ slot.label }}</div>
+      <div class="sum-sub">Legendary · {{ sel.affixes | length }}/4 affixes{{ " · tempered" if sel.temper }}{{ " · aspect" if sel.aspect_id }}</div>
+    </div>
+  </div>
+  <div class="sum-rows">
+    {% for i in range(4) %}
+    <button class="sum-row"
+            hx-post="/editor/{{ slot.slot_id }}/step/affixes" hx-target="#se-body"
+            hx-vals='js:{b: serializeBuild(), edit_position: {{ i }}}'>
+      <span class="k">Affix {{ i + 1 }}</span>
+      <span class="v">{% if i < (sel.affixes | length) %}{{ affixes[sel.affixes[i]].text or affixes[sel.affixes[i]].name }}{% else %}<span style="color:var(--muted)">— empty</span>{% endif %}</span>
+      <span class="edit-hint">edit ›</span>
+    </button>
+    {% endfor %}
+    <button class="sum-row" {% if not pool.tempers %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/temper" hx-target="#se-body" hx-vals="{{ vals }}">
+      <span class="k">Temper</span>
+      <span class="v">{% if sel.temper %}{{ temper_text(sel.temper) }}{% else %}<span style="color:var(--muted)">— pick the 5th affix</span>{% endif %}</span>
+      <span class="edit-hint">edit ›</span>
+    </button>
+    <button class="sum-row" {% if not pool.aspects %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/aspect" hx-target="#se-body" hx-vals="{{ vals }}">
+      <span class="k">Aspect</span>
+      <span class="v">{% if sel.aspect_id %}{{ aspects[sel.aspect_id].name }}{% else %}<span style="color:var(--muted)">— none (rare item)</span>{% endif %}</span>
+      <span class="edit-hint">edit ›</span>
+    </button>
+  </div>
+  {% if sel.aspect_id and aspects[sel.aspect_id].desc %}
+  <div class="sum-power">{{ aspects[sel.aspect_id].desc }}</div>
+  {% endif %}
+</div>
+{% endif %}
+
+{% if notice %}<p class="sum-banner">{{ notice }}</p>{% endif %}
+
+{% include "editor/_footer.html" %}

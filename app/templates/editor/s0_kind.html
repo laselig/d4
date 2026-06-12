@@ -1,0 +1,31 @@
+{% with current = "kind" %}{% include "editor/_stepper.html" %}{% endwith %}
+
+{% set mythic_count = namespace(n=0) %}
+{% for u in pool.uniques %}{% if uniques[u].rarity == "mythic" %}{% set mythic_count.n = mythic_count.n + 1 %}{% endif %}{% endfor %}
+
+<div class="kind-cards">
+  <button class="kind-card crafted-card"
+          hx-post="/editor/{{ slot.slot_id }}/affixes" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild()}'>
+    {% if sel and sel.kind == "crafted" %}<span class="current-tag">Current</span>{% endif %}
+    <h3>⚒ Crafted</h3>
+    <p>Build your own legendary — choose 4 affixes, temper a 5th, and imprint a Codex aspect.</p>
+    <span class="count">{{ pool.rollable | length }} affixes · {{ pool.tempers | length }} temper manuals · {{ pool.aspects | length }} aspects</span>
+  </button>
+
+  <button class="kind-card unique-card"
+          {% if not pool.uniques %}disabled{% endif %}
+          hx-post="/editor/{{ slot.slot_id }}/uniques" hx-target="#se-body"
+          hx-vals='js:{b: serializeBuild()}'>
+    {% if sel and sel.kind == "unique" %}<span class="current-tag">Current</span>{% endif %}
+    <h3>◆ Unique / Mythic</h3>
+    <p>Affixes are fixed by the item — you still pick its temper.</p>
+    <span class="count">{{ (pool.uniques | length) - mythic_count.n }} uniques · {{ mythic_count.n }} mythics for {{ slot.label }}</span>
+  </button>
+</div>
+
+{% if sel %}
+<p class="sum-banner">This slot already has an item — picking a different kind replaces it.</p>
+{% endif %}
+
+{% include "editor/_footer.html" %}

@@ -5,7 +5,7 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import state as st
+from . import editor, state as st
 from .data import load
 
 APP_DIR = Path(__file__).parent
@@ -17,6 +17,23 @@ templates = Jinja2Templates(directory=APP_DIR / "templates")
 
 DATA = load()
 DEFAULT_CLASS = "sorcerer" if "sorcerer" in DATA.classes else sorted(DATA.classes)[0]
+
+
+def temper_text(temper: dict | None) -> str:
+    if not temper:
+        return ""
+    fam = DATA.tempers.get(temper.get("cat_id"), {})
+    for a in fam.get("affixes", []):
+        if a["id"] == temper.get("affix_id"):
+            return f"{a['text']} ({fam['name']})"
+    return fam.get("name", "")
+
+
+templates.env.globals["temper_text"] = temper_text
+
+editor.DATA = DATA
+editor.templates = templates
+app.include_router(editor.router)
 
 
 def ctx(request: Request, state: dict, **extra) -> dict:

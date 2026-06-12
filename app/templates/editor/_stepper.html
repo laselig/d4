@@ -1,0 +1,33 @@
+{% set kind = sel.kind if sel else none %}
+{% set vals = 'js:{b: serializeBuild()}' %}
+<nav class="stepper">
+  <button class="step {{ 'active' if current == 'kind' else 'done' if kind }}"
+          hx-post="/editor/{{ slot.slot_id }}/step/kind" hx-target="#se-body" hx-vals="{{ vals }}">Kind</button>
+  {% if kind == "unique" %}
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current == 'uniques' else 'done' }}"
+            hx-post="/editor/{{ slot.slot_id }}/step/uniques" hx-target="#se-body" hx-vals="{{ vals }}">Item</button>
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current in ('temper', 'temper2') else 'done' if sel.temper }}"
+            {% if not pool.tempers %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/temper" hx-target="#se-body" hx-vals="{{ vals }}">Temper</button>
+  {% elif kind == "crafted" %}
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current == 'affixes' else 'done' if sel.affixes }}"
+            hx-post="/editor/{{ slot.slot_id }}/step/affixes" hx-target="#se-body" hx-vals="{{ vals }}">Affixes ({{ sel.affixes | length }}/4)</button>
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current in ('temper', 'temper2') else 'done' if sel.temper }}"
+            {% if not pool.tempers %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/temper" hx-target="#se-body" hx-vals="{{ vals }}">Temper</button>
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current == 'aspect' else 'done' if sel.aspect_id }}"
+            {% if not pool.aspects %}disabled{% endif %}
+            hx-post="/editor/{{ slot.slot_id }}/step/aspect" hx-target="#se-body" hx-vals="{{ vals }}">Aspect</button>
+  {% endif %}
+  {% if kind %}
+    <span class="sep">▸</span>
+    <button class="step {{ 'active' if current == 'sum' }}"
+            hx-post="/editor/{{ slot.slot_id }}/step/sum" hx-target="#se-body" hx-vals="{{ vals }}">Summary</button>
+  {% endif %}
+</nav>
+{% if error %}<p class="sum-banner" role="alert">{{ error }}</p>{% endif %}

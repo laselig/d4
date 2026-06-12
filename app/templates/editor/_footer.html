@@ -1,0 +1,9 @@
+<div class="se-footer">
+  {% if sel %}
+  <button class="danger ghost" hx-post="/editor/{{ slot.slot_id }}/clear"
+          hx-target="#se-body" hx-vals='js:{b: serializeBuild()}'
+          hx-confirm="Clear {{ slot.label }}?">Clear slot</button>
+  {% else %}<span></span>{% endif %}
+  <button class="primary" type="button" onclick="closeEditor()"
+          {% if status == "EMPTY" %}disabled{% endif %}>Done</button>
+</div>
