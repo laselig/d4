@@ -132,7 +132,8 @@ def build_uniques(raw_affixes: dict) -> dict:
         if "unique" not in f.lower():
             continue
         stem = f.replace(".itm.json", "")
-        if is_junk(stem):
+        if is_junk(stem) or stem.startswith("Talisman_Charm"):
+            # charm copies of equip uniques are a seasonal mechanic — v0.1
             skipped["junk"] += 1
             continue
         it = fetch("Item", f)

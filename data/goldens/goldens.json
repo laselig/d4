@@ -1,9 +1,11 @@
 {
   "_comment": "Hand-verified game facts asserted by etl/validate.py. Positive: must hold. Negative: must NOT hold.",
+  "_mythics_note": "The Cow King's Crown appeared in web sources but does not exist in d4data at this build — data wins.",
   "mythics": [
-    "Harlequin Crest", "Andariel's Visage", "Heir of Perdition", "The Cow King's Crown",
+    "Harlequin Crest", "Andariel's Visage", "Heir of Perdition",
     "Tyrael's Might", "Shroud of False Death", "Melted Heart of Selig", "Ring of Starless Skies",
-    "Doombringer", "The Grandfather", "Shattered Vow", "Nesekem, the Herald"
+    "Doombringer", "The Grandfather", "Shattered Vow", "Nesekem, the Herald",
+    "El'Druin, Sword of Justice", "Ahavarion, Spear of Lycander"
   ],
   "pool_contains": [
     { "class": "sorcerer", "slot": "gloves", "affix": "AttackSpeed" },

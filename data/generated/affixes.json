@@ -1,0 +1,4236 @@
+{
+ "AttackSpeed": {
+  "name": "Attack Speed",
+  "text": "+X% Attack Speed",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "AttackSpeed_Basics": {
+  "name": "AttackSpeed Basics",
+  "text": "AttackSpeed Basics",
+  "template_raw": null,
+  "labels": [
+   23,
+   16
+  ],
+  "classes": null
+ },
+ "Barrier_Strength_Percent": {
+  "name": "Barrier Generation",
+  "text": "+X% Barrier Generation",
+  "template_raw": null,
+  "labels": [
+   19,
+   23,
+   17,
+   16
+  ],
+  "classes": null
+ },
+ "Berserk_Damage": {
+  "name": "Damage while Berserking is Active",
+  "text": "+X% Damage while Berserking is Active",
+  "template_raw": null,
+  "labels": [
+   19,
+   16,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Berserk_Duration": {
+  "name": "Berserking Duration",
+  "text": "+X% Berserking Duration",
+  "template_raw": null,
+  "labels": [
+   26,
+   30,
+   29
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Block_Quarterstaff": {
+  "name": "Block Chance",
+  "text": "X Block Chance",
+  "template_raw": null,
+  "labels": [
+   62
+  ],
+  "classes": null
+ },
+ "BloodOrb_Damage": {
+  "name": "BloodOrb Damage",
+  "text": "BloodOrb Damage",
+  "template_raw": null,
+  "labels": [
+   23,
+   19,
+   16,
+   17
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "BloodOrb_Healing": {
+  "name": "Blood Orb Healing",
+  "text": "+X% Blood Orb Healing",
+  "template_raw": null,
+  "labels": [
+   19,
+   30,
+   29,
+   23
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "CC_Duration": {
+  "name": "Crowd Control Duration",
+  "text": "+X% Crowd Control Duration",
+  "template_raw": null,
+  "labels": [
+   26,
+   23,
+   16
+  ],
+  "classes": null
+ },
+ "CC_Duration_Freeze": {
+  "name": "CC Duration Freeze",
+  "text": "CC Duration Freeze",
+  "template_raw": null,
+  "labels": [
+   26,
+   23,
+   16
+  ],
+  "classes": [
+   "sorcerer",
+   "rogue"
+  ]
+ },
+ "CC_Duration_Reduction": {
+  "name": "Impairment Reduction",
+  "text": "X% Impairment Reduction",
+  "template_raw": null,
+  "labels": [
+   26,
+   17,
+   30
+  ],
+  "classes": null
+ },
+ "CC_Duration_Reduction_Slow": {
+  "name": "CC Duration Reduction Slow",
+  "text": "CC Duration Reduction Slow",
+  "template_raw": null,
+  "labels": [
+   26,
+   29
+  ],
+  "classes": null
+ },
+ "CDR_Imbues": {
+  "name": "CDR Imbues",
+  "text": "CDR Imbues",
+  "template_raw": null,
+  "labels": [
+   26,
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "CDR_Shouts": {
+  "name": "CDR Shouts",
+  "text": "CDR Shouts",
+  "template_raw": null,
+  "labels": [
+   26,
+   17
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "CDR_Traps": {
+  "name": "CDR Traps",
+  "text": "CDR Traps",
+  "template_raw": null,
+  "labels": [
+   26,
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "CooldownReductionCDR": {
+  "name": "Cooldown Reduction",
+  "text": "X Cooldown Reduction",
+  "template_raw": null,
+  "labels": [
+   26,
+   16,
+   23,
+   15
+  ],
+  "classes": null
+ },
+ "CoreStat_Dexterity": {
+  "name": "Dexterity",
+  "text": "X Dexterity",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   28,
+   30,
+   29,
+   23
+  ],
+  "classes": null
+ },
+ "CoreStat_DexterityPercent": {
+  "name": "Dexterity",
+  "text": "+X Dexterity",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "CoreStat_Dexterity_Weapon": {
+  "name": "Dexterity",
+  "text": "X Dexterity",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "CoreStat_Intelligence": {
+  "name": "Intelligence",
+  "text": "X Intelligence",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   28,
+   30,
+   29,
+   23
+  ],
+  "classes": null
+ },
+ "CoreStat_IntelligencePercent": {
+  "name": "Intelligence",
+  "text": "+X Intelligence",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "CoreStat_Intelligence_Weapon": {
+  "name": "Intelligence",
+  "text": "X Intelligence",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer",
+   "necromancer"
+  ]
+ },
+ "CoreStat_Strength": {
+  "name": "Strength",
+  "text": "X Strength",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   28,
+   30,
+   29,
+   23
+  ],
+  "classes": null
+ },
+ "CoreStat_StrengthPercent": {
+  "name": "Strength",
+  "text": "+X Strength",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "CoreStat_Strength_Weapon": {
+  "name": "Strength",
+  "text": "X Strength",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "CoreStat_Willpower": {
+  "name": "Willpower",
+  "text": "X Willpower",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   28,
+   30,
+   29,
+   23
+  ],
+  "classes": null
+ },
+ "CoreStat_WillpowerPercent": {
+  "name": "Willpower",
+  "text": "+X Willpower",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "CoreStat_Willpower_Weapon": {
+  "name": "Willpower",
+  "text": "X Willpower",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "CoreStats_All": {
+  "name": "All Stats",
+  "text": "X All Stats",
+  "template_raw": null,
+  "labels": [
+   29,
+   30,
+   28,
+   17,
+   16,
+   23
+  ],
+  "classes": null
+ },
+ "CoreStats_All_Weapon": {
+  "name": "All Stats",
+  "text": "X All Stats",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "CritChance": {
+  "name": "Critical Strike Chance",
+  "text": "+X% Critical Strike Chance",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "CritChanceJewelry": {
+  "name": "Critical Strike Chance",
+  "text": "+X% Critical Strike Chance",
+  "template_raw": null,
+  "labels": [
+   19,
+   23
+  ],
+  "classes": null
+ },
+ "CritChance_To_LowLife": {
+  "name": "Critical Strike Chance Against Injured Enemies",
+  "text": "+X% Critical Strike Chance Against Injured Enemies",
+  "template_raw": null,
+  "labels": [
+   28,
+   23
+  ],
+  "classes": null
+ },
+ "CritChance_To_LowLife_Jewelry": {
+  "name": "Critical Strike Chance Against Injured Enemies",
+  "text": "+X% Critical Strike Chance Against Injured Enemies",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "CritDamage": {
+  "name": "Critical Strike Damage",
+  "text": "+X% Critical Strike Damage",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9,
+   19
+  ],
+  "classes": null
+ },
+ "CritDamage_With_Bone": {
+  "name": "CritDamage With Bone",
+  "text": "CritDamage With Bone",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   28,
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "CritDamage_With_Earth": {
+  "name": "CritDamage With Earth",
+  "text": "CritDamage With Earth",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   28,
+   19
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "CritDamage_With_Imbued": {
+  "name": "Imbued Critical Strike Damage",
+  "text": "+X% Imbued Critical Strike Damage",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   28,
+   19
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "CritDamage_With_Lightning": {
+  "name": "CritDamage With Lightning",
+  "text": "CritDamage With Lightning",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   28,
+   19
+  ],
+  "classes": [
+   "sorcerer",
+   "druid"
+  ]
+ },
+ "CritDamage_With_Wolf": {
+  "name": "CritDamage With Wolf",
+  "text": "CritDamage With Wolf",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   28,
+   19
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage": {
+  "name": "Damage",
+  "text": "+X% Damage",
+  "template_raw": null,
+  "labels": [
+   26,
+   17
+  ],
+  "classes": null
+ },
+ "DamageHealthy": {
+  "name": "Damage while Healthy",
+  "text": "+X% Damage while Healthy",
+  "template_raw": null,
+  "labels": [
+   19,
+   26
+  ],
+  "classes": null
+ },
+ "DamageReduction": {
+  "name": "Damage Reduction",
+  "text": "X% Damage Reduction",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   26,
+   15
+  ],
+  "classes": null
+ },
+ "DamageReductionClose": {
+  "name": "Damage Reduction from Close Enemies",
+  "text": "X% Damage Reduction from Close Enemies",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   30,
+   15
+  ],
+  "classes": null
+ },
+ "DamageReductionDistant": {
+  "name": "Damage Reduction from Distant Enemies",
+  "text": "X% Damage Reduction from Distant Enemies",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   30,
+   15
+  ],
+  "classes": null
+ },
+ "DamageReductionInjured": {
+  "name": "Damage Reduction while Injured",
+  "text": "X% Damage Reduction while Injured",
+  "template_raw": null,
+  "labels": [
+   29,
+   26,
+   30
+  ],
+  "classes": null
+ },
+ "DamageReduction_Bleeding": {
+  "name": "DamageReduction Bleeding",
+  "text": "DamageReduction Bleeding",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   23,
+   30
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "DamageReduction_Burning": {
+  "name": "DamageReduction Burning",
+  "text": "DamageReduction Burning",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   23,
+   30
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "DamageReduction_Poisoned": {
+  "name": "DamageReduction Poisoned",
+  "text": "DamageReduction Poisoned",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   23,
+   30
+  ],
+  "classes": [
+   "druid",
+   "rogue"
+  ]
+ },
+ "DamageReduction_ShadowDoT": {
+  "name": "DamageReduction ShadowDoT",
+  "text": "DamageReduction ShadowDoT",
+  "template_raw": null,
+  "labels": [
+   17,
+   26,
+   23,
+   30
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_Category_Basics": {
+  "name": "Damage Category Basics",
+  "text": "Damage Category Basics",
+  "template_raw": null,
+  "labels": [
+   0,
+   23
+  ],
+  "classes": null
+ },
+ "Damage_Category_SorcMastery": {
+  "name": "Damage Category SorcMastery",
+  "text": "Damage Category SorcMastery",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Category_Spenders": {
+  "name": "Damage Category Spenders",
+  "text": "Damage Category Spenders",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Damage_Category_Ultimate": {
+  "name": "Damage Category Ultimate",
+  "text": "Damage Category Ultimate",
+  "template_raw": null,
+  "labels": [
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   17,
+   26
+  ],
+  "classes": null
+ },
+ "Damage_CracklingEnergy": {
+  "name": "Crackling Energy Damage",
+  "text": "+X% Crackling Energy Damage",
+  "template_raw": null,
+  "labels": [
+   30,
+   29,
+   19,
+   23
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_DoT": {
+  "name": "Damage Over Time",
+  "text": "+X% Damage Over Time",
+  "template_raw": null,
+  "labels": [
+   19,
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1
+  ],
+  "classes": null
+ },
+ "Damage_Tag_Blood": {
+  "name": "Damage Tag Blood",
+  "text": "Damage Tag Blood",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_Tag_Bone": {
+  "name": "Damage Tag Bone",
+  "text": "Damage Tag Bone",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_Tag_Brawling": {
+  "name": "Damage Tag Brawling",
+  "text": "Damage Tag Brawling",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_Tag_Companion": {
+  "name": "Damage Tag Companion",
+  "text": "Damage Tag Companion",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_Tag_Conjuration": {
+  "name": "Damage Tag Conjuration",
+  "text": "Damage Tag Conjuration",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Tag_Darkness": {
+  "name": "Damage Tag Darkness",
+  "text": "Damage Tag Darkness",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_Tag_Earth": {
+  "name": "Damage Tag Earth",
+  "text": "Damage Tag Earth",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_Tag_Frost": {
+  "name": "Damage Tag Frost",
+  "text": "Damage Tag Frost",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Tag_Imbuements": {
+  "name": "Damage Tag Imbuements",
+  "text": "Damage Tag Imbuements",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_Tag_Melee": {
+  "name": "Damage Tag Melee",
+  "text": "Damage Tag Melee",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_Tag_Pyromancy": {
+  "name": "Damage Tag Pyromancy",
+  "text": "Damage Tag Pyromancy",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Tag_Ranged": {
+  "name": "Damage Tag Ranged",
+  "text": "Damage Tag Ranged",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_Tag_Shock": {
+  "name": "Damage Tag Shock",
+  "text": "Damage Tag Shock",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Tag_Storm": {
+  "name": "Damage Tag Storm",
+  "text": "Damage Tag Storm",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_Tag_Summoning": {
+  "name": "Damage Tag Summoning",
+  "text": "Damage Tag Summoning",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_Tag_Trap": {
+  "name": "Damage Tag Trap",
+  "text": "Damage Tag Trap",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_Tag_WeaponMastery": {
+  "name": "Damage Tag WeaponMastery",
+  "text": "Damage Tag WeaponMastery",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_Tag_Werebear": {
+  "name": "Damage Tag Werebear",
+  "text": "Damage Tag Werebear",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_Tag_Werewolf": {
+  "name": "Damage Tag Werewolf",
+  "text": "Damage Tag Werewolf",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_Type_Bonus_Cold": {
+  "name": "Damage Type Bonus Cold",
+  "text": "Damage Type Bonus Cold",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "sorcerer",
+   "rogue",
+   "necromancer"
+  ]
+ },
+ "Damage_Type_Bonus_Fire": {
+  "name": "Damage Type Bonus Fire",
+  "text": "Damage Type Bonus Fire",
+  "template_raw": null,
+  "labels": [
+   19,
+   17
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Type_Bonus_Lightning": {
+  "name": "Damage Type Bonus Lightning",
+  "text": "Damage Type Bonus Lightning",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "sorcerer",
+   "druid"
+  ]
+ },
+ "Damage_Type_Bonus_NonPhysical": {
+  "name": "Non-Physical Damage",
+  "text": "+X% Non-Physical Damage",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": null
+ },
+ "Damage_Type_Bonus_Physical": {
+  "name": "Damage Type Bonus Physical",
+  "text": "Damage Type Bonus Physical",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "druid",
+   "barbarian",
+   "rogue",
+   "necromancer"
+  ]
+ },
+ "Damage_Type_Bonus_Poison": {
+  "name": "Damage Type Bonus Poison",
+  "text": "Damage Type Bonus Poison",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "druid",
+   "rogue"
+  ]
+ },
+ "Damage_Type_Bonus_Shadow": {
+  "name": "Damage Type Bonus Shadow",
+  "text": "Damage Type Bonus Shadow",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "rogue",
+   "necromancer"
+  ]
+ },
+ "Damage_Type_DoT_Bonus_Bleed": {
+  "name": "Damage Type DoT Bonus Bleed",
+  "text": "Damage Type DoT Bonus Bleed",
+  "template_raw": null,
+  "labels": [
+   26,
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_Type_DoT_Bonus_Burn": {
+  "name": "Damage Type DoT Bonus Burn",
+  "text": "Damage Type DoT Bonus Burn",
+  "template_raw": null,
+  "labels": [
+   26,
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_Type_DoT_Bonus_Shadow": {
+  "name": "Damage Type DoT Bonus Shadow",
+  "text": "Damage Type DoT Bonus Shadow",
+  "template_raw": null,
+  "labels": [
+   26,
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_WeaponSwap": {
+  "name": "Damage when Swapping Weapons",
+  "text": "+X% Damage when Swapping Weapons",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian",
+   "rogue"
+  ]
+ },
+ "Damage_Weapon_2HBludgeon": {
+  "name": "Damage Weapon 2HBludgeon",
+  "text": "Damage Weapon 2HBludgeon",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_Weapon_2HSlash": {
+  "name": "Damage Weapon 2HSlash",
+  "text": "Damage Weapon 2HSlash",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_Weapon_DualWield": {
+  "name": "Damage Weapon DualWield",
+  "text": "Damage Weapon DualWield",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian",
+   "rogue"
+  ]
+ },
+ "Damage_Weapon_Ranged": {
+  "name": "Damage Weapon Ranged",
+  "text": "Damage Weapon Ranged",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_While_Human": {
+  "name": "Damage While Human",
+  "text": "Damage While Human",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_While_Shapeshifted": {
+  "name": "Damage while Shapeshifted",
+  "text": "+X% Damage while Shapeshifted",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Damage_With_Imbued": {
+  "name": "Imbued Damage",
+  "text": "+X% Imbued Damage",
+  "template_raw": null,
+  "labels": [
+   17,
+   19
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_to_Bleeding": {
+  "name": "Damage to Bleeding",
+  "text": "Damage to Bleeding",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Damage_to_Burning": {
+  "name": "Damage to Burning",
+  "text": "Damage to Burning",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Damage_to_CCd": {
+  "name": "Damage to Crowd Controlled Enemies",
+  "text": "+X% Damage to Crowd Controlled Enemies",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Damage_to_Chilled": {
+  "name": "Damage to Chilled",
+  "text": "Damage to Chilled",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer",
+   "rogue"
+  ]
+ },
+ "Damage_to_Dazed": {
+  "name": "Damage to Dazed",
+  "text": "Damage to Dazed",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_to_Elite": {
+  "name": "Damage to Elites",
+  "text": "+X% Damage to Elites",
+  "template_raw": null,
+  "labels": [
+   0,
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "Damage_to_Far": {
+  "name": "Damage to Distant Enemies",
+  "text": "+X% Damage to Distant Enemies",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "rogue",
+   "necromancer"
+  ]
+ },
+ "Damage_to_Frozen": {
+  "name": "Damage to Frozen",
+  "text": "Damage to Frozen",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "sorcerer",
+   "rogue"
+  ]
+ },
+ "Damage_to_HighLife": {
+  "name": "Damage to HighLife",
+  "text": "Damage to HighLife",
+  "template_raw": null,
+  "labels": [
+   0,
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "Damage_to_Immobilized": {
+  "name": "Damage to Immobilized",
+  "text": "Damage to Immobilized",
+  "template_raw": null,
+  "labels": [
+   0,
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "Damage_to_Knockdown": {
+  "name": "Damage to Knockdown",
+  "text": "Damage to Knockdown",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": []
+ },
+ "Damage_to_LowLife": {
+  "name": "Damage to Injured Enemies",
+  "text": "+X% Damage to Injured Enemies",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9,
+   28
+  ],
+  "classes": null
+ },
+ "Damage_to_Near": {
+  "name": "Damage to Close Enemies",
+  "text": "+X% Damage to Close Enemies",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Damage_to_Poisoned": {
+  "name": "Damage to Poisoned",
+  "text": "Damage to Poisoned",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "druid",
+   "rogue"
+  ]
+ },
+ "Damage_to_Shadow_DoT": {
+  "name": "Damage to Shadow DoT",
+  "text": "Damage to Shadow DoT",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Damage_to_Slowed": {
+  "name": "Damage to Slowed",
+  "text": "Damage to Slowed",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Damage_to_Stunned": {
+  "name": "Damage to Stunned",
+  "text": "Damage to Stunned",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Damage_to_Trapped": {
+  "name": "Damage to Trapped",
+  "text": "Damage to Trapped",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Damage_to_Vulnerable": {
+  "name": "Vulnerable Damage",
+  "text": "+X% Vulnerable Damage",
+  "template_raw": null,
+  "labels": [
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "Dodge": {
+  "name": "Dodge Chance",
+  "text": "X% Dodge Chance",
+  "template_raw": null,
+  "labels": [
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Dodge_Additive": {
+  "name": "Dodge Chance",
+  "text": "+X% Dodge Chance",
+  "template_raw": null,
+  "labels": [
+   26,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Dodge_Gives_AttackSpeed": {
+  "name": "Dodge Gives AttackSpeed",
+  "text": "Dodge Gives AttackSpeed",
+  "template_raw": null,
+  "labels": [
+   26,
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Dodge_Gives_Damage": {
+  "name": "Dodge Gives Damage",
+  "text": "Dodge Gives Damage",
+  "template_raw": null,
+  "labels": [
+   26,
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Dodge_Melee": {
+  "name": "Dodge Chance Against Close Enemies",
+  "text": "X% Dodge Chance Against Close Enemies",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "Dodge_Ranged": {
+  "name": "Dodge Chance Against Distant Enemies",
+  "text": "X% Dodge Chance Against Distant Enemies",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": null
+ },
+ "EliteDamageReduction": {
+  "name": "Damage Reduction from Elites",
+  "text": "X% Damage Reduction from Elites",
+  "template_raw": null,
+  "labels": [
+   17,
+   16,
+   30,
+   29,
+   15
+  ],
+  "classes": null
+ },
+ "Elite_Kill_Damage": {
+  "name": "Elite Kill Damage",
+  "text": "Elite Kill Damage",
+  "template_raw": null,
+  "labels": [
+   26,
+   30
+  ],
+  "classes": null
+ },
+ "Elite_Kill_Movement_Speed": {
+  "name": "Elite Kill Movement Speed",
+  "text": "Elite Kill Movement Speed",
+  "template_raw": null,
+  "labels": [
+   29,
+   26
+  ],
+  "classes": null
+ },
+ "Execute": {
+  "name": "Lucky Hit: Up to a +X% Chance to Execute Injured Non-Elites",
+  "text": "Lucky Hit: Up to a +X% Chance to Execute Injured Non-Elites",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9
+  ],
+  "classes": null
+ },
+ "FortifyBonus": {
+  "name": "Fortify Generation",
+  "text": "+X% Fortify Generation",
+  "template_raw": null,
+  "labels": [
+   17,
+   29,
+   23,
+   19
+  ],
+  "classes": [
+   "druid",
+   "barbarian",
+   "necromancer"
+  ]
+ },
+ "GemPower1Socket": {
+  "name": "Gem Strength in this Item",
+  "text": "X% Gem Strength in this Item",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": null
+ },
+ "GemPower2Socket": {
+  "name": "Gem Strength in this Item",
+  "text": "X% Gem Strength in this Item",
+  "template_raw": null,
+  "labels": [
+   9
+  ],
+  "classes": null
+ },
+ "HealingPercent": {
+  "name": "Healing Received",
+  "text": "+X% Healing Received",
+  "template_raw": null,
+  "labels": [
+   30,
+   16,
+   26,
+   23
+  ],
+  "classes": null
+ },
+ "INHERENT_Block": {
+  "name": "Block Chance",
+  "text": "X Block Chance",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": null
+ },
+ "INHERENT_CritDamage": {
+  "name": "Critical Strike Damage",
+  "text": "+X% Critical Strike Damage",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_DamageHealthy": {
+  "name": "Damage while Healthy",
+  "text": "+X% Damage while Healthy",
+  "template_raw": null,
+  "labels": [
+   19,
+   26
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_Basic": {
+  "name": "Damage Basic",
+  "text": "Damage Basic",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_to_Elite": {
+  "name": "Damage to Elites",
+  "text": "+X% Damage to Elites",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_to_Far": {
+  "name": "Damage to Distant Enemies",
+  "text": "+X% Damage to Distant Enemies",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_to_HighLife": {
+  "name": "Damage to HighLife",
+  "text": "Damage to HighLife",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_to_LowLife": {
+  "name": "Damage to Injured Enemies",
+  "text": "+X% Damage to Injured Enemies",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Damage_to_Near": {
+  "name": "Damage to Close Enemies",
+  "text": "+X% Damage to Close Enemies",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_Luck": {
+  "name": "Lucky Hit Chance",
+  "text": "+X% Lucky Hit Chance",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "INHERENT_On_Kill_Health": {
+  "name": "Life On Kill",
+  "text": "X Life On Kill",
+  "template_raw": null,
+  "labels": [
+   16,
+   23,
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_PotionBarrier": {
+  "name": "While Injured, Your Potion Also Grants X Maximum Life as Barrier",
+  "text": "While Injured, Your Potion Also Grants X Maximum Life as Barrier",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "INHERENT_PotionGrantsMoveSpeed": {
+  "name": "While Injured, Your Potion Also Grants X Movement Speed for 2 Seconds",
+  "text": "While Injured, Your Potion Also Grants X Movement Speed for 2 Seconds",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "INHERENT_PotionGrantsResource": {
+  "name": "While Injured, Your Potion Also Restores X Resource",
+  "text": "While Injured, Your Potion Also Restores X Resource",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_ColdLightning": {
+  "name": "Resistance Dual ColdLightning",
+  "text": "Resistance Dual ColdLightning",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_ColdPoison": {
+  "name": "Resistance Dual ColdPoison",
+  "text": "Resistance Dual ColdPoison",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_ColdShadow": {
+  "name": "Resistance Dual ColdShadow",
+  "text": "Resistance Dual ColdShadow",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_FireCold": {
+  "name": "Resistance Dual FireCold",
+  "text": "Resistance Dual FireCold",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_FireLightning": {
+  "name": "Resistance Dual FireLightning",
+  "text": "Resistance Dual FireLightning",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_FirePoison": {
+  "name": "Resistance Dual FirePoison",
+  "text": "Resistance Dual FirePoison",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_FireShadow": {
+  "name": "Resistance Dual FireShadow",
+  "text": "Resistance Dual FireShadow",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_LightningPoison": {
+  "name": "Resistance Dual LightningPoison",
+  "text": "Resistance Dual LightningPoison",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_LightningShadow": {
+  "name": "Resistance Dual LightningShadow",
+  "text": "Resistance Dual LightningShadow",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Dual_PoisonShadow": {
+  "name": "Resistance Dual PoisonShadow",
+  "text": "Resistance Dual PoisonShadow",
+  "template_raw": null,
+  "labels": [
+   17,
+   30,
+   16
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_ColdLightning": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_ColdPoison": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_ColdShadow": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_FireCold": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_FireLightning": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_FirePoison": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_FireShadow": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_LightningPoison": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_LightningShadow": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Jewelry_Dual_PoisonShadow": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_All": {
+  "name": "Resistance to All Elements",
+  "text": "+X Resistance to All Elements",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_Cold": {
+  "name": "Resistance Ring Cold",
+  "text": "Resistance Ring Cold",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_Fire": {
+  "name": "Resistance Ring Fire",
+  "text": "Resistance Ring Fire",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_Lightning": {
+  "name": "Resistance Ring Lightning",
+  "text": "Resistance Ring Lightning",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_Poison": {
+  "name": "Resistance Ring Poison",
+  "text": "Resistance Ring Poison",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resistance_Ring_Shadow": {
+  "name": "Resistance Ring Shadow",
+  "text": "Resistance Ring Shadow",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "INHERENT_Resource_Cost_Reduction_Druid": {
+  "name": "Cooldown Reduction",
+  "text": "X Cooldown Reduction",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "INHERENT_Thorns": {
+  "name": "Thorns",
+  "text": "+X Thorns",
+  "template_raw": null,
+  "labels": [
+   30,
+   17
+  ],
+  "classes": null
+ },
+ "Life": {
+  "name": "Maximum Life",
+  "text": "+X Maximum Life",
+  "template_raw": null,
+  "labels": [
+   19,
+   30,
+   16,
+   15,
+   17
+  ],
+  "classes": null
+ },
+ "LifeRegen": {
+  "name": "Life per 5 Seconds",
+  "text": "+X Life per 5 Seconds",
+  "template_raw": null,
+  "labels": [
+   30,
+   16,
+   19,
+   15
+  ],
+  "classes": null
+ },
+ "Life_On_Kill": {
+  "name": "Life On Kill",
+  "text": "X Life On Kill",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": null
+ },
+ "Luck": {
+  "name": "Lucky Hit Chance",
+  "text": "+X% Lucky Hit Chance",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": null
+ },
+ "LuckJewelry": {
+  "name": "Lucky Hit Chance",
+  "text": "+X% Lucky Hit Chance",
+  "template_raw": null,
+  "labels": [
+   19,
+   23
+  ],
+  "classes": null
+ },
+ "Luck_With_Barrier": {
+  "name": "Lucky Hit Chance while You Have a Barrier",
+  "text": "+X% Lucky Hit Chance while You Have a Barrier",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "barbarian",
+   "rogue",
+   "necromancer",
+   "paladin",
+   "warlock"
+  ]
+ },
+ "Luck_With_Barrier_Jewelry": {
+  "name": "Lucky Hit Chance while You Have a Barrier",
+  "text": "+X% Lucky Hit Chance while You Have a Barrier",
+  "template_raw": null,
+  "labels": [
+   26,
+   23
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "barbarian",
+   "rogue",
+   "necromancer",
+   "paladin",
+   "warlock"
+  ]
+ },
+ "Lucky_Crit_Immobilize": {
+  "name": "Lucky Crit Immobilize",
+  "text": "Lucky Crit Immobilize",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Lucky_Crit_Slow": {
+  "name": "Lucky Crit Slow",
+  "text": "Lucky Crit Slow",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Lucky_Crit_Stun": {
+  "name": "Lucky Crit Stun",
+  "text": "Lucky Crit Stun",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Daze": {
+  "name": "Lucky Hit Daze",
+  "text": "Lucky Hit Daze",
+  "template_raw": null,
+  "labels": [
+   28,
+   0,
+   23
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Heal_Life": {
+  "name": "Lucky Hit: Up to a 15% Chance to Heal +X Life",
+  "text": "Lucky Hit: Up to a 15% Chance to Heal +X Life",
+  "template_raw": null,
+  "labels": [
+   28,
+   26,
+   19,
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9,
+   31,
+   59,
+   47,
+   61,
+   62
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Immobilize": {
+  "name": "Lucky Hit Immobilize",
+  "text": "Lucky Hit Immobilize",
+  "template_raw": null,
+  "labels": [
+   28,
+   0,
+   23
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Resource": {
+  "name": "Lucky Hit: Up to a 15% Chance to Restore +X% Primary Resource",
+  "text": "Lucky Hit: Up to a 15% Chance to Restore +X% Primary Resource",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Slow": {
+  "name": "Lucky Hit Slow",
+  "text": "Lucky Hit Slow",
+  "template_raw": null,
+  "labels": [
+   23,
+   28
+  ],
+  "classes": null
+ },
+ "Lucky_Hit_Stun": {
+  "name": "Lucky Hit Stun",
+  "text": "Lucky Hit Stun",
+  "template_raw": null,
+  "labels": [
+   28,
+   0,
+   23
+  ],
+  "classes": null
+ },
+ "Movement_Speed": {
+  "name": "Movement Speed",
+  "text": "+X% Movement Speed",
+  "template_raw": null,
+  "labels": [
+   26,
+   29
+  ],
+  "classes": null
+ },
+ "OverpowerDamage": {
+  "name": "Overpower Critical Damage",
+  "text": "+X% Overpower Critical Damage",
+  "template_raw": null,
+  "labels": [
+   1,
+   10,
+   11,
+   6,
+   3,
+   7,
+   46,
+   13,
+   2,
+   12,
+   9,
+   28
+  ],
+  "classes": null
+ },
+ "OverpowerDamage_Jewelry": {
+  "name": "Overpower Critical Damage",
+  "text": "+X% Overpower Critical Damage",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "OverpowerDamage_Weapon_2HBludgeon": {
+  "name": "Overpower Critical Damage",
+  "text": "+X% Overpower Critical Damage",
+  "template_raw": null,
+  "labels": [
+   17,
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "OverpowerDamage_With_Bear": {
+  "name": "Overpower Critical Damage",
+  "text": "+X% Overpower Critical Damage",
+  "template_raw": null,
+  "labels": [
+   17,
+   9,
+   12,
+   2,
+   13,
+   46,
+   7,
+   3,
+   6,
+   11,
+   10,
+   1,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "PetAttackSpeed_Necro": {
+  "name": "Summon Attack Speed",
+  "text": "+X% Summon Attack Speed",
+  "template_raw": null,
+  "labels": [
+   26,
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PetHealth_Necro": {
+  "name": "Maximum Summon Life",
+  "text": "X% Maximum Summon Life",
+  "template_raw": null,
+  "labels": [
+   30,
+   17,
+   23,
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PetMoveSpeed_Druid": {
+  "name": "Summon Movement Speed",
+  "text": "+X% Summon Movement Speed",
+  "template_raw": null,
+  "labels": [
+   26,
+   15
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "PetThorns_NecroArmyAll": {
+  "name": "Minions Inherit +X of Your Thorns",
+  "text": "Minions Inherit +X of Your Thorns",
+  "template_raw": null,
+  "labels": [
+   28,
+   19,
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PetThorns_NecroGolem": {
+  "name": "PetThorns NecroGolem",
+  "text": "PetThorns NecroGolem",
+  "template_raw": null,
+  "labels": [
+   30,
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PetThorns_NecroMage": {
+  "name": "PetThorns NecroMage",
+  "text": "PetThorns NecroMage",
+  "template_raw": null,
+  "labels": [
+   16,
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PetThorns_NecroWarrior": {
+  "name": "PetThorns NecroWarrior",
+  "text": "PetThorns NecroWarrior",
+  "template_raw": null,
+  "labels": [
+   28,
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "PotionCharges": {
+  "name": "+ Potion Capacity",
+  "text": "+ Potion Capacity",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "PotionDropBonus": {
+  "name": "Potion Drop Rate",
+  "text": "+X% Potion Drop Rate",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": null
+ },
+ "Resistance_Jewelry_Single_Cold": {
+  "name": "Resistance Jewelry Single Cold",
+  "text": "Resistance Jewelry Single Cold",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Resistance_Jewelry_Single_Fire": {
+  "name": "Resistance Jewelry Single Fire",
+  "text": "Resistance Jewelry Single Fire",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Resistance_Jewelry_Single_Lightning": {
+  "name": "Resistance Jewelry Single Lightning",
+  "text": "Resistance Jewelry Single Lightning",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Resistance_Jewelry_Single_Poison": {
+  "name": "Resistance Jewelry Single Poison",
+  "text": "Resistance Jewelry Single Poison",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Resistance_Jewelry_Single_Shadow": {
+  "name": "Resistance Jewelry Single Shadow",
+  "text": "Resistance Jewelry Single Shadow",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": null
+ },
+ "Resistance_Single_Fire": {
+  "name": "Resistance Single Fire",
+  "text": "Resistance Single Fire",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Resistance_Single_Frost": {
+  "name": "Resistance Single Frost",
+  "text": "Resistance Single Frost",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Resistance_Single_Lightning": {
+  "name": "Resistance Single Lightning",
+  "text": "Resistance Single Lightning",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Resistance_Single_Poison": {
+  "name": "Resistance Single Poison",
+  "text": "Resistance Single Poison",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "Resistance_Single_Shadow": {
+  "name": "Resistance Single Shadow",
+  "text": "Resistance Single Shadow",
+  "template_raw": null,
+  "labels": [
+   16,
+   17,
+   29,
+   30
+  ],
+  "classes": null
+ },
+ "ResourceGain": {
+  "name": "Resource Generation",
+  "text": "X% Resource Generation",
+  "template_raw": null,
+  "labels": [
+   23,
+   19
+  ],
+  "classes": null
+ },
+ "Resource_Cost_Reduction_Barbarian": {
+  "name": "Resource Cost Reduction Barbarian",
+  "text": "Resource Cost Reduction Barbarian",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Resource_Cost_Reduction_Barbarian_Lesser": {
+  "name": "Resource Cost Reduction Barbarian Lesser",
+  "text": "Resource Cost Reduction Barbarian Lesser",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Resource_Cost_Reduction_Druid": {
+  "name": "Resource Cost Reduction Druid",
+  "text": "Resource Cost Reduction Druid",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Resource_Cost_Reduction_Druid_Lesser": {
+  "name": "Resource Cost Reduction Druid Lesser",
+  "text": "Resource Cost Reduction Druid Lesser",
+  "template_raw": null,
+  "labels": [
+   29,
+   23
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Resource_Cost_Reduction_Necromancer": {
+  "name": "Resource Cost Reduction Necromancer",
+  "text": "Resource Cost Reduction Necromancer",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Resource_Cost_Reduction_Necromancer_Lesser": {
+  "name": "Resource Cost Reduction Necromancer Lesser",
+  "text": "Resource Cost Reduction Necromancer Lesser",
+  "template_raw": null,
+  "labels": [
+   29,
+   23
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Resource_Cost_Reduction_Rogue": {
+  "name": "Resource Cost Reduction Rogue",
+  "text": "Resource Cost Reduction Rogue",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Resource_Cost_Reduction_Rogue_Lesser": {
+  "name": "Resource Cost Reduction Rogue Lesser",
+  "text": "Resource Cost Reduction Rogue Lesser",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Resource_Cost_Reduction_Sorcerer": {
+  "name": "Resource Cost Reduction Sorcerer",
+  "text": "Resource Cost Reduction Sorcerer",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Resource_Cost_Reduction_Sorcerer_Lesser": {
+  "name": "Resource Cost Reduction Sorcerer Lesser",
+  "text": "Resource Cost Reduction Sorcerer Lesser",
+  "template_raw": null,
+  "labels": [
+   29,
+   23
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Resource_Cost_Reduction_Spiritborn": {
+  "name": "Resource Cost Reduction Spiritborn",
+  "text": "Resource Cost Reduction Spiritborn",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "spiritborn"
+  ]
+ },
+ "Resource_Cost_Reduction_Spiritborn_Lesser": {
+  "name": "Resource Cost Reduction Spiritborn Lesser",
+  "text": "Resource Cost Reduction Spiritborn Lesser",
+  "template_raw": null,
+  "labels": [
+   29,
+   23
+  ],
+  "classes": [
+   "spiritborn"
+  ]
+ },
+ "Resource_MaxEnergy": {
+  "name": "Resource MaxEnergy",
+  "text": "Resource MaxEnergy",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Resource_MaxEnergy_Jewelry": {
+  "name": "Resource MaxEnergy Jewelry",
+  "text": "Resource MaxEnergy Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Resource_MaxEssence": {
+  "name": "Resource MaxEssence",
+  "text": "Resource MaxEssence",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Resource_MaxEssence_Jewelry": {
+  "name": "Resource MaxEssence Jewelry",
+  "text": "Resource MaxEssence Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Resource_MaxFury": {
+  "name": "Resource MaxFury",
+  "text": "Resource MaxFury",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Resource_MaxFury_Jewelry": {
+  "name": "Resource MaxFury Jewelry",
+  "text": "Resource MaxFury Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Resource_MaxMana": {
+  "name": "Resource MaxMana",
+  "text": "Resource MaxMana",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Resource_MaxMana_Jewelry": {
+  "name": "Resource MaxMana Jewelry",
+  "text": "Resource MaxMana Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Resource_MaxSpirit": {
+  "name": "Resource MaxSpirit",
+  "text": "Resource MaxSpirit",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Resource_MaxSpirit_Jewelry": {
+  "name": "Resource MaxSpirit Jewelry",
+  "text": "Resource MaxSpirit Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Resource_MaxVigor": {
+  "name": "Resource MaxVigor",
+  "text": "Resource MaxVigor",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": []
+ },
+ "Resource_MaxVigor_Jewelry": {
+  "name": "Resource MaxVigor Jewelry",
+  "text": "Resource MaxVigor Jewelry",
+  "template_raw": null,
+  "labels": [
+   19
+  ],
+  "classes": []
+ },
+ "Resource_On_Kill_Energy": {
+  "name": "Resource On Kill Energy",
+  "text": "Resource On Kill Energy",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Resource_On_Kill_Essence": {
+  "name": "Resource On Kill Essence",
+  "text": "Resource On Kill Essence",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "Resource_On_Kill_Fury": {
+  "name": "Resource On Kill Fury",
+  "text": "Resource On Kill Fury",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "Resource_On_Kill_Mana": {
+  "name": "Resource On Kill Mana",
+  "text": "Resource On Kill Mana",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Resource_On_Kill_Spirit": {
+  "name": "Resource On Kill Spirit",
+  "text": "Resource On Kill Spirit",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Resource_On_Kill_Vigor": {
+  "name": "Resource On Kill Vigor",
+  "text": "Resource On Kill Vigor",
+  "template_raw": null,
+  "labels": [
+   16,
+   23
+  ],
+  "classes": []
+ },
+ "Resource_Reduction_Storm": {
+  "name": "Resource Reduction Storm",
+  "text": "Resource Reduction Storm",
+  "template_raw": null,
+  "labels": [
+   28,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "ShrineDuration": {
+  "name": "Shrine Buff Duration",
+  "text": "+X% Shrine Buff Duration",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": null
+ },
+ "ShrineDuration_Lesser": {
+  "name": "Shrine Buff Duration",
+  "text": "+X% Shrine Buff Duration",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": null
+ },
+ "SkillRankBonus_Barb_Basic_1_Slot01": {
+  "name": "to Bash",
+  "text": "+X to Bash",
+  "template_raw": null,
+  "labels": [
+   8,
+   3
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Basic_2_Slot01": {
+  "name": "to Flay",
+  "text": "+X to Flay",
+  "template_raw": null,
+  "labels": [
+   8,
+   5
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Basic_3_Slot01": {
+  "name": "to Frenzy",
+  "text": "+X to Frenzy",
+  "template_raw": null,
+  "labels": [
+   8
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Basic_4_Slot01": {
+  "name": "to Lunging Strike",
+  "text": "+X to Lunging Strike",
+  "template_raw": null,
+  "labels": [
+   8,
+   5
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Category_Brawling": {
+  "name": "SkillRankBonus Barb Category Brawling",
+  "text": "SkillRankBonus Barb Category Brawling",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Category_WeaponMastery": {
+  "name": "SkillRankBonus Barb Category WeaponMastery",
+  "text": "SkillRankBonus Barb Category WeaponMastery",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Core_1_Slot01": {
+  "name": "to Hammer of the Ancients",
+  "text": "+X to Hammer of the Ancients",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Core_2_Slot01": {
+  "name": "to Rend",
+  "text": "+X to Rend",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Core_3_Slot01": {
+  "name": "to Double Swing",
+  "text": "+X to Double Swing",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Core_4_Slot01": {
+  "name": "to Upheaval",
+  "text": "+X to Upheaval",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Core_5_Slot01": {
+  "name": "to Whirlwind",
+  "text": "+X to Whirlwind",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_ChallengingShout": {
+  "name": "to Challenging Shout",
+  "text": "+X to Challenging Shout",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_Charge": {
+  "name": "to Charge",
+  "text": "+X to Charge",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_DeathBlow": {
+  "name": "to Death Blow",
+  "text": "+X to Death Blow",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_GroundStomp": {
+  "name": "to Ground Stomp",
+  "text": "+X to Ground Stomp",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_IronSkin": {
+  "name": "to Iron Skin",
+  "text": "+X to Iron Skin",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_Kick": {
+  "name": "to Kick",
+  "text": "+X to Kick",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_Leap": {
+  "name": "to Leap",
+  "text": "+X to Leap",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_RallyingCry": {
+  "name": "to Rallying Cry",
+  "text": "+X to Rallying Cry",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_Rupture": {
+  "name": "to Rupture",
+  "text": "+X to Rupture",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_SteelGrasp": {
+  "name": "to Steel Grasp",
+  "text": "+X to Steel Grasp",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Barb_Special_WarCry": {
+  "name": "to War Cry",
+  "text": "+X to War Cry",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "barbarian"
+  ]
+ },
+ "SkillRankBonus_Druid_Category_Companion": {
+  "name": "SkillRankBonus Druid Category Companion",
+  "text": "SkillRankBonus Druid Category Companion",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Category_Wrath": {
+  "name": "SkillRankBonus Druid Category Wrath",
+  "text": "SkillRankBonus Druid Category Wrath",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Core_1": {
+  "name": "to landslide",
+  "text": "+X to landslide",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Core_2": {
+  "name": "to Pulverize",
+  "text": "+X to Pulverize",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Core_3": {
+  "name": "to Tornado",
+  "text": "+X to Tornado",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Core_4": {
+  "name": "to Lightning Storm",
+  "text": "+X to Lightning Storm",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Core_5": {
+  "name": "to Shred",
+  "text": "+X to Shred",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_BloodHowl": {
+  "name": "to Blood Howl",
+  "text": "+X to Blood Howl",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Boulder": {
+  "name": "to Boulder",
+  "text": "+X to Boulder",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_CycloneArmor": {
+  "name": "to Cyclone Armor",
+  "text": "+X to Cyclone Armor",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_DebilitatingRoar": {
+  "name": "to Debilitating Roar",
+  "text": "+X to Debilitating Roar",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_EarthenBulwark": {
+  "name": "to Earthen Bulwark",
+  "text": "+X to Earthen Bulwark",
+  "template_raw": null,
+  "labels": [
+   17
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Hurricane": {
+  "name": "to Hurricane",
+  "text": "+X to Hurricane",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Rabies": {
+  "name": "to Rabies",
+  "text": "+X to Rabies",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Ravens": {
+  "name": "to Ravens",
+  "text": "+X to Ravens",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Trample": {
+  "name": "to Trample",
+  "text": "+X to Trample",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_VineCreeper": {
+  "name": "to Poison Creeper",
+  "text": "+X to Poison Creeper",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Druid_Special_Wolves": {
+  "name": "to Wolves",
+  "text": "+X to Wolves",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "SkillRankBonus_Generic_Category_Basic": {
+  "name": "SkillRankBonus Generic Category Basic",
+  "text": "SkillRankBonus Generic Category Basic",
+  "template_raw": null,
+  "labels": [
+   8
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "barbarian",
+   "rogue",
+   "necromancer",
+   "warlock"
+  ]
+ },
+ "SkillRankBonus_Generic_Category_Core": {
+  "name": "SkillRankBonus Generic Category Core",
+  "text": "SkillRankBonus Generic Category Core",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "barbarian",
+   "rogue",
+   "necromancer",
+   "warlock"
+  ]
+ },
+ "SkillRankBonus_Generic_Category_Defensive": {
+  "name": "SkillRankBonus Generic Category Defensive",
+  "text": "SkillRankBonus Generic Category Defensive",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "sorcerer",
+   "druid",
+   "barbarian",
+   "warlock"
+  ]
+ },
+ "SkillRankBonus_Necro_Basic_BoneSplinters": {
+  "name": "to Bone Splinters",
+  "text": "+X to Bone Splinters",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Basic_Decompose": {
+  "name": "to Decompose",
+  "text": "+X to Decompose",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Basic_Hemorrhage": {
+  "name": "to Hemorrhage",
+  "text": "+X to Hemorrhage",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Basic_Reap": {
+  "name": "to Reap",
+  "text": "+X to Reap",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Category_Corpse": {
+  "name": "SkillRankBonus Necro Category Corpse",
+  "text": "SkillRankBonus Necro Category Corpse",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Category_Curse": {
+  "name": "SkillRankBonus Necro Category Curse",
+  "text": "SkillRankBonus Necro Category Curse",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Category_Macabre": {
+  "name": "SkillRankBonus Necro Category Macabre",
+  "text": "SkillRankBonus Necro Category Macabre",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Core_1": {
+  "name": "to Bone Spear",
+  "text": "+X to Bone Spear",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Core_2": {
+  "name": "to Blight",
+  "text": "+X to Blight",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Core_3": {
+  "name": "to Sever",
+  "text": "+X to Sever",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Core_5": {
+  "name": "to Blood Surge",
+  "text": "+X to Blood Surge",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Core_6": {
+  "name": "to Blood Lance",
+  "text": "+X to Blood Lance",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_BloodMist": {
+  "name": "to Blood Mist",
+  "text": "+X to Blood Mist",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_BonePrison": {
+  "name": "to Bone Prison",
+  "text": "+X to Bone Prison",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_BoneSpirit": {
+  "name": "to Bone Spirit",
+  "text": "+X to Bone Spirit",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_CorpseExplosion": {
+  "name": "to Corpse Explosion",
+  "text": "+X to Corpse Explosion",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_CorpseTendrils": {
+  "name": "to Corpse Tendrils",
+  "text": "+X to Corpse Tendrils",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_Decrepify": {
+  "name": "to Decrepify",
+  "text": "+X to Decrepify",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Necro_Special_IronMaiden": {
+  "name": "to Iron Maiden",
+  "text": "+X to Iron Maiden",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "necromancer"
+  ]
+ },
+ "SkillRankBonus_Rogue_Category_Agility": {
+  "name": "SkillRankBonus Rogue Category Agility",
+  "text": "SkillRankBonus Rogue Category Agility",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Category_Imbuements": {
+  "name": "SkillRankBonus Rogue Category Imbuements",
+  "text": "SkillRankBonus Rogue Category Imbuements",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Category_Subterfuge": {
+  "name": "SkillRankBonus Rogue Category Subterfuge",
+  "text": "SkillRankBonus Rogue Category Subterfuge",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Core_1": {
+  "name": "to Rapid Fire",
+  "text": "+X to Rapid Fire",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Core_2": {
+  "name": "to Flurry",
+  "text": "+X to Flurry",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Core_3": {
+  "name": "to Barrage",
+  "text": "+X to Barrage",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Core_4": {
+  "name": "to Twisting Blades",
+  "text": "+X to Twisting Blades",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Core_5": {
+  "name": "to Penetrating Shot",
+  "text": "+X to Penetrating Shot",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special2_PoisonImbue": {
+  "name": "to Poison Imbuement",
+  "text": "+X to Poison Imbuement",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_Caltrops": {
+  "name": "to Caltrops",
+  "text": "+X to Caltrops",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_ColdImbue": {
+  "name": "to Cold Imbuement",
+  "text": "+X to Cold Imbuement",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_Concealment": {
+  "name": "to Concealment",
+  "text": "+X to Concealment",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_DarkShroud": {
+  "name": "to Dark Shroud",
+  "text": "+X to Dark Shroud",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_Dash": {
+  "name": "to Dash",
+  "text": "+X to Dash",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_PoisonTrap": {
+  "name": "to Poison Trap",
+  "text": "+X to Poison Trap",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_ShadowImbue": {
+  "name": "to Shadow Imbuement",
+  "text": "+X to Shadow Imbuement",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_ShadowStep": {
+  "name": "to Shadow Step",
+  "text": "+X to Shadow Step",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Rogue_Special_SmokeBomb": {
+  "name": "to Smoke Grenade",
+  "text": "+X to Smoke Grenade",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "SkillRankBonus_Sorc_Category_Conjuration": {
+  "name": "SkillRankBonus Sorc Category Conjuration",
+  "text": "SkillRankBonus Sorc Category Conjuration",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Category_Mastery": {
+  "name": "SkillRankBonus Sorc Category Mastery",
+  "text": "SkillRankBonus Sorc Category Mastery",
+  "template_raw": null,
+  "labels": [
+   26
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_1_Fireball": {
+  "name": "to Fireball",
+  "text": "+X to Fireball",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_2_IceShards": {
+  "name": "to Ice Shards",
+  "text": "+X to Ice Shards",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_3_ChainLightning": {
+  "name": "to Chain Lightning",
+  "text": "+X to Chain Lightning",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_4_ChargedBolts": {
+  "name": "to Charged Bolts",
+  "text": "+X to Charged Bolts",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_5_Incinerate": {
+  "name": "to Incinerate",
+  "text": "+X to Incinerate",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Core_6_FrozenOrb": {
+  "name": "to Frozen Orb",
+  "text": "+X to Frozen Orb",
+  "template_raw": null,
+  "labels": [
+   28
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_BallLightning": {
+  "name": "to Ball Lightning",
+  "text": "+X to Ball Lightning",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_Blizzard": {
+  "name": "to Blizzard",
+  "text": "+X to Blizzard",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_Firewall": {
+  "name": "to Firewall",
+  "text": "+X to Firewall",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_FlameShield": {
+  "name": "to Flame Shield",
+  "text": "+X to Flame Shield",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_FrostNova": {
+  "name": "to Frost Nova",
+  "text": "+X to Frost Nova",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_Hydra": {
+  "name": "to Hydra",
+  "text": "+X to Hydra",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_IceArmor": {
+  "name": "to Ice Armor",
+  "text": "+X to Ice Armor",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_IceBlades": {
+  "name": "to Ice Blades",
+  "text": "+X to Ice Blades",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_LightningSpear": {
+  "name": "to Lightning Spear",
+  "text": "+X to Lightning Spear",
+  "template_raw": null,
+  "labels": [
+   16
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_Meteor": {
+  "name": "to Meteor",
+  "text": "+X to Meteor",
+  "template_raw": null,
+  "labels": [
+   30
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "SkillRankBonus_Sorc_Special_Teleport": {
+  "name": "to Teleport",
+  "text": "+X to Teleport",
+  "template_raw": null,
+  "labels": [
+   29
+  ],
+  "classes": [
+   "sorcerer"
+  ]
+ },
+ "Talisman_Charm_Affix_DamageReductionInjured": {
+  "name": "Damage Reduction while Injured",
+  "text": "X% Damage Reduction while Injured",
+  "template_raw": null,
+  "labels": [
+   71
+  ],
+  "classes": null
+ },
+ "Thorns": {
+  "name": "Thorns",
+  "text": "+X Thorns",
+  "template_raw": null,
+  "labels": [
+   30,
+   17,
+   26
+  ],
+  "classes": null
+ },
+ "Thorns_Shields": {
+  "name": "Thorns",
+  "text": "+X Thorns",
+  "template_raw": null,
+  "labels": [
+   15
+  ],
+  "classes": null
+ },
+ "Trap_Arm_Time": {
+  "name": "Traps Arm X |4Second:Seconds; Faster",
+  "text": "Traps Arm X |4Second:Seconds; Faster",
+  "template_raw": null,
+  "labels": [
+   28,
+   26
+  ],
+  "classes": [
+   "rogue"
+  ]
+ },
+ "Werebear_Armor": {
+  "name": "Total Armor while in Werebear Form",
+  "text": "+X% Total Armor while in Werebear Form",
+  "template_raw": null,
+  "labels": [
+   30,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ },
+ "Werewolf_Armor": {
+  "name": "Total Armor while in Werewolf Form",
+  "text": "+X% Total Armor while in Werewolf Form",
+  "template_raw": null,
+  "labels": [
+   29,
+   26
+  ],
+  "classes": [
+   "druid"
+  ]
+ }
+}

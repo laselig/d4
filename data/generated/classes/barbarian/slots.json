@@ -1,0 +1,117 @@
+{
+ "class": "barbarian",
+ "slots": [
+  {
+   "slot_id": "helm",
+   "label": "Helm",
+   "group": "armor",
+   "item_types": [
+    "Helm"
+   ]
+  },
+  {
+   "slot_id": "chest",
+   "label": "Chest",
+   "group": "armor",
+   "item_types": [
+    "ChestArmor"
+   ]
+  },
+  {
+   "slot_id": "gloves",
+   "label": "Gloves",
+   "group": "armor",
+   "item_types": [
+    "Gloves"
+   ]
+  },
+  {
+   "slot_id": "pants",
+   "label": "Pants",
+   "group": "armor",
+   "item_types": [
+    "Legs"
+   ]
+  },
+  {
+   "slot_id": "boots",
+   "label": "Boots",
+   "group": "armor",
+   "item_types": [
+    "Boots"
+   ]
+  },
+  {
+   "slot_id": "w_2h_slash",
+   "label": "2H Slashing",
+   "group": "weapon",
+   "item_types": [
+    "Axe2H",
+    "Sword2H",
+    "Polearm"
+   ],
+   "two_hand_types": [
+    "Axe2H",
+    "Sword2H",
+    "Polearm"
+   ]
+  },
+  {
+   "slot_id": "w_2h_blunt",
+   "label": "2H Bludgeoning",
+   "group": "weapon",
+   "item_types": [
+    "Mace2H"
+   ],
+   "two_hand_types": [
+    "Mace2H"
+   ]
+  },
+  {
+   "slot_id": "w_1h_a",
+   "label": "Dual Wield 1",
+   "group": "weapon",
+   "item_types": [
+    "Axe",
+    "Mace",
+    "Sword",
+    "Flail"
+   ]
+  },
+  {
+   "slot_id": "w_1h_b",
+   "label": "Dual Wield 2",
+   "group": "weapon",
+   "item_types": [
+    "Axe",
+    "Mace",
+    "Sword",
+    "Flail"
+   ]
+  },
+  {
+   "slot_id": "amulet",
+   "label": "Amulet",
+   "group": "jewelry",
+   "item_types": [
+    "Amulet"
+   ]
+  },
+  {
+   "slot_id": "ring1",
+   "label": "Ring 1",
+   "group": "jewelry",
+   "item_types": [
+    "Ring"
+   ]
+  },
+  {
+   "slot_id": "ring2",
+   "label": "Ring 2",
+   "group": "jewelry",
+   "item_types": [
+    "Ring"
+   ]
+  }
+ ]
+}

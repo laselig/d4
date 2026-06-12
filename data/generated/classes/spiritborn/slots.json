@@ -1,0 +1,84 @@
+{
+ "class": "spiritborn",
+ "slots": [
+  {
+   "slot_id": "helm",
+   "label": "Helm",
+   "group": "armor",
+   "item_types": [
+    "Helm"
+   ]
+  },
+  {
+   "slot_id": "chest",
+   "label": "Chest",
+   "group": "armor",
+   "item_types": [
+    "ChestArmor"
+   ]
+  },
+  {
+   "slot_id": "gloves",
+   "label": "Gloves",
+   "group": "armor",
+   "item_types": [
+    "Gloves"
+   ]
+  },
+  {
+   "slot_id": "pants",
+   "label": "Pants",
+   "group": "armor",
+   "item_types": [
+    "Legs"
+   ]
+  },
+  {
+   "slot_id": "boots",
+   "label": "Boots",
+   "group": "armor",
+   "item_types": [
+    "Boots"
+   ]
+  },
+  {
+   "slot_id": "w_main",
+   "label": "Weapon",
+   "group": "weapon",
+   "item_types": [
+    "Glaive",
+    "Polearm",
+    "Quarterstaff"
+   ],
+   "two_hand_types": [
+    "Glaive",
+    "Polearm",
+    "Quarterstaff"
+   ]
+  },
+  {
+   "slot_id": "amulet",
+   "label": "Amulet",
+   "group": "jewelry",
+   "item_types": [
+    "Amulet"
+   ]
+  },
+  {
+   "slot_id": "ring1",
+   "label": "Ring 1",
+   "group": "jewelry",
+   "item_types": [
+    "Ring"
+   ]
+  },
+  {
+   "slot_id": "ring2",
+   "label": "Ring 2",
+   "group": "jewelry",
+   "item_types": [
+    "Ring"
+   ]
+  }
+ ]
+}

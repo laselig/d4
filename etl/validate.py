@@ -56,7 +56,7 @@ def check_schemas():
 def check_cardinality():
     print("[2/3] cardinality")
     meta = read(GEN, "meta.json")["counts"]
-    bounds = {"affixes": (200, 2000), "uniques": (500, 2000), "aspects": (350, 800),
+    bounds = {"affixes": (200, 2000), "uniques": (250, 800), "aspects": (350, 800),
               "tempers": (120, 300), "mythics": (10, 40)}
     for key, (lo, hi) in bounds.items():
         if not lo <= meta.get(key, 0) <= hi:

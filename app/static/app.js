@@ -36,14 +36,17 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-/* Server-driven state patches: HX-Trigger: {"slotUpdate": {slot_id, patch, refresh}} */
+/* Server-driven state patches:
+   HX-Trigger: {"slotUpdate": {slot_id, patch, clear, close}} */
 document.addEventListener("slotUpdate", (e) => {
-  const { slot_id, patch, refresh } = e.detail;
+  const { slot_id, patch, clear, close } = e.detail;
   if (patch === null) delete buildState.slots[slot_id];
   else buildState.slots[slot_id] = patch;
+  (clear || []).forEach((id) => delete buildState.slots[id]);
   syncUrl();
   refreshTile(slot_id);
-  (refresh || []).forEach(refreshTile);
+  (clear || []).forEach(refreshTile);
+  if (close) closeEditor();
 });
 
 function refreshTile(slotId) {

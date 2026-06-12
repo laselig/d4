@@ -1,0 +1,3886 @@
+{
+ "Barb_Defensive_CDR": {
+  "name": "Barbarian Strategy",
+  "category": "Defensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Barb_GroundStomp_Tier3",
+    "text": "X% Ground Stomp Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_IronSkin_Tier3",
+    "text": "X% Iron Skin Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_ChallengingShout_Tier3",
+    "text": "X% Challenging Shout Cooldown Reduction"
+   }
+  ]
+ },
+ "Barb_Defensive_Healing": {
+  "name": "Barbarian Recovery",
+  "category": "Defensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Barb_LungingStrike_Healing_Tier3",
+    "text": "+X% Chance for Lunging Strike Projectiles to Cast Twice"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_09_RaidLeader_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_Warlord_T3_N3_InvigoratingFury_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Mobility_Simple": {
+  "name": "Barbarian Motion",
+  "category": "Mobility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Barb_Leap_Tier3",
+    "text": "X% Leap Cooldown Reduction"
+   }
+  ]
+ },
+ "Barb_Offensive_Arsenal": {
+  "name": "Arsenal Finesse (Legacy)",
+  "category": "Offensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Generic_All_Tier3",
+    "text": "+X% Damage"
+   }
+  ]
+ },
+ "Barb_Offensive_Berserking": {
+  "name": "Berserking Finesse",
+  "category": "Offensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Barb_WhileBerserking_Tier3",
+    "text": "+X% Damage while Berserking is Active"
+   },
+   {
+    "id": "Tempered_Damage_BarbRogue_WithWeaponSwap_Tier3",
+    "text": "+X% Damage when Swapping Weapons"
+   },
+   {
+    "id": "Tempered_Damage_Barb_DoT_Bleed_Tier3",
+    "text": "Damage Barb DoT Bleed"
+   }
+  ]
+ },
+ "Barb_Offensive_Finishers": {
+  "name": "Demolition Finesse",
+  "category": "Offensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Barb_With2HBludgeon_Tier3",
+    "text": "Damage Barb With2HBludgeon"
+   },
+   {
+    "id": "Tempered_Damage_Barb_With2HSlash_Tier3",
+    "text": "Damage Barb With2HSlash"
+   },
+   {
+    "id": "Tempered_Damage_BarbRogue_WithDualWield_Tier3",
+    "text": "Damage BarbRogue WithDualWield"
+   }
+  ]
+ },
+ "Barb_Offensive_Slayers": {
+  "name": "Slayer's Finesse",
+  "category": "Offensive",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Barb_Tag_WeaponMastery_Tier3",
+    "text": "Damage Barb Tag WeaponMastery"
+   },
+   {
+    "id": "Tempered_Damage_Barb_Tag_Brawling_Tier3",
+    "text": "Damage Barb Tag Brawling"
+   },
+   {
+    "id": "Tempered_Damage_Barb_Tag_Ancient_Tier3",
+    "text": "Damage Barb Tag Ancient"
+   },
+   {
+    "id": "Tempered_Damage_Barb_Tag_Earthquake_Tier3",
+    "text": "Damage Barb Tag Earthquake"
+   }
+  ]
+ },
+ "Barb_Resource_Brawling": {
+  "name": "Brawling Efficiency",
+  "category": "Resource",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Barb_WarCry_Tier3",
+    "text": "X% War Cry Cooldown Reduction"
+   }
+  ]
+ },
+ "Barb_Resource_Ultimates": {
+  "name": "Ultimate Efficiency \u2014 Barbarian",
+  "category": "Resource",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Barb_CalloftheAncients_Tier3",
+    "text": "X% Call of the Ancients Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_IronMaelstrom_Tier3",
+    "text": "X% Iron Maelstrom Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_WrathoftheBerserker_Tier3",
+    "text": "X% Wrath of the Berserker Cooldown Reduction"
+   }
+  ]
+ },
+ "Barb_Resource_WeaponMastery": {
+  "name": "Weapon Mastery Efficiency",
+  "category": "Resource",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Barb_WeaponMastery_Tier3",
+    "text": "CDR Tag Barb WeaponMastery"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_DeathBlow_Tier3",
+    "text": "X% Death Blow Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_Rupture_Tier3",
+    "text": "X% Rupture Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Barb_SteelGrasp_Tier3",
+    "text": "X% Steel Grasp Cooldown Reduction"
+   }
+  ]
+ },
+ "Barb_Resource_WeaponType": {
+  "name": "Weapon Attunement \u2014 Barbarian",
+  "category": "Resource",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_Gain_Generic_Tag_Basics_Tier3",
+    "text": "Resource Gain Generic Tag Basics"
+   }
+  ]
+ },
+ "Barb_Utility_Berserking": {
+  "name": "Berserking Innovation",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Barb_DoubleSwing_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Barb_Whirlwind_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Buff_Barb_Berserking_Tier3",
+    "text": "+X% Berserking Duration"
+   }
+  ]
+ },
+ "Barb_Utility_Blood": {
+  "name": "Bleed Innovation",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Barb_Rend_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Barb_Rupture_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_11_HamstringTier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Utility_Duration": {
+  "name": "Barbarian Innovation",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Generic_CC_Stun_Tier3",
+    "text": "Duration Generic CC Stun"
+   }
+  ]
+ },
+ "Barb_Utility_LeapQuake": {
+  "name": "Wasteland Innovation",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Barb_GroundStomp_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Barb_Leap_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Barb_DustDevil_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Utility_Physical": {
+  "name": "Brute Innovation",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Barb_HammeroftheAncients_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Barb_Upheaval_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_X1_Barbarian_WeaponThrow_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Utility_Stuns": {
+  "name": "Barbarian Control",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Barb_SteelGrasp_Stun_Tier3",
+    "text": "+X% Steel Grasp Effect"
+   },
+   {
+    "id": "Tempered_Special_Skill_Barb_Upheaval_StunOnOverpower_Tier3",
+    "text": "+X% Upheaval Effect"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_02_Concussion_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Utility_Thorns": {
+  "name": "Thorn Body",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Generic_Thorns_WhileFortified_Tier3",
+    "text": "+X% Thorns while Fortified"
+   }
+  ]
+ },
+ "Barb_Utility_Vulnerable": {
+  "name": "Barbarian Breach",
+  "category": "Utility",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Skill_Barb_Kick_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_Berserker_T2_N2_ExposeVulnerability_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_08_PressurePoint_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_BigFury": {
+  "name": "Furious Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_Bash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_Frenzy_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_LungingStrike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Barb_Flay_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_Bleed": {
+  "name": "Bleed Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_12_CutToTheBoneTier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_Rend_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Rupture_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_Brawling": {
+  "name": "Brawling Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Charge_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Kick_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Leap_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_GroundStomp_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_Core": {
+  "name": "Core Augments\u00a0\u2014\u00a0Barbarian",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_HotA_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Whirlwind_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_Upheaval_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_DoubleSwing_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_DustDevils": {
+  "name": "Wasteland Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Barb_DustDevil_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Barb_Earthquake_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Barb_Earthquake_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_Vehement": {
+  "name": "Vehement Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_13_Warpath_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_11_Belligerence_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Barb_10_Wallop_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Barb_Weapon_Weapon": {
+  "name": "Weapon Augments",
+  "category": "Weapons",
+  "classes": [
+   "barbarian"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_MightyThrow_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_SteelGrasp_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Barb_DeathBlow_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Barb_IronMaelstrom_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Defensive_NatureMagic": {
+  "name": "Nature Magic Wall",
+  "category": "Defensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Druid_CycloneArmor_Tier3",
+    "text": "X% Cyclone Armor Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_EarthenBulwark_Tier3",
+    "text": "X% Earthen Bulwark Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_EarthenBulwark_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Defensive_Shapeshifting": {
+  "name": "Druid Defensive Shapeshifting",
+  "category": "Defensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Druid_BloodHowl_Tier3",
+    "text": "X% Blood Howl Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_DebilitatingRoar_Tier3",
+    "text": "X% Debilitating Roar Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_DebilitatingRoar_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Druid_Shapeshifting_T3_N2_NaturesResolve_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Mobility_Simple": {
+  "name": "Druid Motion",
+  "category": "Mobility",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Druid_Trample_Tier3",
+    "text": "X% Trample Cooldown Reduction"
+   }
+  ]
+ },
+ "Druid_Offensive_Companions": {
+  "name": "Companion Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Wolves_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_PoisonCreeper_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Ravens_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Offensive_Earth": {
+  "name": "Druid Finesse",
+  "category": "Offensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Druid_Tag_Earth_Tier3",
+    "text": "Damage Druid Tag Earth"
+   },
+   {
+    "id": "Tempered_Damage_Druid_Tag_Versatile_Tier3",
+    "text": "Damage Druid Tag Versatile"
+   },
+   {
+    "id": "Tempered_Damage_Druid_Tag_Storm_Tier3",
+    "text": "Damage Druid Tag Storm"
+   },
+   {
+    "id": "Tempered_Damage_Druid_Tag_Companion_Tier3",
+    "text": "Damage Druid Tag Companion"
+   }
+  ]
+ },
+ "Druid_Offensive_Shapeshifting": {
+  "name": "Shapeshifting Finesse",
+  "category": "Offensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Druid_Tag_Human_Tier3",
+    "text": "Damage Druid Tag Human"
+   },
+   {
+    "id": "Tempered_Damage_Druid_Tag_Werebear_Tier3",
+    "text": "Damage Druid Tag Werebear"
+   },
+   {
+    "id": "Tempered_Damage_Druid_Tag_Werewolf_Tier3",
+    "text": "Damage Druid Tag Werewolf"
+   }
+  ]
+ },
+ "Druid_Offensive_Storm": {
+  "name": "Storm Finesse",
+  "category": "Offensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Druid_Tag_Storm_Tier3",
+    "text": "Damage Druid Tag Storm"
+   },
+   {
+    "id": "Tempered_CritChance_Druid_Tag_Storm_Tier3",
+    "text": "CritChance Druid Tag Storm"
+   }
+  ]
+ },
+ "Druid_Offensive_Werewolf": {
+  "name": "Werewolf Finesse",
+  "category": "Offensive",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_AttackSpeed_Druid_Tag_Wolf_Tier3",
+    "text": "AttackSpeed Druid Tag Wolf"
+   },
+   {
+    "id": "Tempered_CritChance_Druid_Tag_Wolf_Tier3",
+    "text": "CritChance Druid Tag Wolf"
+   }
+  ]
+ },
+ "Druid_Resource_CDRCompanions": {
+  "name": "Companion Efficiency",
+  "category": "Resource",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Druid_Companions_Tier3",
+    "text": "CDR Tag Druid Companions"
+   }
+  ]
+ },
+ "Druid_Resource_CDRUltimate": {
+  "name": "Ultimate Efficiency\u00a0\u2014\u00a0\u00a0Druid",
+  "category": "Resource",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Druid_Petrify_Tier3",
+    "text": "X% Petrify Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_Cataclysm_Tier3",
+    "text": "X% Cataclysm Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_Lacerate_Tier3",
+    "text": "X% Lacerate Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_GrizzlyRage_Tier3",
+    "text": "X% Grizzly Rage Cooldown Reduction"
+   }
+  ]
+ },
+ "Druid_Resource_CDR": {
+  "name": "Wrath Efficiency",
+  "category": "Resource",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Druid_Hurricane_Tier3",
+    "text": "X% Hurricane Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_Boulder_Tier3",
+    "text": "X% Boulder Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Druid_Rabies_Tier3",
+    "text": "X% Rabies Cooldown Reduction"
+   }
+  ]
+ },
+ "Druid_Resource_Resource": {
+  "name": "Druid Invigoration",
+  "category": "Resource",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Tag_Druid_Wrath_Tier3",
+    "text": "Resource After Tag Druid Wrath"
+   }
+  ]
+ },
+ "Druid_Utility_Werebear": {
+  "name": "Werebear Innovation",
+  "category": "Utility",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Druid_Pulverize_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Druid_Maul_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_Petrify_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Utility_Companions": {
+  "name": "Companion Innovation",
+  "category": "Utility",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_AttackSpeed_Druid_Skill_Wolves_Tier3",
+    "text": "+X% Wolves Attack Speed"
+   },
+   {
+    "id": "Tempered_AttackSpeed_Druid_Skill_Ravens_Tier3",
+    "text": "+X% Ravens Attack Speed"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_PoisonCreeper_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Druid_Ravens_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Utility_NatureMagic": {
+  "name": "Nature Magic Innovation",
+  "category": "Utility",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Druid_Hurricane_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_Hurricane_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Druid_CycloneArmor_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Weapon_Bear": {
+  "name": "Werebear Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Druid_Maul_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Druid_Pulverize_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Trample_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Weapon_Earth": {
+  "name": "Earth Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_EarthSpike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_Landslide_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_Boulder_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_StoneBurst_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Weapon_Lightning": {
+  "name": "Lightning Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Druid_Stormstrike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_LightningStorm_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Cataclysm_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Weapon_Storm": {
+  "name": "Storm Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_WindShear_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Druid_Tornado_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Hurricane_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Druid_Weapon_Wolf": {
+  "name": "Werewolf Augments",
+  "category": "Weapons",
+  "classes": [
+   "druid"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Druid_Shred_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_Rabies_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Druid_Lacerate_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Druid_Claw_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Generic_Defensive_Resistance": {
+  "name": "Natural Resistance",
+  "category": "Defensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_Resistance_Single_Fire_Tier3",
+    "text": "Generic Resistance Single Fire"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_Single_Lightning_Tier3",
+    "text": "Generic Resistance Single Lightning"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_Single_Cold_Tier3",
+    "text": "Generic Resistance Single Cold"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_Single_Poison_Tier3",
+    "text": "Generic Resistance Single Poison"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_Single_Shadow_Tier3",
+    "text": "Generic Resistance Single Shadow"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_Single_Physical_Tier3",
+    "text": "Generic Resistance Single Physical"
+   }
+  ]
+ },
+ "Generic_Defensive_Simple": {
+  "name": "Worldly Endurance",
+  "category": "Defensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LifeMax_Tier3",
+    "text": "+X Maximum Life"
+   },
+   {
+    "id": "Tempered_Generic_Armor_Tier3",
+    "text": "+X Armor"
+   },
+   {
+    "id": "Tempered_Generic_Resistance_All_Tier3",
+    "text": "+X Resistance to All Elements"
+   },
+   {
+    "id": "Tempered_Generic_ResolveStacks_Tier3",
+    "text": "+X Resolve Maximum Stacks"
+   }
+  ]
+ },
+ "Generic_Mobility_Movement": {
+  "name": "Natural Motion",
+  "category": "Mobility",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_MovementSpeed_Generic_Tier3",
+    "text": "+X% Movement Speed"
+   },
+   {
+    "id": "Tempered_MovementSpeed_Generic_AfterEliteKill_Tier3",
+    "text": "MovementSpeed Generic AfterEliteKill"
+   },
+   {
+    "id": "Tempered_CDR_Tag_Generic_Mobility_Tier3",
+    "text": "CDR Tag Generic Mobility"
+   },
+   {
+    "id": "Tempered_Generic_Evade_CDR_Tier3",
+    "text": "X% Evade Cooldown Reduction"
+   }
+  ]
+ },
+ "Generic_Offensive_Damage_Conditional": {
+  "name": "Worldly Finesse",
+  "category": "Offensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_CritDamage_Generic_All_Tier3",
+    "text": "+X% Critical Strike Damage"
+   },
+   {
+    "id": "Tempered_Damage_Generic_to_DoT_Tier3",
+    "text": "+X% Damage Over Time"
+   },
+   {
+    "id": "Tempered_Damage_Generic_to_Vulnerable_Tier3",
+    "text": "+X% Vulnerable Damage"
+   }
+  ]
+ },
+ "Generic_Offensive_Damage_Elemental_Day": {
+  "name": "Elemental Finesse \u2014 Day",
+  "category": "Offensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Generic_Type_Physical_Tier3",
+    "text": "Damage Generic Type Physical"
+   },
+   {
+    "id": "Tempered_Damage_Generic_Type_Fire_Tier3",
+    "text": "Damage Generic Type Fire"
+   },
+   {
+    "id": "Tempered_Damage_Generic_Type_Lightning_Tier3",
+    "text": "Damage Generic Type Lightning"
+   },
+   {
+    "id": "Tempered_Damage_Generic_Type_Holy_Tier3",
+    "text": "Damage Generic Type Holy"
+   }
+  ]
+ },
+ "Generic_Offensive_Damage_Elemental_Night": {
+  "name": "Elemental Finesse \u2014 Night",
+  "category": "Offensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Generic_Type_Cold_Tier3",
+    "text": "Damage Generic Type Cold"
+   },
+   {
+    "id": "Tempered_Damage_Generic_Type_Poison_Tier3",
+    "text": "Damage Generic Type Poison"
+   },
+   {
+    "id": "Tempered_Damage_Generic_Type_Shadow_Tier3",
+    "text": "Damage Generic Type Shadow"
+   }
+  ]
+ },
+ "Generic_Offensive_Damage_Simple": {
+  "name": "Natural Finesse",
+  "category": "Offensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Generic_All_Tier3",
+    "text": "+X% Damage"
+   },
+   {
+    "id": "Tempered_Damage_Generic_to_CCd_Tier3",
+    "text": "+X% Damage to Crowd Controlled Enemies"
+   },
+   {
+    "id": "Tempered_Damage_Generic_vs_Close_Tier3",
+    "text": "+X% Damage to Close Enemies"
+   },
+   {
+    "id": "Tempered_Damage_Generic_vs_Distant_Tier3",
+    "text": "+X% Damage to Distant Enemies"
+   }
+  ]
+ },
+ "Generic_Offensive_Damage_SkillTypes": {
+  "name": "Sharpened Finesse",
+  "category": "Offensive",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_DamageWhenSpendingResolve_Tier3",
+    "text": "+X% Damage when Spending Resolve"
+   },
+   {
+    "id": "Tempered_Generic_Overpower_DamagePerStack_Tier3",
+    "text": "+X% Damage Per Overpower Stack"
+   }
+  ]
+ },
+ "Generic_Resource_Complex": {
+  "name": "Worldly Stability",
+  "category": "Resource",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_ResourceGain_Tier3",
+    "text": "X% Resource Generation"
+   },
+   {
+    "id": "Tempered_Generic_Resource_Cost_Reduction_Tier3",
+    "text": "X% Resource Cost Reduction"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Resource_Tier3",
+    "text": "Lucky Hit: Up to a 15% Chance to Restore +X Primary Resource"
+   },
+   {
+    "id": "Tempered_Generic_CDR_Tier3",
+    "text": "X Cooldown Reduction"
+   }
+  ]
+ },
+ "Generic_Utility_LuckyCC": {
+  "name": "Worldly Fortune",
+  "category": "Utility",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Luck_Generic_All_Tier3",
+    "text": "+X% Lucky Hit Chance"
+   },
+   {
+    "id": "Tempered_CC_Duration_Reduction_Generic_All_Tier3",
+    "text": "X% Impairment Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Generic_CC_All_Tier3",
+    "text": "+X% Crowd Control Duration"
+   }
+  ]
+ },
+ "Generic_Utility_Toolbox": {
+  "name": "Natural Schemes",
+  "category": "Utility",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_Thorns_Tier3",
+    "text": "+X Thorns"
+   },
+   {
+    "id": "Tempered_Generic_FortifyGain_Tier3",
+    "text": "+X% Fortify Generation"
+   },
+   {
+    "id": "Tempered_Generic_BarrierGain_Tier3",
+    "text": "+X% Barrier Generation"
+   }
+  ]
+ },
+ "Generic_Weapon_Multiplicative_BarbRogue": {
+  "name": "Worldly Destruction",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_AttackSpeed_BarbRogue_Tier3",
+    "text": "+X% Attack Speed"
+   },
+   {
+    "id": "Tempered_Generic_CritChance_BarbRogue_Tier3",
+    "text": "+X% Critical Strike Chance"
+   },
+   {
+    "id": "Tempered_Damage_Generic_LuckHit_Vulnerable_BarbRogue_Tier3",
+    "text": "Damage Generic LuckHit Vulnerable BarbRogue"
+   },
+   {
+    "id": "Tempered_Damage_Generic_LuckHit_Weakened_BarbRogue_Tier3",
+    "text": "Damage Generic LuckHit Weakened BarbRogue"
+   }
+  ]
+ },
+ "Generic_Weapon_Multiplicative": {
+  "name": "Worldly Destruction",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_AttackSpeed_Tier3",
+    "text": "+X% Attack Speed"
+   },
+   {
+    "id": "Tempered_Generic_CritChance_Tier3",
+    "text": "+X% Critical Strike Chance"
+   },
+   {
+    "id": "Tempered_Damage_Generic_LuckHit_Vulnerable_Tier3",
+    "text": "Damage Generic LuckHit Vulnerable"
+   },
+   {
+    "id": "Tempered_Damage_Generic_LuckHit_Weakened_Tier3",
+    "text": "Damage Generic LuckHit Weakened"
+   }
+  ]
+ },
+ "Generic_Weapon_FlatDamage": {
+  "name": "Elemental Surge \u2014 Day",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Physical_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Physical"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Fire_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Fire"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Lightning_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Lightning"
+   }
+  ]
+ },
+ "Generic_Weapon_FlatDamageNight": {
+  "name": "Elemental Surge \u2014 Night",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Cold_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Cold"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Poison_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Poison"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Shadow_Tier3",
+    "text": "Generic LuckyHit FlatDamage ElementalSurge Shadow"
+   }
+  ]
+ },
+ "Generic_Weapon_Procs_BarbRogue": {
+  "name": "Worldly Scourge",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LuckyHit_Daze_BarbRogue_Tier3",
+    "text": "Generic LuckyHit Daze BarbRogue"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Freeze_BarbRogue_Tier3",
+    "text": "Generic LuckyHit Freeze BarbRogue"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Immobilize_BarbRogue_Tier3",
+    "text": "Generic LuckyHit Immobilize BarbRogue"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Slow_BarbRogue_Tier3",
+    "text": "Generic LuckyHit Slow BarbRogue"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Stun_BarbRogue_Tier3",
+    "text": "Generic LuckyHit Stun BarbRogue"
+   }
+  ]
+ },
+ "Generic_Weapon_Procs": {
+  "name": "Worldly Afflictions",
+  "category": "Weapons",
+  "classes": null,
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LuckyHit_Daze_Tier3",
+    "text": "Generic LuckyHit Daze"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Freeze_Tier3",
+    "text": "Generic LuckyHit Freeze"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Immobilize_Tier3",
+    "text": "Generic LuckyHit Immobilize"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Slow_Tier3",
+    "text": "Generic LuckyHit Slow"
+   },
+   {
+    "id": "Tempered_Generic_LuckyHit_Stun_Tier3",
+    "text": "Generic LuckyHit Stun"
+   }
+  ]
+ },
+ "Necro_Defensive_Blood": {
+  "name": "Blood Endurance",
+  "category": "Defensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Necro_Hemorrhage_BloodOrbChance_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Healing_Necro_FromBloodOrb_Tier3",
+    "text": "+X% Blood Orb Healing"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_BloodMist_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Necro_BloodMist_Tier3",
+    "text": "X% Blood Mist Cooldown Reduction"
+   }
+  ]
+ },
+ "Necro_Defensive_Shadow": {
+  "name": "Profane Cage",
+  "category": "Defensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Necro_Blight_SlowAmountPotency_Tier3",
+    "text": "+X% Blight Effect"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_CorpseTendrils_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Necro_Caster_T1_N2_CripplingDarkness_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Defensive_Toolbox": {
+  "name": "Necromancer Wall",
+  "category": "Defensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_DamageReduction_Necro_Pet_Tier3",
+    "text": "X% Damage Reduction for Your Summons"
+   },
+   {
+    "id": "Tempered_Fortify_Necro_Pet_Tier3",
+    "text": "+X% Chance For Minion Attacks to Fortify You for 3% Maximum Life"
+   },
+   {
+    "id": "Tempered_Pet_Necro_InheritThorns_Tier3",
+    "text": "Minions Inherit +X of Your Thorns"
+   },
+   {
+    "id": "Tempered_Defensive_Block_Chance_Paladin_Tier3",
+    "text": "X Block Chance"
+   }
+  ]
+ },
+ "Necro_Mobility_Simple": {
+  "name": "Necromancer Motion",
+  "category": "Mobility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_MovementSpeed_Necro_Skill_BloodMist_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Offensive_Army": {
+  "name": "Minion Finesse",
+  "category": "Offensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Necro_Tag_Summoning_Tier3",
+    "text": "Damage Necro Tag Summoning"
+   }
+  ]
+ },
+ "Necro_Offensive_Blood": {
+  "name": "Blood Finesse",
+  "category": "Offensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_AttackSpeed_Necro_Tag_Blood_Tier3",
+    "text": "AttackSpeed Necro Tag Blood"
+   },
+   {
+    "id": "Tempered_Damage_Necro_Tag_Blood_Tier3",
+    "text": "Damage Necro Tag Blood"
+   },
+   {
+    "id": "Tempered_OverpowerDamage_Necro_Tag_Blood_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Damage_Generic_WhileFortified_Tier3",
+    "text": "+X% Damage while Fortified"
+   }
+  ]
+ },
+ "Necro_Offensive_Bone": {
+  "name": "Bone Finesse",
+  "category": "Offensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Necro_Tag_Bone_Tier3",
+    "text": "Damage Necro Tag Bone"
+   },
+   {
+    "id": "Tempered_CritChance_Necro_Tag_Bone_Tier3",
+    "text": "CritChance Necro Tag Bone"
+   },
+   {
+    "id": "Tempered_CritDamage_Necro_Tag_Bone_Tier3",
+    "text": "CritDamage Necro Tag Bone"
+   }
+  ]
+ },
+ "Necro_Offensive_Shadow": {
+  "name": "Shadow Finesse",
+  "category": "Offensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Necro_Tag_Macabre_Tier3",
+    "text": "Damage Necro Tag Macabre"
+   },
+   {
+    "id": "Tempered_Damage_Necro_Tag_Darkness_Tier3",
+    "text": "Damage Necro Tag Darkness"
+   }
+  ]
+ },
+ "Necro_Offensive_Toolbox": {
+  "name": "Profane Finesse",
+  "category": "Offensive",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Necro_Tag_Blood_Tier3",
+    "text": "Damage Necro Tag Blood"
+   },
+   {
+    "id": "Tempered_Damage_Necro_Tag_Bone_Tier3",
+    "text": "Damage Necro Tag Bone"
+   },
+   {
+    "id": "Tempered_Damage_Necro_Tag_Summoning_Tier3",
+    "text": "Damage Necro Tag Summoning"
+   }
+  ]
+ },
+ "Necro_Resource_CDR": {
+  "name": "Necromancer Efficiency",
+  "category": "Resource",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Generic_Ultimate_Tier3",
+    "text": "CDR Tag Generic Ultimate"
+   },
+   {
+    "id": "Tempered_Resource_WithWeapon_Necro_TwoHand_Tier3",
+    "text": "Resource WithWeapon Necro TwoHand"
+   },
+   {
+    "id": "Tempered_Resource_WithWeapon_Necro_Shield_Tier3",
+    "text": "Resource WithWeapon Necro Shield"
+   }
+  ]
+ },
+ "Necro_Resource_GainActive": {
+  "name": "Necromancer Invigoration",
+  "category": "Resource",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Tag_Necro_Macabre_Tier3",
+    "text": "Resource After Tag Necro Macabre"
+   }
+  ]
+ },
+ "Necro_Resource_GainPassive": {
+  "name": "Weapon Attunement \u2014 Necromancer",
+  "category": "Resource",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_Gain_Generic_Tag_Basics_Tier3",
+    "text": "Resource Gain Generic Tag Basics"
+   }
+  ]
+ },
+ "Necro_Utility_Blood": {
+  "name": "Blood Innovation",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Necro_BloodSurge_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Necro_Hemorrhage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_BloodLance_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Utility_Bone": {
+  "name": "Bone Innovation",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Skill_Necro_BoneStorm_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Necro_BoneSpirit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_BonePrison_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Utility_CurseCorpse": {
+  "name": "Profane Innovation",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Tag_Necro_Curse_Tier3",
+    "text": "Duration Tag Necro Curse"
+   }
+  ]
+ },
+ "Necro_Utility_Decay": {
+  "name": "Decay Innovation",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Necro_Blight_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Necro_Decompose_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_X1_Necromancer_Ultimate_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Utility_Execution": {
+  "name": "Execution Innovation",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Necro_Sever_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_Reap_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Necro_SkeletonPriest_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Utility_ThornsMinions": {
+  "name": "Thorn Army",
+  "category": "Utility",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Generic_Thorns_WhileFortified_Tier3",
+    "text": "+X% Thorns while Fortified"
+   },
+   {
+    "id": "Tempered_Pet_Necro_InheritThorns_Tier3",
+    "text": "Minions Inherit +X of Your Thorns"
+   }
+  ]
+ },
+ "Necro_Weapon_Army": {
+  "name": "Minion Augments",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_ArmyOfTheDead_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Necro_SkeletonMage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Necro_SkeletonWarriors_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Necro_Golem_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Weapon_Blood": {
+  "name": "Blood Augments",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_BloodSurge_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_BloodLance_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Necro_Hemorrhage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_BloodWave_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Weapon_Bone": {
+  "name": "Bone Augments",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Necro_BoneSplinters_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Necro_BoneSpear_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_BoneSpirit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_BoneStorm_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Weapon_Dreadful": {
+  "name": "Dreadful Augments",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Necromancer_Talent_Summoning_T3_N2_FueledByDeath_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Necromancer_Talent_12_Finality_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Necromancer_Talent_13_TitansFall_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Weapon_Shadow2": {
+  "name": "Shadow Augments \u2014 Execution",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_Sever_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Necro_Reap_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_CorpseExplosion_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Necro_Weapon_Shadow": {
+  "name": "Shadow Augments \u2014 Decay",
+  "category": "Weapons",
+  "classes": [
+   "necromancer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_Decompose_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Necro_Blight_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_Soulrift_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Necro_Affliction_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Paladin_Defensive_Guard": {
+  "name": "Paladin Guard",
+  "category": "Defensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Defensive_CDR_Paladin_Aegis_Tier3",
+    "text": "X% Aegis Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Defensive_Block_Chance_Paladin_Tier3",
+    "text": "X Block Chance"
+   }
+  ]
+ },
+ "Paladin_Defensive_Recovery": {
+  "name": "Paladin Recovery",
+  "category": "Defensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Defensive_FortifiedHealth_Generation_Paladin_Tier3",
+    "text": "+X% Fortify Generation"
+   },
+   {
+    "id": "Tempered_Defensive_Skill_CDR_Paladin_Consecration_Tier3",
+    "text": "X% Consecration Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Defensive_Resolve": {
+  "name": "Paladin Resolve",
+  "category": "Defensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Defensive_ResolveGeneration_Paladin_Tier3",
+    "text": "+X% Resolve Effect"
+   },
+   {
+    "id": "Tempered_Defensive_Resolve_MaxStacks_Paladin_Tier3",
+    "text": "+X Resolve Maximum Stacks"
+   }
+  ]
+ },
+ "Paladin_Defesnive_Perseverance": {
+  "name": "Paladin Defesnive Perseverance",
+  "category": "Defensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Defensive_Block_Chance_Paladin_Tier3",
+    "text": "X Block Chance"
+   },
+   {
+    "id": "Tempered_Defensive_WhileArbiter_Paladin_Armor_Tier3",
+    "text": "+X% Armor in Arbiter Form"
+   }
+  ]
+ },
+ "Paladin_Mobility_Motion": {
+  "name": "Paladin Motion",
+  "category": "Mobility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_FallingStar_CDR_Tier3",
+    "text": "X% Falling Star Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_ShieldCharge_CDR_Tier3",
+    "text": "X% Shield Charge Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Offensive_Disciple": {
+  "name": "Guardian Finesse",
+  "category": "Offensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Tag_Paladin_Disciple_Tier3",
+    "text": "Damage Tag Paladin Disciple"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Tag_Zealot_Paladin_Tier3",
+    "text": "Offensive Damage Tag Zealot Paladin"
+   },
+   {
+    "id": "Tempered_Damage_WhileArbiter_Paladin_Tier3",
+    "text": "+X% Damage while Arbiter is Active"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Type_Judgement_Paladin_Tier3",
+    "text": "+X% Damage to Judged Enemies"
+   }
+  ]
+ },
+ "Paladin_Offensive_Judicator": {
+  "name": "Judicator Finesse",
+  "category": "Offensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Offensive_Damage_Tag_Juggernaut_Paladin_Tier3",
+    "text": "Offensive Damage Tag Juggernaut Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Tag_Judicator_Paladin_Tier3",
+    "text": "Offensive Damage Tag Judicator Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Tag_Justice_Paladin_Tier3",
+    "text": "Offensive Damage Tag Justice Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Weakened_Zealot_Paladin_Tier3",
+    "text": "+X% Damage to Weakened Enemies"
+   }
+  ]
+ },
+ "Paladin_Offensive_Zealot": {
+  "name": "Zealot Finesse",
+  "category": "Offensive",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Offensive_CritChance_Tag_Zealot_Paladin_Tier3",
+    "text": "Offensive CritChance Tag Zealot Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_CritDamage_Tag_Zealot_Paladin_Tier3",
+    "text": "Offensive CritDamage Tag Zealot Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Tag_Zealot_Paladin_Tier3",
+    "text": "Offensive Damage Tag Zealot Paladin"
+   },
+   {
+    "id": "Tempered_Offensive_Damage_Weakened_Zealot_Paladin_Tier3",
+    "text": "+X% Damage to Weakened Enemies"
+   }
+  ]
+ },
+ "Paladin_Resource_Disciple": {
+  "name": "Disciple Efficiency",
+  "category": "Resource",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Skill_Paladin_Brandish_Tier3",
+    "text": "X% Brandish Resource Generation"
+   },
+   {
+    "id": "Tempered_Resource_After_Tag_CDR_Justice_Paladin_Tier3",
+    "text": "Resource After Tag CDR Justice Paladin"
+   },
+   {
+    "id": "Tempered_Resource_CDR_Paladin_ArbiterofJustice_Tier3",
+    "text": "X% Arbiter of Justice Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Resource_Judicator": {
+  "name": "Judicator Efficiency",
+  "category": "Resource",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Skill_Paladin_HolyBolt_Tier3",
+    "text": "X% Holy Bolt Resource Generation"
+   },
+   {
+    "id": "Tempered_Resource_After_Tag_Paladin_Justice_Tier3",
+    "text": "Resource After Tag Paladin Justice"
+   },
+   {
+    "id": "Tempered_Resource_CDR_Paladin_HeavensFury_Tier3",
+    "text": "X% Heaven's Fury Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Resource_Juggernaut": {
+  "name": "Juggernaut Efficiency",
+  "category": "Resource",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Skill_Paladin_Clash_Tier3",
+    "text": "X% Clash Resource Generation"
+   },
+   {
+    "id": "Tempered_Resource_CDR_Valor_Tier3",
+    "text": "Resource CDR Valor"
+   },
+   {
+    "id": "Tempered_Resource_CDR_Paladin_Fortress_Tier3",
+    "text": "X% Fortress Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Resource_Zealot": {
+  "name": "Zealot Efficiency",
+  "category": "Resource",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_After_Skill_Paladin_Advance_Tier3",
+    "text": "X% Advance Resource Generation"
+   },
+   {
+    "id": "Tempered_Resource_After_Tag_Paladin_Valor_Tier3",
+    "text": "Resource After Tag Paladin Valor"
+   },
+   {
+    "id": "Tempered_Resource_CDR_Paladin_Zenith_Tier3",
+    "text": "X% Zenith Cooldown Reduction"
+   }
+  ]
+ },
+ "Paladin_Utility_Aura": {
+  "name": "Aura Innovation",
+  "category": "Utility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Type_Aura_Paladin_Potency_Defiance_Tier3",
+    "text": "+X% Defiance Aura Potency"
+   },
+   {
+    "id": "Tempered_Special_Type_Aura_Paladin_Potency_Fanaticism_Tier3",
+    "text": "+X% Fanaticism Aura Potency"
+   },
+   {
+    "id": "Tempered_Special_Type_Aura_Paladin_Potency_HolyLight_Tier3",
+    "text": "+X% Holy Light Aura Potency"
+   },
+   {
+    "id": "Tempered_Duration_Paladin_Arbiter_Tier3",
+    "text": "+X% Arbiter Duration"
+   }
+  ]
+ },
+ "Paladin_Utility_Disciple": {
+  "name": "Disciple Innovation",
+  "category": "Utility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Paladin_Arbiter_Tier3",
+    "text": "+X% Arbiter Duration"
+   },
+   {
+    "id": "Tempered_Size_Skill_Paladin_Condemn_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Paladin_DivineLance_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Paladin_Utility_Judicator": {
+  "name": "Judicator Innovation",
+  "category": "Utility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Skill_Paladin_Consecration_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Paladin_SpearofHeavens_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Paladin_Utility_Juggernaut": {
+  "name": "Juggernaut Innovation",
+  "category": "Utility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Paladin_ShieldBash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Tag_Paladin_Retribution_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Skill_Paladin_Duration_Aegis_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Paladin_Utility_Zealot": {
+  "name": "Zealot Innovation",
+  "category": "Utility",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Skill_Paladin_Rally_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Stun_Skill_Paladin_Zenith_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Paladin_Zeal_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Paladin_Weapon_Disciple": {
+  "name": "Disciple Augments",
+  "category": "Weapons",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_Brandish_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_DivineLance_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_LanceDive_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Damage_Subpower_ArbiterWings_Tier3",
+    "text": "+X% Chance for Arbiter to Deal Double Damage"
+   }
+  ]
+ },
+ "Paladin_Weapon_Judicator": {
+  "name": "Judicator Augments",
+  "category": "Weapons",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_HolyBolt_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_BlessedHammer_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_BlessedShield_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_HeavensFury_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_DoubleDamage_Subpower_Judgement_Tier3",
+    "text": "+X% Chance for Judgement to Deal Double Damage"
+   }
+  ]
+ },
+ "Paladin_Weapon_Juggernaut": {
+  "name": "Juggernaut Augments",
+  "category": "Weapons",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Clash_Tier3",
+    "text": "+X% Chance for Clash to Deal Double Damage"
+   },
+   {
+    "id": "Tempered_Damage_ShieldBash_Tier3",
+    "text": "+X% Chance for Shield Bash to Deal Double Damage"
+   },
+   {
+    "id": "Tempered_Damage_ShieldCharge_Tier3",
+    "text": "+X% Chance for Shield Charge to Deal Double Damage"
+   },
+   {
+    "id": "Tempered_Damage_Subpower_Retribution_Tier3",
+    "text": "+X% Chance for Retribution to Deal Double Damage"
+   }
+  ]
+ },
+ "Paladin_Weapon_Zealot": {
+  "name": "Zealot Augments",
+  "category": "Weapons",
+  "classes": [
+   "paladin"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_Advance_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_Zeal_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Paladin_Zenith_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Defensive_Defensive": {
+  "name": "Rogue Cloaking",
+  "category": "Defensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Rogue_Concealment_Tier3",
+    "text": "X% Concealment Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Rogue_Concealment_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_12_Aftermath_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Defensive_Healing": {
+  "name": "Rogue Recovery",
+  "category": "Defensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Rogue_Flurry_Healing_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_Discipline_T2_N3_SiphoningStrikes_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_Discipline_T1_N2_MendingObscurity_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Defensive_Special": {
+  "name": "Rogue Persistence (Legacy)",
+  "category": "Defensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Rogue_MaxResistHealthPotion_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Mobility_Simple": {
+  "name": "Rogue Motion",
+  "category": "Mobility",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_MovementSpeed_Skill_Rogue_BladeShift_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_MovementSpeed_Skill_Rogue_DarkShroud_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Rogue_ShadowStep_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Offensive_Cutthroat": {
+  "name": "Cutthroat Finesse",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Cutthroat_Tier3",
+    "text": "Damage Rogue Tag Cutthroat"
+   },
+   {
+    "id": "Tempered_AttackSpeed_Rogue_Tag_Cutthroat_Tier3",
+    "text": "AttackSpeed Rogue Tag Cutthroat"
+   },
+   {
+    "id": "Tempered_CritChance_Rogue_Tag_Cutthroat_Tier3",
+    "text": "CritChance Rogue Tag Cutthroat"
+   }
+  ]
+ },
+ "Rogue_Offensive_Marksman": {
+  "name": "Marksman Finesse",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Marksman_Tier3",
+    "text": "Damage Rogue Tag Marksman"
+   },
+   {
+    "id": "Tempered_CritChance_Rogue_Tag_Marksman_Tier3",
+    "text": "CritChance Rogue Tag Marksman"
+   }
+  ]
+ },
+ "Rogue_Offensive_Specs": {
+  "name": "Specialist Evolution",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Rogue_ComboPoint_BonusDamage_Tier3",
+    "text": "+X% Damage per Combo Point Spent"
+   },
+   {
+    "id": "Tempered_Resource_After_Tag_Rogue_Ultimate_Tier3",
+    "text": "Resource After Tag Rogue Ultimate"
+   }
+  ]
+ },
+ "Rogue_Offensive_Subterfuge": {
+  "name": "Subterfuge Expertise",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Rogue_DarkShroud_DamagePer_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Rogue_DamageAfterStealth_Tier3",
+    "text": "+X% Damage on Next Attack After Entering Stealth"
+   },
+   {
+    "id": "Tempered_Size_Skill_Rogue_SmokeGrenade_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Offensive_Toolbox": {
+  "name": "Skillful Finesse",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Rogue_Imbue_Potency_Tier3",
+    "text": "X% Imbuement Potency"
+   },
+   {
+    "id": "Tempered_Damage_Rogue_With_Imbued_Tier3",
+    "text": "+X% Imbued Damage"
+   },
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Shade_Tier3",
+    "text": "Damage Rogue Tag Shade"
+   }
+  ]
+ },
+ "Rogue_Offensive_Traps": {
+  "name": "Trap Expertise",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Trap_Tier3",
+    "text": "Damage Rogue Tag Trap"
+   },
+   {
+    "id": "Tempered_ClassMechanic_Rogue_TrapArmTime_Tier3",
+    "text": "Traps Arm X |4Second:Seconds; Faster"
+   },
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Grenade_Tier3",
+    "text": "Damage Rogue Tag Grenade"
+   }
+  ]
+ },
+ "Rogue_Offensive_TrapsElements": {
+  "name": "Scoundrel Finesse",
+  "category": "Offensive",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Cutthroat_Tier3",
+    "text": "Damage Rogue Tag Cutthroat"
+   },
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Marksman_Tier3",
+    "text": "Damage Rogue Tag Marksman"
+   },
+   {
+    "id": "Tempered_Damage_Rogue_Tag_Agility_Tier3",
+    "text": "Damage Rogue Tag Agility"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_ComboPoint_BonusDamage_Tier3",
+    "text": "+X% Damage per Combo Point Spent"
+   }
+  ]
+ },
+ "Rogue_Rings_CDRAgility": {
+  "name": "Agility Efficiency",
+  "category": "Resource",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Rogue_Agility_Tier3",
+    "text": "CDR Tag Rogue Agility"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_ShadowStep_Tier3",
+    "text": "X% Shadow Step Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_Caltrops_Tier3",
+    "text": "X% Caltrops Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_Dash_Tier3",
+    "text": "X% Dash Cooldown Reduction"
+   }
+  ]
+ },
+ "Rogue_Rings_CDRImbuements": {
+  "name": "Imbuement Abundance",
+  "category": "Utility",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Rogue_ImbueShadowImbue_Count_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_ImbuePoisonImbue_Count_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_ImbueColdImbue_Count_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Rings_CDRSubterfuge": {
+  "name": "Subterfuge Efficiency",
+  "category": "Resource",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Rogue_Subterfuge_Tier3",
+    "text": "CDR Tag Rogue Subterfuge"
+   },
+   {
+    "id": "Tempered_CDR_Tag_Rogue_Trap_Tier3",
+    "text": "CDR Tag Rogue Trap"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_PoisonTrap_Tier3",
+    "text": "X% Poison Trap Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_DarkShroud_Tier3",
+    "text": "X% Dark Shroud Cooldown Reduction"
+   }
+  ]
+ },
+ "Rogue_Rings_Resource": {
+  "name": "Rogue Invigoration",
+  "category": "Resource",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_Gain_Rogue_Skill_Puncture_Tier3",
+    "text": "X% Puncture Resource Generation"
+   },
+   {
+    "id": "Tempered_Resource_After_Skill_Rogue_InvigoratingStrike_Tier3",
+    "text": "+X% Invigorating Strike Effect"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_10_Innervation_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_09_AdrenalineRush_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Resource_Ultimates": {
+  "name": "Ultimate Efficiency \u2014 Rogue",
+  "category": "Resource",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Rogue_RainOfArrows_Tier3",
+    "text": "X% Rain of Arrows Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_DeathTrap_Tier3",
+    "text": "X% Death Trap Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Rogue_ShadowClone_Tier3",
+    "text": "X% Shadow Clone Cooldown Reduction"
+   }
+  ]
+ },
+ "Rogue_Utility_CC": {
+  "name": "Alchemist Control",
+  "category": "Utility",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_03_ChillingWeight_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Rogue_02_ShadowCrash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Rogue_Flurry_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Utility_Daze": {
+  "name": "Daze Control",
+  "category": "Utility",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Rogue_SmokeGrenade_Tier3",
+    "text": "X% Smoke Grenade Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Rogue_SmokeGrenade_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Utility_Duration": {
+  "name": "Rogue Innovation",
+  "category": "Utility",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Skill_Rogue_InvigoratingStrike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_TwistingBlades_ReturnTime_Tier3",
+    "text": "+X% Twisting Blades Effect"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Rogue_Heartseeker_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Rogue_StunGrenades_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Agile": {
+  "name": "Agile Augments",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Rogue_Flurry_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_DanceOfKnives_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Rogue_Dash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Rogue_ShadowClone_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Assassin": {
+  "name": "Assassin Augments",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Rogue_ShadowStep_CleaveDamage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Rogue_SmokeGrenade_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_RainOfArrows_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Basics": {
+  "name": "Marksman Augments\u00a0\u2014\u00a0Basic",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_Puncture_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_Heartseeker_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_ForcefulArrow_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Core": {
+  "name": "Marksman Augments\u00a0\u2014\u00a0Core",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_Barrage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_RapidFire_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Rogue_PenetratingShot_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Traps": {
+  "name": "Trap Augments",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Rogue_DeathTrap_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_Caltrops_ConsumeNoCharges_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Rogue_PoisonTrap_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Rogue_Weapon_Warped": {
+  "name": "Cutthroat Augments",
+  "category": "Weapons",
+  "classes": [
+   "rogue"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Rogue_BladeShift_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Rogue_InvigoratingStrike_CleaveDamage_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Rogue_TwistingBlades_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Defensive_Cold": {
+  "name": "Frost Cage",
+  "category": "Defensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Sorc_FrostNova_Tier3",
+    "text": "X% Frost Nova Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Sorc_IceArmor_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_CC_Sorc_ChillSlowAmount_Tier3",
+    "text": "+X% Chill Slow Potency"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_Cold_T2_N1_IcyVeil_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Defensive_Fire": {
+  "name": "Pyromancy Endurance",
+  "category": "Defensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Generic_LuckyHit_HealLife_Tier3",
+    "text": "+X Life On Hit"
+   },
+   {
+    "id": "Tempered_Duration_Skill_Sorc_FlameShield_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_Fire_T2_N1_Warmth_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Utility_Size_Fiery": {
+  "name": "Sorcerer Innovation \u2014 Fiery",
+  "category": "Utility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Sorc_Incinerate_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Sorc_Meteor_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Sorc_Firewall_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Mobility_Simple": {
+  "name": "Sorcerer Motion",
+  "category": "Mobility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Sorc_Teleport_Tier3",
+    "text": "X% Teleport Cooldown Reduction"
+   }
+  ]
+ },
+ "Sorc_Offensive_Cold": {
+  "name": "Frost Finesse",
+  "category": "Offensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CritChance_Sorc_Tag_Frost_Tier3",
+    "text": "CritChance Sorc Tag Frost"
+   },
+   {
+    "id": "Tempered_Damage_Generic_to_Frozen_Tier3",
+    "text": "Damage Generic to Frozen"
+   }
+  ]
+ },
+ "Sorc_Offensive_Conjurations": {
+  "name": "Conjuration Finesse",
+  "category": "Offensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Sorc_Skill_Hydra_Tier3",
+    "text": "+X% Hydra Damage"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Skill_IceBlades_Tier3",
+    "text": "+X% Ice Blades Damage"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Skill_LightningSpear_Tier3",
+    "text": "+X% Lightning Spear Damage"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Skill_Familiar_Tier3",
+    "text": "+X% Familiar Damage"
+   }
+  ]
+ },
+ "Sorc_Offensive_Fire": {
+  "name": "Sorcerer Finesse",
+  "category": "Offensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Sorc_Tag_Enchantment_Tier3",
+    "text": "Damage Sorc Tag Enchantment"
+   },
+   {
+    "id": "Tempered_Damage_Generic_to_Frozen_Tier3",
+    "text": "Damage Generic to Frozen"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Tag_Mastery_Tier3",
+    "text": "Damage Sorc Tag Mastery"
+   }
+  ]
+ },
+ "Sorc_Offensive_Lightning": {
+  "name": "Elemental Finesse",
+  "category": "Offensive",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Sorc_DoT_Burn_Tier3",
+    "text": "Damage Sorc DoT Burn"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Tag_Frost_Tier3",
+    "text": "Damage Sorc Tag Frost"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Tag_Pyromancy_Tier3",
+    "text": "Damage Sorc Tag Pyromancy"
+   },
+   {
+    "id": "Tempered_Damage_Sorc_Tag_Shock_Tier3",
+    "text": "Damage Sorc Tag Shock"
+   }
+  ]
+ },
+ "Sorc_Resource_CDRConjurations": {
+  "name": "Conjuration Efficiency",
+  "category": "Resource",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Sorc_IceBlades_Tier3",
+    "text": "X% Ice Blades Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Sorc_LightningSpear_Tier3",
+    "text": "X% Lightning Spear Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Duration_Skill_X1_Sorcerer_Familiar_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Resource_CDRUltimate": {
+  "name": "Ultimate Efficiency\u00a0\u2014\u00a0\u00a0Sorcerer",
+  "category": "Resource",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Sorc_DeepFreeze_Tier3",
+    "text": "X% Deep Freeze Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Sorc_Inferno_Tier3",
+    "text": "X% Inferno Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Sorc_UnstableCurrents_Tier3",
+    "text": "X% Unstable Currents Cooldown Reduction"
+   }
+  ]
+ },
+ "Sorc_Resource_PassiveElemental": {
+  "name": "Sorc Resource PassiveElemental",
+  "category": "Resource",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_09_InvigoratingConduit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_05_FrigidBreeze_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_04_FierySurge_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Utility_CC": {
+  "name": "Sorcerer Control",
+  "category": "Utility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Generic_CC_Immobilize_Tier3",
+    "text": "Duration Generic CC Immobilize"
+   },
+   {
+    "id": "Tempered_Duration_Generic_CC_Stun_Tier3",
+    "text": "Duration Generic CC Stun"
+   },
+   {
+    "id": "Tempered_Duration_Generic_CC_FreezeFrozen_Tier3",
+    "text": "Duration Generic CC FreezeFrozen"
+   }
+  ]
+ },
+ "Sorc_Utility_ElementalCC": {
+  "name": "Elemental Control",
+  "category": "Utility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_Cold_T1_N2_SnapFreeze_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_08_CripplingFlames_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_Lightning_T1_N2_StaticDischarge_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Utility_LHConjurations": {
+  "name": "Conjuration Fortune",
+  "category": "Utility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Luck_Sorc_Hydra_Tier3",
+    "text": "+X% Hydra Lucky Hit Chance"
+   },
+   {
+    "id": "Tempered_Luck_Sorc_IceBlades_Tier3",
+    "text": "+X% Ice Blades Lucky Hit Chance"
+   },
+   {
+    "id": "Tempered_Luck_Sorc_LightningSpear_Tier3",
+    "text": "+X% Lightning Spear Lucky Hit Chance"
+   },
+   {
+    "id": "Tempered_Luck_Sorc_Familiar_Tier3",
+    "text": "+X% Familiar Lucky Hit Chance"
+   }
+  ]
+ },
+ "Sorc_Utility_Size": {
+  "name": "Sorcerer Innovation",
+  "category": "Utility",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Sorc_FrostNova_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Sorc_Blizzard_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Sorc_Teleport_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Cold": {
+  "name": "Frost Augments",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_Frostbolt_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_FrozenOrb_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_IceShards_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Conjurations": {
+  "name": "Conjuration Augments",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Sorc_Hydra_AdditionalHeads_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_LightningSpear_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Hit_Twice_Skill_Sorc_Familiar_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Elemental": {
+  "name": "Prismatic Augments",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Sorc_CracklingEnergy_HitAdditionalTargets_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Inferno_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Sorc_Lightning_T2_N1_ShockingImpact_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Fiery": {
+  "name": "Pyromancy Augments \u2014\u00a0\u00a0Fiery",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Incinerate_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Firewall_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Meteorite_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Fire": {
+  "name": "Pyromancy Augments",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_Firebolt_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_Fireball_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Meteor_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Frosty": {
+  "name": "Frost Augments \u2014\u00a0\u00a0Frozen",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_Blizzard_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_IceSpike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Double_Damage_Skill_Sorc_DeepFreeze_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Lightning_Melee": {
+  "name": "Shock Augments\u00a0\u2014\u00a0Discharge",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Hit_Twice_Skill_Sorc_Teleport_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_ArcLash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_ChargedBolts_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Sorc_Weapon_Lightning": {
+  "name": "Shock Augments\u00a0\u2014 Surge",
+  "category": "Weapons",
+  "classes": [
+   "sorcerer"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_Spark_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_ChainLightning_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Sorc_BallLightning_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Defensive_Endurance": {
+  "name": "Spiritborn Endurance",
+  "category": "Defensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_Protector_Barrier_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_CrushingHand_Barrier_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ConcussiveStomp_Barrier_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Auspicious_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Defensive_Guard": {
+  "name": "Spiritborn Guard",
+  "category": "Defensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_RockSplitter_Block_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ArmoredHide_Duration_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_PatientGuard_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Defensive_Recovery": {
+  "name": "Spiritborn Recovery",
+  "category": "Defensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ToD_Healing_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Fueled_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Resilient_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Defensive_Resolve": {
+  "name": "Spiritborn Resolve",
+  "category": "Defensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ArmoredHide_Resolve_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_Resolve_Generation_Tier3",
+    "text": "+X% Resolve Effect"
+   }
+  ]
+ },
+ "Spiritborn_Mobility_Motion": {
+  "name": "Spiritborn Motion",
+  "category": "Mobility",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Skill_Spiritborn_Soar_Tier3",
+    "text": "X% Soar Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_Charges_Skill_Spiritborn_RushingClaw_Tier3",
+    "text": "+X Rushing Claw Charges"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Swift_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Offensive_Centipede": {
+  "name": "Spirit Hall Finesse",
+  "category": "Offensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Centipede_Tier3",
+    "text": "Damage Spiritborn Tag Centipede"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Eagle_Tier3",
+    "text": "Damage Spiritborn Tag Eagle"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Gorilla_Tier3",
+    "text": "Damage Spiritborn Tag Gorilla"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Jaguar_Tier3",
+    "text": "Damage Spiritborn Tag Jaguar"
+   }
+  ]
+ },
+ "Spiritborn_Offensive_Eagle": {
+  "name": "Spiritborn Finesse",
+  "category": "Offensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Focus_Tier3",
+    "text": "Damage Spiritborn Tag Focus"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Mobility_Tier3",
+    "text": "Damage Spiritborn Tag Mobility"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Potency_Tier3",
+    "text": "Damage Spiritborn Tag Potency"
+   }
+  ]
+ },
+ "Spiritborn_Offensive_Gorilla": {
+  "name": "Gorilla Finesse",
+  "category": "Offensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Defensive_Tier3",
+    "text": "Damage Spiritborn Tag Defensive"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Gorilla_Tier3",
+    "text": "Damage Spiritborn Tag Gorilla"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Type_KnockDown_Tier3",
+    "text": "Damage Spiritborn Type KnockDown"
+   }
+  ]
+ },
+ "Spiritborn_Offensive_Jaguar": {
+  "name": "Jaguar Finesse",
+  "category": "Offensive",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Mobility_Tier3",
+    "text": "Damage Spiritborn Tag Mobility"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Tag_Jaguar_Tier3",
+    "text": "Damage Spiritborn Tag Jaguar"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Type_Injured_Tier3",
+    "text": "+X% Damage to Injured Enemies"
+   }
+  ]
+ },
+ "Spiritborn_Resource_Centipede": {
+  "name": "Centipede Efficiency",
+  "category": "Resource",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_Gain_Spiritborn_WitheringFist_Tier3",
+    "text": "X% Withering Fist Resource Generation"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Spiritborn_Devourer_Tier3",
+    "text": "X% The Devourer Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Tag_Spiritborn_Potency_Tier3",
+    "text": "CDR Tag Spiritborn Potency"
+   }
+  ]
+ },
+ "Spiritborn_Resource_Eagle": {
+  "name": "Eagle Efficiency",
+  "category": "Resource",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Spiritborn_Focus_Tier3",
+    "text": "CDR Tag Spiritborn Focus"
+   },
+   {
+    "id": "Tempered_Resource_After_Tag_Spiritborn_Ultimate_Tier3",
+    "text": "Resource After Tag Spiritborn Ultimate"
+   }
+  ]
+ },
+ "Spiritborn_Resource_Fitness": {
+  "name": "Fitness Efficiency",
+  "category": "Resource",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Vigorous_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Velocity_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Endurance_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Resource_Gorilla": {
+  "name": "Gorilla Efficiency",
+  "category": "Resource",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Resource_Gain_Spiritborn_RockSplitter_Tier3",
+    "text": "X% Rock Splitter Resource Generation"
+   },
+   {
+    "id": "Tempered_CDR_Skill_Spiritborn_Protector_Tier3",
+    "text": "X% The Protector Cooldown Reduction"
+   },
+   {
+    "id": "Tempered_CDR_Tag_Spiritborn_Defensive_Tier3",
+    "text": "CDR Tag Spiritborn Defensive"
+   }
+  ]
+ },
+ "Spiritborn_Resource_Jaguar": {
+  "name": "Jaguar Efficiency",
+  "category": "Resource",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_CDR_Tag_Spiritborn_Incarnate_Tier3",
+    "text": "CDR Tag Spiritborn Incarnate"
+   }
+  ]
+ },
+ "Spiritborn_Utility_Centipede": {
+  "name": "Centipede Innovation",
+  "category": "Utility",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_WitheringFist_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Stinger_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Scourge_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Utility_Eagle": {
+  "name": "Eagle Innovation",
+  "category": "Utility",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Thunderspike_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Vortex_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Soar_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Utility_Gorilla": {
+  "name": "Gorilla Innovation",
+  "category": "Utility",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_RockSplitter_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_CrushingHand_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_ConcussiveStomp_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ArmoredHide_Thorns_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Utility_Jaguar": {
+  "name": "Jaguar Innovation",
+  "category": "Utility",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Thrash_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Size_Skill_Spiritborn_Rake_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_Ravager_Extension_Tier3",
+    "text": "+X% Ravager Effect"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Centipede2": {
+  "name": "Soil Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_ToD_Duration_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_ScourgePotency_Tier3",
+    "text": "+X% Scourge Effect"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Ravenous_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Centipede": {
+  "name": "Centipede Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_WitheringFist_Tier3",
+    "text": "+X% Withering Fist Effect"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Eagle2": {
+  "name": "Sky Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Soar_Tier3",
+    "text": "+X% Soar Effect"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Vortex_Tier3",
+    "text": "+X% Vortex Effect"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Spiritborn_RazorWing_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Eagle": {
+  "name": "Eagle Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Thunderspike_Tier3",
+    "text": "+X% Thunderspike Effect"
+   },
+   {
+    "id": "Tempered_Projectiles_Skill_Spiritborn_QuillVolley_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Seeker_Tier3",
+    "text": "+X% The Seeker Effect"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_EagleSunPotency_Tier3",
+    "text": "+X% eagle_sun_passive_alternate Spirit Potency"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Gorilla2": {
+  "name": "Forest Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Payback_Tier3",
+    "text": "+X% Payback Effect"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_ConcussiveStomp_Tier3",
+    "text": "+X% Concussive Stomp Effect"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Dominant_Tier3",
+    "text": "X All Stats"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Gorilla": {
+  "name": "Gorilla Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_RockSplitter_Tier3",
+    "text": "+X% Rock Splitter Effect"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_CrushingHand_ExtraHit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Protector_Tier3",
+    "text": "+X% The Protector Effect"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_GorillaSunPotency_Tier3",
+    "text": "+X% gorilla_sun_passive Spirit Potency"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Jaguar2": {
+  "name": "Plains Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_RushingClaw_Tier3",
+    "text": "+X% Rushing Claw Effect"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_RavagerExtraHit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_PassiveRankBonus_Spiritborn_Furnace_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_CirclePotency_Tier3",
+    "text": "+X% Rune Area Effect"
+   }
+  ]
+ },
+ "Spiritborn_Weapon_Jaguar": {
+  "name": "Jaguar Augments",
+  "category": "Weapons",
+  "classes": [
+   "spiritborn"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Thrash_Tier3",
+    "text": "+X% Thrash Effect"
+   },
+   {
+    "id": "Tempered_Special_Skill_Spiritborn_Rake_ExtraHit_Tier3",
+    "text": "X All Stats"
+   },
+   {
+    "id": "Tempered_Damage_Spiritborn_Skill_Hunter_Tier3",
+    "text": "+X% The Hunter Effect"
+   },
+   {
+    "id": "Tempered_Special_Spiritborn_JaguarSunPotency_Tier3",
+    "text": "+X% jaguar_sun_passive Spirit Potency"
+   }
+  ]
+ },
+ "War_Offensive_Channeler": {
+  "name": "Channeler",
+  "category": "Offensive",
+  "classes": [
+   "warlock"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_War_Tag_Abyss_Tier3",
+    "text": "Damage War Tag Abyss"
+   },
+   {
+    "id": "Tempered_Damage_War_Tag_Hellfire_Tier3",
+    "text": "Damage War Tag Hellfire"
+   },
+   {
+    "id": "Tempered_Damage_War_Occult_Tier3",
+    "text": "Damage War Occult"
+   }
+  ]
+ },
+ "War_Offensive_Demonologist": {
+  "name": "Demonologist",
+  "category": "Offensive",
+  "classes": [
+   "warlock"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_War_Tag_Demonology_Tier3",
+    "text": "Damage War Tag Demonology"
+   },
+   {
+    "id": "Tempered_Damage_War_Tag_Archfiend_Tier3",
+    "text": "Damage War Tag Archfiend"
+   },
+   {
+    "id": "Tempered_Damage_War_To_Eviscerated_Tier3",
+    "text": "Damage War To Eviscerated"
+   }
+  ]
+ },
+ "War_Offensive_Metamorph": {
+  "name": "Metamorph",
+  "category": "Offensive",
+  "classes": [
+   "warlock"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Damage_War_Tag_Sigil_Tier3",
+    "text": "Damage War Tag Sigil"
+   },
+   {
+    "id": "Tempered_Damage_War_WhileShadowform_Tier3",
+    "text": "+X% Damage while Shadowform is Active"
+   },
+   {
+    "id": "Tempered_Damage_War_WhileDemonForm_Tier3",
+    "text": "+X% Demonform Damage Bonus"
+   }
+  ]
+ },
+ "War_Utility_SigilMastery": {
+  "name": "Sigil Mastery",
+  "category": "Utility",
+  "classes": [
+   "warlock"
+  ],
+  "affixes": [
+   {
+    "id": "Tempered_Duration_Tag_War_Sigil_Tier3",
+    "text": "Duration Tag War Sigil"
+   }
+  ]
+ }
+}
