@@ -1,4 +1,13 @@
 {
+  "Sorc_Offensive_Cold": {
+    "name": "Frost Finesse",
+    "category": "Offensive",
+    "classes": ["sorcerer"],
+    "affixes": [
+      { "id": "Tempered_CritChance_Sorc_Tag_Frost_Tier3", "text": "+X% Critical Strike Chance Against Chilled Enemies" },
+      { "id": "Tempered_Damage_Generic_to_Frozen_Tier3", "text": "+X% Damage to Frozen Enemies" }
+    ]
+  },
   "Sorc_Defensive_Cold": {
     "name": "Frost Cage",
     "category": "Defensive",
