@@ -52,6 +52,26 @@ def prettify(stem: str) -> str:
     return s.replace("_", " ").strip()
 
 
+_PARAM_SEPS = ["_Tag_", "_Category_", "_Type_Bonus_", "_Type_DoT_Bonus_",
+               "_With_", "_With", "_Per_", "_To_", "_to_"]
+
+
+def param_from_stem(stem: str) -> str:
+    """Guess a template's {VALUE1} parameter (skill tag, damage type, …)
+    from the affix stem: Damage_Tag_Pyromancy -> 'Pyromancy',
+    Tempered_Damage_Barb_With2HBludgeon_Tier3 -> '2H Bludgeon'."""
+    s = re.sub(r"^Tempered_|_Tier\d+$", "", stem)
+    for sep in _PARAM_SEPS:
+        if sep in s:
+            s = s.split(sep)[-1]
+            break
+    else:
+        s = s.split("_")[-1]
+    s = s.replace("_", " ")
+    s = re.sub(r"(?<=[a-z])(?=[A-Z0-9])", " ", s)
+    return s.strip()
+
+
 @lru_cache(maxsize=None)
 def power_name(sno_id: int) -> str | None:
     stem = _power_stems().get(str(sno_id))
@@ -102,7 +122,7 @@ def affix_text(affix: dict, stem: str) -> str:
         nparam = t.get("nParam")
         power = power_name(nparam) if isinstance(nparam, int) and nparam > 0 else None
         if attr_name:
-            rendered = render_attribute(attr_name, power)
+            rendered = render_attribute(attr_name, power or param_from_stem(stem))
             if rendered:
                 return rendered
     return prettify(stem)

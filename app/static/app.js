@@ -70,6 +70,14 @@ function closeEditor() {
   editor().close();
 }
 
+/* Keyboard: Enter/Space activates slot tiles (divs, not buttons). */
+document.addEventListener("keydown", (e) => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("tile")) {
+    e.preventDefault();
+    e.target.click();
+  }
+});
+
 /* Esc = back one screen when a back target exists, else close (native). */
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape" || !editor().open) return;

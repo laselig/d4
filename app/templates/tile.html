@@ -1,6 +1,19 @@
 {% set sel = state.slots.get(slot.slot_id) %}
 {% set status = slot_status(sel) %}
 {% set locked_by = locked.get(slot.slot_id) %}
+{% set tip = namespace(text="") %}
+{% if sel and sel.kind == "unique" %}
+  {% set u = uniques[sel.unique_id] %}
+  {% set tip.text = u.name ~ " — " ~ ("Mythic " if u.rarity == "mythic" else "") ~ "Unique " ~ u.item_type %}
+  {% for line in u.forced_affixes %}{% set tip.text = tip.text ~ "\n• " ~ line %}{% endfor %}
+  {% if sel.temper %}{% set tip.text = tip.text ~ "\n⚒ " ~ temper_text(sel.temper) %}{% endif %}
+  {% if u.power_text %}{% set tip.text = tip.text ~ "\n" ~ u.power_text %}{% endif %}
+{% elif sel and sel.kind == "crafted" %}
+  {% set tip.text = "Crafted " ~ slot.label %}
+  {% for a in sel.affixes %}{% set tip.text = tip.text ~ "\n• " ~ (affixes[a].text or affixes[a].name) %}{% endfor %}
+  {% if sel.temper %}{% set tip.text = tip.text ~ "\n⚒ " ~ temper_text(sel.temper) %}{% endif %}
+  {% if sel.aspect_id %}{% set tip.text = tip.text ~ "\n⟡ " ~ aspects[sel.aspect_id].name ~ ": " ~ (aspects[sel.aspect_id].desc or "") %}{% endif %}
+{% endif %}
 <div class="tile {{ 'locked' if locked_by else status | lower }}"
      id="tile-{{ slot.slot_id }}"
      data-slot="{{ slot.slot_id }}"
@@ -9,6 +22,7 @@
      hx-vals="js:{b: serializeBuild()}"
      hx-on::after-request="openEditor('{{ slot.label }}')"
      role="button" tabindex="0"
+     {% if tip.text %}title="{{ tip.text }}"{% endif %}
      aria-label="{{ slot.label }}{% if sel %}: configured{% else %}: empty{% endif %}"
      {% else %}
      aria-disabled="true" title="Held by {{ locked_by }}. Clear Main Hand to equip an off-hand."

@@ -9,8 +9,8 @@
   "classes": null
  },
  "AttackSpeed_Basics": {
-  "name": "AttackSpeed Basics",
-  "text": "AttackSpeed Basics",
+  "name": "Basics Attack Speed",
+  "text": "+X% Basics Attack Speed",
   "template_raw": null,
   "labels": [
    23,
@@ -115,8 +115,8 @@
   "classes": null
  },
  "CC_Duration_Freeze": {
-  "name": "CC Duration Freeze",
-  "text": "CC Duration Freeze",
+  "name": "Freeze Duration",
+  "text": "+X% Freeze Duration",
   "template_raw": null,
   "labels": [
    26,
@@ -140,8 +140,8 @@
   "classes": null
  },
  "CC_Duration_Reduction_Slow": {
-  "name": "CC Duration Reduction Slow",
-  "text": "CC Duration Reduction Slow",
+  "name": "Slow Duration Reduction",
+  "text": "X% Slow Duration Reduction",
   "template_raw": null,
   "labels": [
    26,
@@ -150,8 +150,8 @@
   "classes": null
  },
  "CDR_Imbues": {
-  "name": "CDR Imbues",
-  "text": "CDR Imbues",
+  "name": "Imbues Cooldown Reduction",
+  "text": "X% Imbues Cooldown Reduction",
   "template_raw": null,
   "labels": [
    26,
@@ -162,8 +162,8 @@
   ]
  },
  "CDR_Shouts": {
-  "name": "CDR Shouts",
-  "text": "CDR Shouts",
+  "name": "Shouts Cooldown Reduction",
+  "text": "X% Shouts Cooldown Reduction",
   "template_raw": null,
   "labels": [
    26,
@@ -174,8 +174,8 @@
   ]
  },
  "CDR_Traps": {
-  "name": "CDR Traps",
-  "text": "CDR Traps",
+  "name": "Traps Cooldown Reduction",
+  "text": "X% Traps Cooldown Reduction",
   "template_raw": null,
   "labels": [
    26,
@@ -466,8 +466,8 @@
   "classes": null
  },
  "CritDamage_With_Bone": {
-  "name": "CritDamage With Bone",
-  "text": "CritDamage With Bone",
+  "name": "Bone Critical Strike Damage",
+  "text": "+X% Bone Critical Strike Damage",
   "template_raw": null,
   "labels": [
    9,
@@ -489,8 +489,8 @@
   ]
  },
  "CritDamage_With_Earth": {
-  "name": "CritDamage With Earth",
-  "text": "CritDamage With Earth",
+  "name": "Earth Critical Strike Damage",
+  "text": "+X% Earth Critical Strike Damage",
   "template_raw": null,
   "labels": [
    9,
@@ -535,8 +535,8 @@
   ]
  },
  "CritDamage_With_Lightning": {
-  "name": "CritDamage With Lightning",
-  "text": "CritDamage With Lightning",
+  "name": "Lightning Critical Strike Damage",
+  "text": "+X% Lightning Critical Strike Damage",
   "template_raw": null,
   "labels": [
    9,
@@ -559,8 +559,8 @@
   ]
  },
  "CritDamage_With_Wolf": {
-  "name": "CritDamage With Wolf",
-  "text": "CritDamage With Wolf",
+  "name": "Wolf Critical Strike Damage",
+  "text": "+X% Wolf Critical Strike Damage",
   "template_raw": null,
   "labels": [
    9,
@@ -649,8 +649,8 @@
   "classes": null
  },
  "DamageReduction_Bleeding": {
-  "name": "DamageReduction Bleeding",
-  "text": "DamageReduction Bleeding",
+  "name": "Damage Reduction from Bleeding Enemies",
+  "text": "X% Damage Reduction from Bleeding Enemies",
   "template_raw": null,
   "labels": [
    17,
@@ -663,8 +663,8 @@
   ]
  },
  "DamageReduction_Burning": {
-  "name": "DamageReduction Burning",
-  "text": "DamageReduction Burning",
+  "name": "Damage Reduction from Burning Enemies",
+  "text": "X% Damage Reduction from Burning Enemies",
   "template_raw": null,
   "labels": [
    17,
@@ -677,8 +677,8 @@
   ]
  },
  "DamageReduction_Poisoned": {
-  "name": "DamageReduction Poisoned",
-  "text": "DamageReduction Poisoned",
+  "name": "Damage Reduction from Poisoned Enemies",
+  "text": "X% Damage Reduction from Poisoned Enemies",
   "template_raw": null,
   "labels": [
    17,
@@ -692,8 +692,8 @@
   ]
  },
  "DamageReduction_ShadowDoT": {
-  "name": "DamageReduction ShadowDoT",
-  "text": "DamageReduction ShadowDoT",
+  "name": "Damage Reduction from Shadow Do T Enemies",
+  "text": "X% Damage Reduction from Shadow Do T Enemies",
   "template_raw": null,
   "labels": [
    17,
@@ -706,8 +706,8 @@
   ]
  },
  "Damage_Category_Basics": {
-  "name": "Damage Category Basics",
-  "text": "Damage Category Basics",
+  "name": "Basics Damage",
+  "text": "+X% Basics Damage",
   "template_raw": null,
   "labels": [
    0,
@@ -716,8 +716,8 @@
   "classes": null
  },
  "Damage_Category_SorcMastery": {
-  "name": "Damage Category SorcMastery",
-  "text": "Damage Category SorcMastery",
+  "name": "Sorc Mastery Damage",
+  "text": "+X% Sorc Mastery Damage",
   "template_raw": null,
   "labels": [
    1,
@@ -737,8 +737,8 @@
   ]
  },
  "Damage_Category_Spenders": {
-  "name": "Damage Category Spenders",
-  "text": "Damage Category Spenders",
+  "name": "Spenders Damage",
+  "text": "+X% Spenders Damage",
   "template_raw": null,
   "labels": [
    1,
@@ -756,8 +756,8 @@
   "classes": null
  },
  "Damage_Category_Ultimate": {
-  "name": "Damage Category Ultimate",
-  "text": "Damage Category Ultimate",
+  "name": "Ultimate Damage",
+  "text": "+X% Ultimate Damage",
   "template_raw": null,
   "labels": [
    9,
@@ -811,8 +811,8 @@
   "classes": null
  },
  "Damage_Tag_Blood": {
-  "name": "Damage Tag Blood",
-  "text": "Damage Tag Blood",
+  "name": "Blood Damage",
+  "text": "+X% Blood Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -823,8 +823,8 @@
   ]
  },
  "Damage_Tag_Bone": {
-  "name": "Damage Tag Bone",
-  "text": "Damage Tag Bone",
+  "name": "Bone Damage",
+  "text": "+X% Bone Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -835,8 +835,8 @@
   ]
  },
  "Damage_Tag_Brawling": {
-  "name": "Damage Tag Brawling",
-  "text": "Damage Tag Brawling",
+  "name": "Brawling Damage",
+  "text": "+X% Brawling Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -847,8 +847,8 @@
   ]
  },
  "Damage_Tag_Companion": {
-  "name": "Damage Tag Companion",
-  "text": "Damage Tag Companion",
+  "name": "Companion Damage",
+  "text": "+X% Companion Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -859,8 +859,8 @@
   ]
  },
  "Damage_Tag_Conjuration": {
-  "name": "Damage Tag Conjuration",
-  "text": "Damage Tag Conjuration",
+  "name": "Conjuration Damage",
+  "text": "+X% Conjuration Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -871,8 +871,8 @@
   ]
  },
  "Damage_Tag_Darkness": {
-  "name": "Damage Tag Darkness",
-  "text": "Damage Tag Darkness",
+  "name": "Darkness Damage",
+  "text": "+X% Darkness Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -883,8 +883,8 @@
   ]
  },
  "Damage_Tag_Earth": {
-  "name": "Damage Tag Earth",
-  "text": "Damage Tag Earth",
+  "name": "Earth Damage",
+  "text": "+X% Earth Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -895,8 +895,8 @@
   ]
  },
  "Damage_Tag_Frost": {
-  "name": "Damage Tag Frost",
-  "text": "Damage Tag Frost",
+  "name": "Frost Damage",
+  "text": "+X% Frost Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -907,8 +907,8 @@
   ]
  },
  "Damage_Tag_Imbuements": {
-  "name": "Damage Tag Imbuements",
-  "text": "Damage Tag Imbuements",
+  "name": "Imbuements Damage",
+  "text": "+X% Imbuements Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -919,8 +919,8 @@
   ]
  },
  "Damage_Tag_Melee": {
-  "name": "Damage Tag Melee",
-  "text": "Damage Tag Melee",
+  "name": "Melee Damage",
+  "text": "+X% Melee Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -931,8 +931,8 @@
   ]
  },
  "Damage_Tag_Pyromancy": {
-  "name": "Damage Tag Pyromancy",
-  "text": "Damage Tag Pyromancy",
+  "name": "Pyromancy Damage",
+  "text": "+X% Pyromancy Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -943,8 +943,8 @@
   ]
  },
  "Damage_Tag_Ranged": {
-  "name": "Damage Tag Ranged",
-  "text": "Damage Tag Ranged",
+  "name": "Ranged Damage",
+  "text": "+X% Ranged Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -955,8 +955,8 @@
   ]
  },
  "Damage_Tag_Shock": {
-  "name": "Damage Tag Shock",
-  "text": "Damage Tag Shock",
+  "name": "Shock Damage",
+  "text": "+X% Shock Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -967,8 +967,8 @@
   ]
  },
  "Damage_Tag_Storm": {
-  "name": "Damage Tag Storm",
-  "text": "Damage Tag Storm",
+  "name": "Storm Damage",
+  "text": "+X% Storm Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -979,8 +979,8 @@
   ]
  },
  "Damage_Tag_Summoning": {
-  "name": "Damage Tag Summoning",
-  "text": "Damage Tag Summoning",
+  "name": "Summoning Damage",
+  "text": "+X% Summoning Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -991,8 +991,8 @@
   ]
  },
  "Damage_Tag_Trap": {
-  "name": "Damage Tag Trap",
-  "text": "Damage Tag Trap",
+  "name": "Trap Damage",
+  "text": "+X% Trap Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1003,8 +1003,8 @@
   ]
  },
  "Damage_Tag_WeaponMastery": {
-  "name": "Damage Tag WeaponMastery",
-  "text": "Damage Tag WeaponMastery",
+  "name": "Weapon Mastery Damage",
+  "text": "+X% Weapon Mastery Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1015,8 +1015,8 @@
   ]
  },
  "Damage_Tag_Werebear": {
-  "name": "Damage Tag Werebear",
-  "text": "Damage Tag Werebear",
+  "name": "Werebear Damage",
+  "text": "+X% Werebear Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1027,8 +1027,8 @@
   ]
  },
  "Damage_Tag_Werewolf": {
-  "name": "Damage Tag Werewolf",
-  "text": "Damage Tag Werewolf",
+  "name": "Werewolf Damage",
+  "text": "+X% Werewolf Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1039,8 +1039,8 @@
   ]
  },
  "Damage_Type_Bonus_Cold": {
-  "name": "Damage Type Bonus Cold",
-  "text": "Damage Type Bonus Cold",
+  "name": "Cold Damage",
+  "text": "+X% Cold Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1053,8 +1053,8 @@
   ]
  },
  "Damage_Type_Bonus_Fire": {
-  "name": "Damage Type Bonus Fire",
-  "text": "Damage Type Bonus Fire",
+  "name": "Fire Damage",
+  "text": "+X% Fire Damage",
   "template_raw": null,
   "labels": [
    19,
@@ -1065,8 +1065,8 @@
   ]
  },
  "Damage_Type_Bonus_Lightning": {
-  "name": "Damage Type Bonus Lightning",
-  "text": "Damage Type Bonus Lightning",
+  "name": "Lightning Damage",
+  "text": "+X% Lightning Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1088,8 +1088,8 @@
   "classes": null
  },
  "Damage_Type_Bonus_Physical": {
-  "name": "Damage Type Bonus Physical",
-  "text": "Damage Type Bonus Physical",
+  "name": "Physical Damage",
+  "text": "+X% Physical Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1103,8 +1103,8 @@
   ]
  },
  "Damage_Type_Bonus_Poison": {
-  "name": "Damage Type Bonus Poison",
-  "text": "Damage Type Bonus Poison",
+  "name": "Poison Damage",
+  "text": "+X% Poison Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1116,8 +1116,8 @@
   ]
  },
  "Damage_Type_Bonus_Shadow": {
-  "name": "Damage Type Bonus Shadow",
-  "text": "Damage Type Bonus Shadow",
+  "name": "Shadow Damage",
+  "text": "+X% Shadow Damage",
   "template_raw": null,
   "labels": [
    17,
@@ -1129,8 +1129,8 @@
   ]
  },
  "Damage_Type_DoT_Bonus_Bleed": {
-  "name": "Damage Type DoT Bonus Bleed",
-  "text": "Damage Type DoT Bonus Bleed",
+  "name": "Bleed Damage Over Time",
+  "text": "+X% Bleed Damage Over Time",
   "template_raw": null,
   "labels": [
    26,
@@ -1141,8 +1141,8 @@
   ]
  },
  "Damage_Type_DoT_Bonus_Burn": {
-  "name": "Damage Type DoT Bonus Burn",
-  "text": "Damage Type DoT Bonus Burn",
+  "name": "Burn Damage Over Time",
+  "text": "+X% Burn Damage Over Time",
   "template_raw": null,
   "labels": [
    26,
@@ -1153,8 +1153,8 @@
   ]
  },
  "Damage_Type_DoT_Bonus_Shadow": {
-  "name": "Damage Type DoT Bonus Shadow",
-  "text": "Damage Type DoT Bonus Shadow",
+  "name": "Shadow Damage Over Time",
+  "text": "+X% Shadow Damage Over Time",
   "template_raw": null,
   "labels": [
    26,
@@ -1178,8 +1178,8 @@
   ]
  },
  "Damage_Weapon_2HBludgeon": {
-  "name": "Damage Weapon 2HBludgeon",
-  "text": "Damage Weapon 2HBludgeon",
+  "name": "Damage with 2HBludgeon",
+  "text": "+X% Damage with 2HBludgeon",
   "template_raw": null,
   "labels": [
    17,
@@ -1190,8 +1190,8 @@
   ]
  },
  "Damage_Weapon_2HSlash": {
-  "name": "Damage Weapon 2HSlash",
-  "text": "Damage Weapon 2HSlash",
+  "name": "Damage with 2HSlash",
+  "text": "+X% Damage with 2HSlash",
   "template_raw": null,
   "labels": [
    17,
@@ -1202,8 +1202,8 @@
   ]
  },
  "Damage_Weapon_DualWield": {
-  "name": "Damage Weapon DualWield",
-  "text": "Damage Weapon DualWield",
+  "name": "Damage with Dual Wield",
+  "text": "+X% Damage with Dual Wield",
   "template_raw": null,
   "labels": [
    17,
@@ -1215,8 +1215,8 @@
   ]
  },
  "Damage_Weapon_Ranged": {
-  "name": "Damage Weapon Ranged",
-  "text": "Damage Weapon Ranged",
+  "name": "Damage with Ranged",
+  "text": "+X% Damage with Ranged",
   "template_raw": null,
   "labels": [
    17,
@@ -1227,8 +1227,8 @@
   ]
  },
  "Damage_While_Human": {
-  "name": "Damage While Human",
-  "text": "Damage While Human",
+  "name": "Damage while in Human",
+  "text": "+X% Damage while in Human",
   "template_raw": null,
   "labels": [
    17,
@@ -1263,8 +1263,8 @@
   ]
  },
  "Damage_to_Bleeding": {
-  "name": "Damage to Bleeding",
-  "text": "Damage to Bleeding",
+  "name": "Damage to Bleeding Enemies",
+  "text": "+X% Damage to Bleeding Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1285,8 +1285,8 @@
   ]
  },
  "Damage_to_Burning": {
-  "name": "Damage to Burning",
-  "text": "Damage to Burning",
+  "name": "Damage to Burning Enemies",
+  "text": "+X% Damage to Burning Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1327,8 +1327,8 @@
   "classes": null
  },
  "Damage_to_Chilled": {
-  "name": "Damage to Chilled",
-  "text": "Damage to Chilled",
+  "name": "Damage to Chilled Enemies",
+  "text": "+X% Damage to Chilled Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1350,8 +1350,8 @@
   ]
  },
  "Damage_to_Dazed": {
-  "name": "Damage to Dazed",
-  "text": "Damage to Dazed",
+  "name": "Damage to Dazed Enemies",
+  "text": "+X% Damage to Dazed Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1408,8 +1408,8 @@
   ]
  },
  "Damage_to_Frozen": {
-  "name": "Damage to Frozen",
-  "text": "Damage to Frozen",
+  "name": "Damage to Frozen Enemies",
+  "text": "+X% Damage to Frozen Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1442,8 +1442,8 @@
   "classes": null
  },
  "Damage_to_Immobilized": {
-  "name": "Damage to Immobilized",
-  "text": "Damage to Immobilized",
+  "name": "Damage to Immobilized Enemies",
+  "text": "+X% Damage to Immobilized Enemies",
   "template_raw": null,
   "labels": [
    0,
@@ -1453,8 +1453,8 @@
   "classes": null
  },
  "Damage_to_Knockdown": {
-  "name": "Damage to Knockdown",
-  "text": "Damage to Knockdown",
+  "name": "Damage to Knockdown Enemies",
+  "text": "+X% Damage to Knockdown Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1514,8 +1514,8 @@
   "classes": null
  },
  "Damage_to_Poisoned": {
-  "name": "Damage to Poisoned",
-  "text": "Damage to Poisoned",
+  "name": "Damage to Poisoned Enemies",
+  "text": "+X% Damage to Poisoned Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1537,8 +1537,8 @@
   ]
  },
  "Damage_to_Shadow_DoT": {
-  "name": "Damage to Shadow DoT",
-  "text": "Damage to Shadow DoT",
+  "name": "Damage to Shadow Do T Enemies",
+  "text": "+X% Damage to Shadow Do T Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1559,8 +1559,8 @@
   ]
  },
  "Damage_to_Slowed": {
-  "name": "Damage to Slowed",
-  "text": "Damage to Slowed",
+  "name": "Damage to Slowed Enemies",
+  "text": "+X% Damage to Slowed Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1579,8 +1579,8 @@
   "classes": null
  },
  "Damage_to_Stunned": {
-  "name": "Damage to Stunned",
-  "text": "Damage to Stunned",
+  "name": "Damage to Stunned Enemies",
+  "text": "+X% Damage to Stunned Enemies",
   "template_raw": null,
   "labels": [
    19,
@@ -1599,8 +1599,8 @@
   "classes": null
  },
  "Damage_to_Trapped": {
-  "name": "Damage to Trapped",
-  "text": "Damage to Trapped",
+  "name": "Damage to Enemies Affected by Trapped Skills",
+  "text": "+X% Damage to Enemies Affected by Trapped Skills",
   "template_raw": null,
   "labels": [
    19,
@@ -1830,8 +1830,8 @@
   "classes": null
  },
  "INHERENT_Damage_Basic": {
-  "name": "Damage Basic",
-  "text": "Damage Basic",
+  "name": "Basic Damage",
+  "text": "+X% Basic Damage",
   "template_raw": null,
   "labels": [
    28
@@ -1935,8 +1935,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_ColdLightning": {
-  "name": "Resistance Dual ColdLightning",
-  "text": "Resistance Dual ColdLightning",
+  "name": "Cold Lightning Resistance",
+  "text": "+X Cold Lightning Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -1946,8 +1946,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_ColdPoison": {
-  "name": "Resistance Dual ColdPoison",
-  "text": "Resistance Dual ColdPoison",
+  "name": "Cold Poison Resistance",
+  "text": "+X Cold Poison Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -1957,8 +1957,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_ColdShadow": {
-  "name": "Resistance Dual ColdShadow",
-  "text": "Resistance Dual ColdShadow",
+  "name": "Cold Shadow Resistance",
+  "text": "+X Cold Shadow Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -1968,8 +1968,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_FireCold": {
-  "name": "Resistance Dual FireCold",
-  "text": "Resistance Dual FireCold",
+  "name": "Fire Cold Resistance",
+  "text": "+X Fire Cold Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -1979,8 +1979,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_FireLightning": {
-  "name": "Resistance Dual FireLightning",
-  "text": "Resistance Dual FireLightning",
+  "name": "Fire Lightning Resistance",
+  "text": "+X Fire Lightning Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -1990,8 +1990,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_FirePoison": {
-  "name": "Resistance Dual FirePoison",
-  "text": "Resistance Dual FirePoison",
+  "name": "Fire Poison Resistance",
+  "text": "+X Fire Poison Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -2001,8 +2001,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_FireShadow": {
-  "name": "Resistance Dual FireShadow",
-  "text": "Resistance Dual FireShadow",
+  "name": "Fire Shadow Resistance",
+  "text": "+X Fire Shadow Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -2012,8 +2012,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_LightningPoison": {
-  "name": "Resistance Dual LightningPoison",
-  "text": "Resistance Dual LightningPoison",
+  "name": "Lightning Poison Resistance",
+  "text": "+X Lightning Poison Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -2023,8 +2023,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_LightningShadow": {
-  "name": "Resistance Dual LightningShadow",
-  "text": "Resistance Dual LightningShadow",
+  "name": "Lightning Shadow Resistance",
+  "text": "+X Lightning Shadow Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -2034,8 +2034,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Dual_PoisonShadow": {
-  "name": "Resistance Dual PoisonShadow",
-  "text": "Resistance Dual PoisonShadow",
+  "name": "Poison Shadow Resistance",
+  "text": "+X Poison Shadow Resistance",
   "template_raw": null,
   "labels": [
    17,
@@ -2144,8 +2144,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Ring_Cold": {
-  "name": "Resistance Ring Cold",
-  "text": "Resistance Ring Cold",
+  "name": "Cold Resistance",
+  "text": "+X Cold Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2153,8 +2153,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Ring_Fire": {
-  "name": "Resistance Ring Fire",
-  "text": "Resistance Ring Fire",
+  "name": "Fire Resistance",
+  "text": "+X Fire Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2162,8 +2162,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Ring_Lightning": {
-  "name": "Resistance Ring Lightning",
-  "text": "Resistance Ring Lightning",
+  "name": "Lightning Resistance",
+  "text": "+X Lightning Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2171,8 +2171,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Ring_Poison": {
-  "name": "Resistance Ring Poison",
-  "text": "Resistance Ring Poison",
+  "name": "Poison Resistance",
+  "text": "+X Poison Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2180,8 +2180,8 @@
   "classes": null
  },
  "INHERENT_Resistance_Ring_Shadow": {
-  "name": "Resistance Ring Shadow",
-  "text": "Resistance Ring Shadow",
+  "name": "Shadow Resistance",
+  "text": "+X Shadow Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2299,8 +2299,8 @@
   ]
  },
  "Lucky_Crit_Immobilize": {
-  "name": "Lucky Crit Immobilize",
-  "text": "Lucky Crit Immobilize",
+  "name": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Immobilize for 2 Seconds",
+  "text": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Immobilize for 2 Seconds",
   "template_raw": null,
   "labels": [
    19
@@ -2308,8 +2308,8 @@
   "classes": null
  },
  "Lucky_Crit_Slow": {
-  "name": "Lucky Crit Slow",
-  "text": "Lucky Crit Slow",
+  "name": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Slow for 2 Seconds",
+  "text": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Slow for 2 Seconds",
   "template_raw": null,
   "labels": [
    19
@@ -2317,8 +2317,8 @@
   "classes": null
  },
  "Lucky_Crit_Stun": {
-  "name": "Lucky Crit Stun",
-  "text": "Lucky Crit Stun",
+  "name": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Stun for 2 Seconds",
+  "text": "Lucky Hit: Critical Strikes Have Up to a +X% Chance to Stun for 2 Seconds",
   "template_raw": null,
   "labels": [
    19
@@ -2326,8 +2326,8 @@
   "classes": null
  },
  "Lucky_Hit_Daze": {
-  "name": "Lucky Hit Daze",
-  "text": "Lucky Hit Daze",
+  "name": "Lucky Hit: Up to a +X% Chance to Daze for 2 Seconds",
+  "text": "Lucky Hit: Up to a +X% Chance to Daze for 2 Seconds",
   "template_raw": null,
   "labels": [
    28,
@@ -2364,8 +2364,8 @@
   "classes": null
  },
  "Lucky_Hit_Immobilize": {
-  "name": "Lucky Hit Immobilize",
-  "text": "Lucky Hit Immobilize",
+  "name": "Lucky Hit: Up to a +X% Chance to Immobilize for 2 Seconds",
+  "text": "Lucky Hit: Up to a +X% Chance to Immobilize for 2 Seconds",
   "template_raw": null,
   "labels": [
    28,
@@ -2385,8 +2385,8 @@
   "classes": null
  },
  "Lucky_Hit_Slow": {
-  "name": "Lucky Hit Slow",
-  "text": "Lucky Hit Slow",
+  "name": "Lucky Hit: Up to a +X% Chance to Slow for 2 Seconds",
+  "text": "Lucky Hit: Up to a +X% Chance to Slow for 2 Seconds",
   "template_raw": null,
   "labels": [
    23,
@@ -2395,8 +2395,8 @@
   "classes": null
  },
  "Lucky_Hit_Stun": {
-  "name": "Lucky Hit Stun",
-  "text": "Lucky Hit Stun",
+  "name": "Lucky Hit: Up to a +X% Chance to Stun for 2 Seconds",
+  "text": "Lucky Hit: Up to a +X% Chance to Stun for 2 Seconds",
   "template_raw": null,
   "labels": [
    28,
@@ -2531,8 +2531,8 @@
   ]
  },
  "PetThorns_NecroGolem": {
-  "name": "PetThorns NecroGolem",
-  "text": "PetThorns NecroGolem",
+  "name": "Necro Golem Inherit +X% of Your Thorns",
+  "text": "Necro Golem Inherit +X% of Your Thorns",
   "template_raw": null,
   "labels": [
    30,
@@ -2543,8 +2543,8 @@
   ]
  },
  "PetThorns_NecroMage": {
-  "name": "PetThorns NecroMage",
-  "text": "PetThorns NecroMage",
+  "name": "Necro Mage Inherit +X% of Your Thorns",
+  "text": "Necro Mage Inherit +X% of Your Thorns",
   "template_raw": null,
   "labels": [
    16,
@@ -2555,8 +2555,8 @@
   ]
  },
  "PetThorns_NecroWarrior": {
-  "name": "PetThorns NecroWarrior",
-  "text": "PetThorns NecroWarrior",
+  "name": "Necro Warrior Inherit +X% of Your Thorns",
+  "text": "Necro Warrior Inherit +X% of Your Thorns",
   "template_raw": null,
   "labels": [
    28,
@@ -2585,8 +2585,8 @@
   "classes": null
  },
  "Resistance_Jewelry_Single_Cold": {
-  "name": "Resistance Jewelry Single Cold",
-  "text": "Resistance Jewelry Single Cold",
+  "name": "Cold Resistance",
+  "text": "+X Cold Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2594,8 +2594,8 @@
   "classes": null
  },
  "Resistance_Jewelry_Single_Fire": {
-  "name": "Resistance Jewelry Single Fire",
-  "text": "Resistance Jewelry Single Fire",
+  "name": "Fire Resistance",
+  "text": "+X Fire Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2603,8 +2603,8 @@
   "classes": null
  },
  "Resistance_Jewelry_Single_Lightning": {
-  "name": "Resistance Jewelry Single Lightning",
-  "text": "Resistance Jewelry Single Lightning",
+  "name": "Lightning Resistance",
+  "text": "+X Lightning Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2612,8 +2612,8 @@
   "classes": null
  },
  "Resistance_Jewelry_Single_Poison": {
-  "name": "Resistance Jewelry Single Poison",
-  "text": "Resistance Jewelry Single Poison",
+  "name": "Poison Resistance",
+  "text": "+X Poison Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2621,8 +2621,8 @@
   "classes": null
  },
  "Resistance_Jewelry_Single_Shadow": {
-  "name": "Resistance Jewelry Single Shadow",
-  "text": "Resistance Jewelry Single Shadow",
+  "name": "Shadow Resistance",
+  "text": "+X Shadow Resistance",
   "template_raw": null,
   "labels": [
    19
@@ -2630,8 +2630,8 @@
   "classes": null
  },
  "Resistance_Single_Fire": {
-  "name": "Resistance Single Fire",
-  "text": "Resistance Single Fire",
+  "name": "Fire Resistance",
+  "text": "+X Fire Resistance",
   "template_raw": null,
   "labels": [
    16,
@@ -2642,8 +2642,8 @@
   "classes": null
  },
  "Resistance_Single_Frost": {
-  "name": "Resistance Single Frost",
-  "text": "Resistance Single Frost",
+  "name": "Frost Resistance",
+  "text": "+X Frost Resistance",
   "template_raw": null,
   "labels": [
    16,
@@ -2654,8 +2654,8 @@
   "classes": null
  },
  "Resistance_Single_Lightning": {
-  "name": "Resistance Single Lightning",
-  "text": "Resistance Single Lightning",
+  "name": "Lightning Resistance",
+  "text": "+X Lightning Resistance",
   "template_raw": null,
   "labels": [
    16,
@@ -2666,8 +2666,8 @@
   "classes": null
  },
  "Resistance_Single_Poison": {
-  "name": "Resistance Single Poison",
-  "text": "Resistance Single Poison",
+  "name": "Poison Resistance",
+  "text": "+X Poison Resistance",
   "template_raw": null,
   "labels": [
    16,
@@ -2678,8 +2678,8 @@
   "classes": null
  },
  "Resistance_Single_Shadow": {
-  "name": "Resistance Single Shadow",
-  "text": "Resistance Single Shadow",
+  "name": "Shadow Resistance",
+  "text": "+X Shadow Resistance",
   "template_raw": null,
   "labels": [
    16,
@@ -2700,8 +2700,8 @@
   "classes": null
  },
  "Resource_Cost_Reduction_Barbarian": {
-  "name": "Resource Cost Reduction Barbarian",
-  "text": "Resource Cost Reduction Barbarian",
+  "name": "Barbarian Cost Reduction",
+  "text": "X% Barbarian Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2711,8 +2711,8 @@
   ]
  },
  "Resource_Cost_Reduction_Barbarian_Lesser": {
-  "name": "Resource Cost Reduction Barbarian Lesser",
-  "text": "Resource Cost Reduction Barbarian Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29
@@ -2722,8 +2722,8 @@
   ]
  },
  "Resource_Cost_Reduction_Druid": {
-  "name": "Resource Cost Reduction Druid",
-  "text": "Resource Cost Reduction Druid",
+  "name": "Druid Cost Reduction",
+  "text": "X% Druid Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2733,8 +2733,8 @@
   ]
  },
  "Resource_Cost_Reduction_Druid_Lesser": {
-  "name": "Resource Cost Reduction Druid Lesser",
-  "text": "Resource Cost Reduction Druid Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29,
@@ -2745,8 +2745,8 @@
   ]
  },
  "Resource_Cost_Reduction_Necromancer": {
-  "name": "Resource Cost Reduction Necromancer",
-  "text": "Resource Cost Reduction Necromancer",
+  "name": "Necromancer Cost Reduction",
+  "text": "X% Necromancer Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2756,8 +2756,8 @@
   ]
  },
  "Resource_Cost_Reduction_Necromancer_Lesser": {
-  "name": "Resource Cost Reduction Necromancer Lesser",
-  "text": "Resource Cost Reduction Necromancer Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29,
@@ -2768,8 +2768,8 @@
   ]
  },
  "Resource_Cost_Reduction_Rogue": {
-  "name": "Resource Cost Reduction Rogue",
-  "text": "Resource Cost Reduction Rogue",
+  "name": "Rogue Cost Reduction",
+  "text": "X% Rogue Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2779,8 +2779,8 @@
   ]
  },
  "Resource_Cost_Reduction_Rogue_Lesser": {
-  "name": "Resource Cost Reduction Rogue Lesser",
-  "text": "Resource Cost Reduction Rogue Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29
@@ -2790,8 +2790,8 @@
   ]
  },
  "Resource_Cost_Reduction_Sorcerer": {
-  "name": "Resource Cost Reduction Sorcerer",
-  "text": "Resource Cost Reduction Sorcerer",
+  "name": "Sorcerer Cost Reduction",
+  "text": "X% Sorcerer Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2801,8 +2801,8 @@
   ]
  },
  "Resource_Cost_Reduction_Sorcerer_Lesser": {
-  "name": "Resource Cost Reduction Sorcerer Lesser",
-  "text": "Resource Cost Reduction Sorcerer Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29,
@@ -2813,8 +2813,8 @@
   ]
  },
  "Resource_Cost_Reduction_Spiritborn": {
-  "name": "Resource Cost Reduction Spiritborn",
-  "text": "Resource Cost Reduction Spiritborn",
+  "name": "Spiritborn Cost Reduction",
+  "text": "X% Spiritborn Cost Reduction",
   "template_raw": null,
   "labels": [
    26
@@ -2824,8 +2824,8 @@
   ]
  },
  "Resource_Cost_Reduction_Spiritborn_Lesser": {
-  "name": "Resource Cost Reduction Spiritborn Lesser",
-  "text": "Resource Cost Reduction Spiritborn Lesser",
+  "name": "Lesser Cost Reduction",
+  "text": "X% Lesser Cost Reduction",
   "template_raw": null,
   "labels": [
    29,
@@ -2836,8 +2836,8 @@
   ]
  },
  "Resource_MaxEnergy": {
-  "name": "Resource MaxEnergy",
-  "text": "Resource MaxEnergy",
+  "name": "Maximum Max Energy",
+  "text": "+X Maximum Max Energy",
   "template_raw": null,
   "labels": [
    16
@@ -2847,8 +2847,8 @@
   ]
  },
  "Resource_MaxEnergy_Jewelry": {
-  "name": "Resource MaxEnergy Jewelry",
-  "text": "Resource MaxEnergy Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2858,8 +2858,8 @@
   ]
  },
  "Resource_MaxEssence": {
-  "name": "Resource MaxEssence",
-  "text": "Resource MaxEssence",
+  "name": "Maximum Max Essence",
+  "text": "+X Maximum Max Essence",
   "template_raw": null,
   "labels": [
    16
@@ -2869,8 +2869,8 @@
   ]
  },
  "Resource_MaxEssence_Jewelry": {
-  "name": "Resource MaxEssence Jewelry",
-  "text": "Resource MaxEssence Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2880,8 +2880,8 @@
   ]
  },
  "Resource_MaxFury": {
-  "name": "Resource MaxFury",
-  "text": "Resource MaxFury",
+  "name": "Maximum Max Fury",
+  "text": "+X Maximum Max Fury",
   "template_raw": null,
   "labels": [
    16
@@ -2891,8 +2891,8 @@
   ]
  },
  "Resource_MaxFury_Jewelry": {
-  "name": "Resource MaxFury Jewelry",
-  "text": "Resource MaxFury Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2902,8 +2902,8 @@
   ]
  },
  "Resource_MaxMana": {
-  "name": "Resource MaxMana",
-  "text": "Resource MaxMana",
+  "name": "Maximum Max Mana",
+  "text": "+X Maximum Max Mana",
   "template_raw": null,
   "labels": [
    16
@@ -2913,8 +2913,8 @@
   ]
  },
  "Resource_MaxMana_Jewelry": {
-  "name": "Resource MaxMana Jewelry",
-  "text": "Resource MaxMana Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2924,8 +2924,8 @@
   ]
  },
  "Resource_MaxSpirit": {
-  "name": "Resource MaxSpirit",
-  "text": "Resource MaxSpirit",
+  "name": "Maximum Max Spirit",
+  "text": "+X Maximum Max Spirit",
   "template_raw": null,
   "labels": [
    16
@@ -2935,8 +2935,8 @@
   ]
  },
  "Resource_MaxSpirit_Jewelry": {
-  "name": "Resource MaxSpirit Jewelry",
-  "text": "Resource MaxSpirit Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2946,8 +2946,8 @@
   ]
  },
  "Resource_MaxVigor": {
-  "name": "Resource MaxVigor",
-  "text": "Resource MaxVigor",
+  "name": "Maximum Max Vigor",
+  "text": "+X Maximum Max Vigor",
   "template_raw": null,
   "labels": [
    16
@@ -2955,8 +2955,8 @@
   "classes": []
  },
  "Resource_MaxVigor_Jewelry": {
-  "name": "Resource MaxVigor Jewelry",
-  "text": "Resource MaxVigor Jewelry",
+  "name": "Maximum Jewelry",
+  "text": "+X Maximum Jewelry",
   "template_raw": null,
   "labels": [
    19
@@ -2964,8 +2964,8 @@
   "classes": []
  },
  "Resource_On_Kill_Energy": {
-  "name": "Resource On Kill Energy",
-  "text": "Resource On Kill Energy",
+  "name": "Energy On Kill",
+  "text": "X Energy On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -2976,8 +2976,8 @@
   ]
  },
  "Resource_On_Kill_Essence": {
-  "name": "Resource On Kill Essence",
-  "text": "Resource On Kill Essence",
+  "name": "Essence On Kill",
+  "text": "X Essence On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -2988,8 +2988,8 @@
   ]
  },
  "Resource_On_Kill_Fury": {
-  "name": "Resource On Kill Fury",
-  "text": "Resource On Kill Fury",
+  "name": "Fury On Kill",
+  "text": "X Fury On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -3000,8 +3000,8 @@
   ]
  },
  "Resource_On_Kill_Mana": {
-  "name": "Resource On Kill Mana",
-  "text": "Resource On Kill Mana",
+  "name": "Mana On Kill",
+  "text": "X Mana On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -3012,8 +3012,8 @@
   ]
  },
  "Resource_On_Kill_Spirit": {
-  "name": "Resource On Kill Spirit",
-  "text": "Resource On Kill Spirit",
+  "name": "Spirit On Kill",
+  "text": "X Spirit On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -3024,8 +3024,8 @@
   ]
  },
  "Resource_On_Kill_Vigor": {
-  "name": "Resource On Kill Vigor",
-  "text": "Resource On Kill Vigor",
+  "name": "Vigor On Kill",
+  "text": "X Vigor On Kill",
   "template_raw": null,
   "labels": [
    16,
@@ -3034,8 +3034,8 @@
   "classes": []
  },
  "Resource_Reduction_Storm": {
-  "name": "Resource Reduction Storm",
-  "text": "Resource Reduction Storm",
+  "name": "Storm Cooldown Reduction",
+  "text": "X% Storm Cooldown Reduction",
   "template_raw": null,
   "labels": [
    28,
@@ -3111,8 +3111,8 @@
   ]
  },
  "SkillRankBonus_Barb_Category_Brawling": {
-  "name": "SkillRankBonus Barb Category Brawling",
-  "text": "SkillRankBonus Barb Category Brawling",
+  "name": "to Brawling Skills",
+  "text": "+X to Brawling Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3122,8 +3122,8 @@
   ]
  },
  "SkillRankBonus_Barb_Category_WeaponMastery": {
-  "name": "SkillRankBonus Barb Category WeaponMastery",
-  "text": "SkillRankBonus Barb Category WeaponMastery",
+  "name": "to Weapon Mastery Skills",
+  "text": "+X to Weapon Mastery Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3309,8 +3309,8 @@
   ]
  },
  "SkillRankBonus_Druid_Category_Companion": {
-  "name": "SkillRankBonus Druid Category Companion",
-  "text": "SkillRankBonus Druid Category Companion",
+  "name": "to Companion Skills",
+  "text": "+X to Companion Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3320,8 +3320,8 @@
   ]
  },
  "SkillRankBonus_Druid_Category_Wrath": {
-  "name": "SkillRankBonus Druid Category Wrath",
-  "text": "SkillRankBonus Druid Category Wrath",
+  "name": "to Wrath Skills",
+  "text": "+X to Wrath Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3507,8 +3507,8 @@
   ]
  },
  "SkillRankBonus_Generic_Category_Basic": {
-  "name": "SkillRankBonus Generic Category Basic",
-  "text": "SkillRankBonus Generic Category Basic",
+  "name": "to Basic Skills",
+  "text": "+X to Basic Skills",
   "template_raw": null,
   "labels": [
    8
@@ -3523,8 +3523,8 @@
   ]
  },
  "SkillRankBonus_Generic_Category_Core": {
-  "name": "SkillRankBonus Generic Category Core",
-  "text": "SkillRankBonus Generic Category Core",
+  "name": "to Core Skills",
+  "text": "+X to Core Skills",
   "template_raw": null,
   "labels": [
    28
@@ -3539,8 +3539,8 @@
   ]
  },
  "SkillRankBonus_Generic_Category_Defensive": {
-  "name": "SkillRankBonus Generic Category Defensive",
-  "text": "SkillRankBonus Generic Category Defensive",
+  "name": "to Defensive Skills",
+  "text": "+X to Defensive Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3597,8 +3597,8 @@
   ]
  },
  "SkillRankBonus_Necro_Category_Corpse": {
-  "name": "SkillRankBonus Necro Category Corpse",
-  "text": "SkillRankBonus Necro Category Corpse",
+  "name": "to Corpse Skills",
+  "text": "+X to Corpse Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3608,8 +3608,8 @@
   ]
  },
  "SkillRankBonus_Necro_Category_Curse": {
-  "name": "SkillRankBonus Necro Category Curse",
-  "text": "SkillRankBonus Necro Category Curse",
+  "name": "to Curse Skills",
+  "text": "+X to Curse Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3619,8 +3619,8 @@
   ]
  },
  "SkillRankBonus_Necro_Category_Macabre": {
-  "name": "SkillRankBonus Necro Category Macabre",
-  "text": "SkillRankBonus Necro Category Macabre",
+  "name": "to Macabre Skills",
+  "text": "+X to Macabre Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3762,8 +3762,8 @@
   ]
  },
  "SkillRankBonus_Rogue_Category_Agility": {
-  "name": "SkillRankBonus Rogue Category Agility",
-  "text": "SkillRankBonus Rogue Category Agility",
+  "name": "to Agility Skills",
+  "text": "+X to Agility Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3773,8 +3773,8 @@
   ]
  },
  "SkillRankBonus_Rogue_Category_Imbuements": {
-  "name": "SkillRankBonus Rogue Category Imbuements",
-  "text": "SkillRankBonus Rogue Category Imbuements",
+  "name": "to Imbuements Skills",
+  "text": "+X to Imbuements Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3784,8 +3784,8 @@
   ]
  },
  "SkillRankBonus_Rogue_Category_Subterfuge": {
-  "name": "SkillRankBonus Rogue Category Subterfuge",
-  "text": "SkillRankBonus Rogue Category Subterfuge",
+  "name": "to Subterfuge Skills",
+  "text": "+X to Subterfuge Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3960,8 +3960,8 @@
   ]
  },
  "SkillRankBonus_Sorc_Category_Conjuration": {
-  "name": "SkillRankBonus Sorc Category Conjuration",
-  "text": "SkillRankBonus Sorc Category Conjuration",
+  "name": "to Conjuration Skills",
+  "text": "+X to Conjuration Skills",
   "template_raw": null,
   "labels": [
    26
@@ -3971,8 +3971,8 @@
   ]
  },
  "SkillRankBonus_Sorc_Category_Mastery": {
-  "name": "SkillRankBonus Sorc Category Mastery",
-  "text": "SkillRankBonus Sorc Category Mastery",
+  "name": "to Mastery Skills",
+  "text": "+X to Mastery Skills",
   "template_raw": null,
   "labels": [
    26

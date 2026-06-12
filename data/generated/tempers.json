@@ -84,7 +84,7 @@
    },
    {
     "id": "Tempered_Damage_Barb_DoT_Bleed_Tier3",
-    "text": "Damage Barb DoT Bleed"
+    "text": "+X% Bleed Damage Over Time"
    }
   ]
  },
@@ -97,15 +97,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Barb_With2HBludgeon_Tier3",
-    "text": "Damage Barb With2HBludgeon"
+    "text": "+X% Damage with 2HBludgeon"
    },
    {
     "id": "Tempered_Damage_Barb_With2HSlash_Tier3",
-    "text": "Damage Barb With2HSlash"
+    "text": "+X% Damage with 2HSlash"
    },
    {
     "id": "Tempered_Damage_BarbRogue_WithDualWield_Tier3",
-    "text": "Damage BarbRogue WithDualWield"
+    "text": "+X% Damage with Dual Wield"
    }
   ]
  },
@@ -118,19 +118,19 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Barb_Tag_WeaponMastery_Tier3",
-    "text": "Damage Barb Tag WeaponMastery"
+    "text": "+X% Weapon Mastery Damage"
    },
    {
     "id": "Tempered_Damage_Barb_Tag_Brawling_Tier3",
-    "text": "Damage Barb Tag Brawling"
+    "text": "+X% Brawling Damage"
    },
    {
     "id": "Tempered_Damage_Barb_Tag_Ancient_Tier3",
-    "text": "Damage Barb Tag Ancient"
+    "text": "+X% Ancient Damage"
    },
    {
     "id": "Tempered_Damage_Barb_Tag_Earthquake_Tier3",
-    "text": "Damage Barb Tag Earthquake"
+    "text": "+X% Earthquake Damage"
    }
   ]
  },
@@ -177,7 +177,7 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Barb_WeaponMastery_Tier3",
-    "text": "CDR Tag Barb WeaponMastery"
+    "text": "X% Barb Weapon Mastery Cooldown Reduction"
    },
    {
     "id": "Tempered_CDR_Skill_Barb_DeathBlow_Tier3",
@@ -202,7 +202,7 @@
   "affixes": [
    {
     "id": "Tempered_Resource_Gain_Generic_Tag_Basics_Tier3",
-    "text": "Resource Gain Generic Tag Basics"
+    "text": "X% Basics Resource Generation"
    }
   ]
  },
@@ -257,7 +257,7 @@
   "affixes": [
    {
     "id": "Tempered_Duration_Generic_CC_Stun_Tier3",
-    "text": "Duration Generic CC Stun"
+    "text": "+X% Stun Duration"
    }
   ]
  },
@@ -610,19 +610,19 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Druid_Tag_Earth_Tier3",
-    "text": "Damage Druid Tag Earth"
+    "text": "+X% Earth Damage"
    },
    {
     "id": "Tempered_Damage_Druid_Tag_Versatile_Tier3",
-    "text": "Damage Druid Tag Versatile"
+    "text": "+X% Versatile Damage"
    },
    {
     "id": "Tempered_Damage_Druid_Tag_Storm_Tier3",
-    "text": "Damage Druid Tag Storm"
+    "text": "+X% Storm Damage"
    },
    {
     "id": "Tempered_Damage_Druid_Tag_Companion_Tier3",
-    "text": "Damage Druid Tag Companion"
+    "text": "+X% Companion Damage"
    }
   ]
  },
@@ -635,15 +635,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Druid_Tag_Human_Tier3",
-    "text": "Damage Druid Tag Human"
+    "text": "+X% Human Damage"
    },
    {
     "id": "Tempered_Damage_Druid_Tag_Werebear_Tier3",
-    "text": "Damage Druid Tag Werebear"
+    "text": "+X% Werebear Damage"
    },
    {
     "id": "Tempered_Damage_Druid_Tag_Werewolf_Tier3",
-    "text": "Damage Druid Tag Werewolf"
+    "text": "+X% Werewolf Damage"
    }
   ]
  },
@@ -656,11 +656,11 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Druid_Tag_Storm_Tier3",
-    "text": "Damage Druid Tag Storm"
+    "text": "+X% Storm Damage"
    },
    {
     "id": "Tempered_CritChance_Druid_Tag_Storm_Tier3",
-    "text": "CritChance Druid Tag Storm"
+    "text": "+X% Storm Critical Strike Chance"
    }
   ]
  },
@@ -673,11 +673,11 @@
   "affixes": [
    {
     "id": "Tempered_AttackSpeed_Druid_Tag_Wolf_Tier3",
-    "text": "AttackSpeed Druid Tag Wolf"
+    "text": "+X% Wolf Attack Speed"
    },
    {
     "id": "Tempered_CritChance_Druid_Tag_Wolf_Tier3",
-    "text": "CritChance Druid Tag Wolf"
+    "text": "+X% Wolf Critical Strike Chance"
    }
   ]
  },
@@ -690,7 +690,7 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Druid_Companions_Tier3",
-    "text": "CDR Tag Druid Companions"
+    "text": "X% Druid Companions Cooldown Reduction"
    }
   ]
  },
@@ -749,7 +749,7 @@
   "affixes": [
    {
     "id": "Tempered_Resource_After_Tag_Druid_Wrath_Tier3",
-    "text": "Resource After Tag Druid Wrath"
+    "text": "Casting Druid Wrath Skills Restores +X Primary Resource"
    }
   ]
  },
@@ -940,27 +940,27 @@
   "affixes": [
    {
     "id": "Tempered_Generic_Resistance_Single_Fire_Tier3",
-    "text": "Generic Resistance Single Fire"
+    "text": "+X Fire Resistance"
    },
    {
     "id": "Tempered_Generic_Resistance_Single_Lightning_Tier3",
-    "text": "Generic Resistance Single Lightning"
+    "text": "+X Lightning Resistance"
    },
    {
     "id": "Tempered_Generic_Resistance_Single_Cold_Tier3",
-    "text": "Generic Resistance Single Cold"
+    "text": "+X Cold Resistance"
    },
    {
     "id": "Tempered_Generic_Resistance_Single_Poison_Tier3",
-    "text": "Generic Resistance Single Poison"
+    "text": "+X Poison Resistance"
    },
    {
     "id": "Tempered_Generic_Resistance_Single_Shadow_Tier3",
-    "text": "Generic Resistance Single Shadow"
+    "text": "+X Shadow Resistance"
    },
    {
     "id": "Tempered_Generic_Resistance_Single_Physical_Tier3",
-    "text": "Generic Resistance Single Physical"
+    "text": "+X Physical Resistance"
    }
   ]
  },
@@ -1002,7 +1002,7 @@
    },
    {
     "id": "Tempered_CDR_Tag_Generic_Mobility_Tier3",
-    "text": "CDR Tag Generic Mobility"
+    "text": "X% Generic Mobility Cooldown Reduction"
    },
    {
     "id": "Tempered_Generic_Evade_CDR_Tier3",
@@ -1036,19 +1036,19 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Generic_Type_Physical_Tier3",
-    "text": "Damage Generic Type Physical"
+    "text": "+X% Physical Damage"
    },
    {
     "id": "Tempered_Damage_Generic_Type_Fire_Tier3",
-    "text": "Damage Generic Type Fire"
+    "text": "+X% Fire Damage"
    },
    {
     "id": "Tempered_Damage_Generic_Type_Lightning_Tier3",
-    "text": "Damage Generic Type Lightning"
+    "text": "+X% Lightning Damage"
    },
    {
     "id": "Tempered_Damage_Generic_Type_Holy_Tier3",
-    "text": "Damage Generic Type Holy"
+    "text": "+X% Holy Damage"
    }
   ]
  },
@@ -1059,15 +1059,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Generic_Type_Cold_Tier3",
-    "text": "Damage Generic Type Cold"
+    "text": "+X% Cold Damage"
    },
    {
     "id": "Tempered_Damage_Generic_Type_Poison_Tier3",
-    "text": "Damage Generic Type Poison"
+    "text": "+X% Poison Damage"
    },
    {
     "id": "Tempered_Damage_Generic_Type_Shadow_Tier3",
-    "text": "Damage Generic Type Shadow"
+    "text": "+X% Shadow Damage"
    }
   ]
  },
@@ -1189,7 +1189,7 @@
    },
    {
     "id": "Tempered_Damage_Generic_LuckHit_Weakened_BarbRogue_Tier3",
-    "text": "Damage Generic LuckHit Weakened BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    }
   ]
  },
@@ -1223,15 +1223,15 @@
   "affixes": [
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Physical_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Physical"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Physical Damage"
    },
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Fire_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Fire"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Fire Damage"
    },
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Lightning_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Lightning"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Lightning Damage"
    }
   ]
  },
@@ -1242,15 +1242,15 @@
   "affixes": [
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Cold_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Cold"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Cold Damage"
    },
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Poison_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Poison"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Poison Damage"
    },
    {
     "id": "Tempered_Generic_LuckyHit_FlatDamage_ElementalSurge_Shadow_Tier3",
-    "text": "Generic LuckyHit FlatDamage ElementalSurge Shadow"
+    "text": "Lucky Hit: Up to a 40% Chance to Deal +X Shadow Damage"
    }
   ]
  },
@@ -1261,23 +1261,23 @@
   "affixes": [
    {
     "id": "Tempered_Generic_LuckyHit_Daze_BarbRogue_Tier3",
-    "text": "Generic LuckyHit Daze BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Freeze_BarbRogue_Tier3",
-    "text": "Generic LuckyHit Freeze BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Immobilize_BarbRogue_Tier3",
-    "text": "Generic LuckyHit Immobilize BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Slow_BarbRogue_Tier3",
-    "text": "Generic LuckyHit Slow BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Stun_BarbRogue_Tier3",
-    "text": "Generic LuckyHit Stun BarbRogue"
+    "text": "Lucky Hit: Up to a +X% Chance to Barb Rogue for 2 Seconds"
    }
   ]
  },
@@ -1288,23 +1288,23 @@
   "affixes": [
    {
     "id": "Tempered_Generic_LuckyHit_Daze_Tier3",
-    "text": "Generic LuckyHit Daze"
+    "text": "Lucky Hit: Up to a +X% Chance to Daze for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Freeze_Tier3",
-    "text": "Generic LuckyHit Freeze"
+    "text": "Lucky Hit: Up to a +X% Chance to Freeze for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Immobilize_Tier3",
-    "text": "Generic LuckyHit Immobilize"
+    "text": "Lucky Hit: Up to a +X% Chance to Immobilize for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Slow_Tier3",
-    "text": "Generic LuckyHit Slow"
+    "text": "Lucky Hit: Up to a +X% Chance to Slow for 2 Seconds"
    },
    {
     "id": "Tempered_Generic_LuckyHit_Stun_Tier3",
-    "text": "Generic LuckyHit Stun"
+    "text": "Lucky Hit: Up to a +X% Chance to Stun for 2 Seconds"
    }
   ]
  },
@@ -1401,7 +1401,7 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Necro_Tag_Summoning_Tier3",
-    "text": "Damage Necro Tag Summoning"
+    "text": "+X% Summoning Damage"
    }
   ]
  },
@@ -1414,11 +1414,11 @@
   "affixes": [
    {
     "id": "Tempered_AttackSpeed_Necro_Tag_Blood_Tier3",
-    "text": "AttackSpeed Necro Tag Blood"
+    "text": "+X% Blood Attack Speed"
    },
    {
     "id": "Tempered_Damage_Necro_Tag_Blood_Tier3",
-    "text": "Damage Necro Tag Blood"
+    "text": "+X% Blood Damage"
    },
    {
     "id": "Tempered_OverpowerDamage_Necro_Tag_Blood_Tier3",
@@ -1439,15 +1439,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Necro_Tag_Bone_Tier3",
-    "text": "Damage Necro Tag Bone"
+    "text": "+X% Bone Damage"
    },
    {
     "id": "Tempered_CritChance_Necro_Tag_Bone_Tier3",
-    "text": "CritChance Necro Tag Bone"
+    "text": "+X% Bone Critical Strike Chance"
    },
    {
     "id": "Tempered_CritDamage_Necro_Tag_Bone_Tier3",
-    "text": "CritDamage Necro Tag Bone"
+    "text": "+X% Bone Critical Strike Damage"
    }
   ]
  },
@@ -1460,11 +1460,11 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Necro_Tag_Macabre_Tier3",
-    "text": "Damage Necro Tag Macabre"
+    "text": "+X% Macabre Damage"
    },
    {
     "id": "Tempered_Damage_Necro_Tag_Darkness_Tier3",
-    "text": "Damage Necro Tag Darkness"
+    "text": "+X% Darkness Damage"
    }
   ]
  },
@@ -1477,15 +1477,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Necro_Tag_Blood_Tier3",
-    "text": "Damage Necro Tag Blood"
+    "text": "+X% Blood Damage"
    },
    {
     "id": "Tempered_Damage_Necro_Tag_Bone_Tier3",
-    "text": "Damage Necro Tag Bone"
+    "text": "+X% Bone Damage"
    },
    {
     "id": "Tempered_Damage_Necro_Tag_Summoning_Tier3",
-    "text": "Damage Necro Tag Summoning"
+    "text": "+X% Summoning Damage"
    }
   ]
  },
@@ -1498,15 +1498,15 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Generic_Ultimate_Tier3",
-    "text": "CDR Tag Generic Ultimate"
+    "text": "X% Generic Ultimate Cooldown Reduction"
    },
    {
     "id": "Tempered_Resource_WithWeapon_Necro_TwoHand_Tier3",
-    "text": "Resource WithWeapon Necro TwoHand"
+    "text": "+X% Resource Generation with Weapon Necro Two Hand"
    },
    {
     "id": "Tempered_Resource_WithWeapon_Necro_Shield_Tier3",
-    "text": "Resource WithWeapon Necro Shield"
+    "text": "+X% Resource Generation with Weapon Necro Shield"
    }
   ]
  },
@@ -1519,7 +1519,7 @@
   "affixes": [
    {
     "id": "Tempered_Resource_After_Tag_Necro_Macabre_Tier3",
-    "text": "Resource After Tag Necro Macabre"
+    "text": "Casting Necro Macabre Skills Restores +X Primary Resource"
    }
   ]
  },
@@ -1532,7 +1532,7 @@
   "affixes": [
    {
     "id": "Tempered_Resource_Gain_Generic_Tag_Basics_Tier3",
-    "text": "Resource Gain Generic Tag Basics"
+    "text": "X% Basics Resource Generation"
    }
   ]
  },
@@ -1587,7 +1587,7 @@
   "affixes": [
    {
     "id": "Tempered_Duration_Tag_Necro_Curse_Tier3",
-    "text": "Duration Tag Necro Curse"
+    "text": "+X% Necro Curse Duration"
    }
   ]
  },
@@ -1886,11 +1886,11 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Tag_Paladin_Disciple_Tier3",
-    "text": "Damage Tag Paladin Disciple"
+    "text": "+X% Paladin Disciple Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Tag_Zealot_Paladin_Tier3",
-    "text": "Offensive Damage Tag Zealot Paladin"
+    "text": "+X% Zealot Paladin Damage"
    },
    {
     "id": "Tempered_Damage_WhileArbiter_Paladin_Tier3",
@@ -1911,15 +1911,15 @@
   "affixes": [
    {
     "id": "Tempered_Offensive_Damage_Tag_Juggernaut_Paladin_Tier3",
-    "text": "Offensive Damage Tag Juggernaut Paladin"
+    "text": "+X% Juggernaut Paladin Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Tag_Judicator_Paladin_Tier3",
-    "text": "Offensive Damage Tag Judicator Paladin"
+    "text": "+X% Judicator Paladin Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Tag_Justice_Paladin_Tier3",
-    "text": "Offensive Damage Tag Justice Paladin"
+    "text": "+X% Justice Paladin Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Weakened_Zealot_Paladin_Tier3",
@@ -1936,15 +1936,15 @@
   "affixes": [
    {
     "id": "Tempered_Offensive_CritChance_Tag_Zealot_Paladin_Tier3",
-    "text": "Offensive CritChance Tag Zealot Paladin"
+    "text": "+X% Zealot Paladin Critical Strike Chance"
    },
    {
     "id": "Tempered_Offensive_CritDamage_Tag_Zealot_Paladin_Tier3",
-    "text": "Offensive CritDamage Tag Zealot Paladin"
+    "text": "+X% Zealot Paladin Critical Strike Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Tag_Zealot_Paladin_Tier3",
-    "text": "Offensive Damage Tag Zealot Paladin"
+    "text": "+X% Zealot Paladin Damage"
    },
    {
     "id": "Tempered_Offensive_Damage_Weakened_Zealot_Paladin_Tier3",
@@ -1965,7 +1965,7 @@
    },
    {
     "id": "Tempered_Resource_After_Tag_CDR_Justice_Paladin_Tier3",
-    "text": "Resource After Tag CDR Justice Paladin"
+    "text": "X% CDR Justice Paladin Cooldown Reduction"
    },
    {
     "id": "Tempered_Resource_CDR_Paladin_ArbiterofJustice_Tier3",
@@ -1986,7 +1986,7 @@
    },
    {
     "id": "Tempered_Resource_After_Tag_Paladin_Justice_Tier3",
-    "text": "Resource After Tag Paladin Justice"
+    "text": "Casting Paladin Justice Skills Restores +X Primary Resource"
    },
    {
     "id": "Tempered_Resource_CDR_Paladin_HeavensFury_Tier3",
@@ -2007,7 +2007,7 @@
    },
    {
     "id": "Tempered_Resource_CDR_Valor_Tier3",
-    "text": "Resource CDR Valor"
+    "text": "X% Valor Cooldown Reduction"
    },
    {
     "id": "Tempered_Resource_CDR_Paladin_Fortress_Tier3",
@@ -2028,7 +2028,7 @@
    },
    {
     "id": "Tempered_Resource_After_Tag_Paladin_Valor_Tier3",
-    "text": "Resource After Tag Paladin Valor"
+    "text": "Casting Paladin Valor Skills Restores +X Primary Resource"
    },
    {
     "id": "Tempered_Resource_CDR_Paladin_Zenith_Tier3",
@@ -2326,15 +2326,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Rogue_Tag_Cutthroat_Tier3",
-    "text": "Damage Rogue Tag Cutthroat"
+    "text": "+X% Cutthroat Damage"
    },
    {
     "id": "Tempered_AttackSpeed_Rogue_Tag_Cutthroat_Tier3",
-    "text": "AttackSpeed Rogue Tag Cutthroat"
+    "text": "+X% Cutthroat Attack Speed"
    },
    {
     "id": "Tempered_CritChance_Rogue_Tag_Cutthroat_Tier3",
-    "text": "CritChance Rogue Tag Cutthroat"
+    "text": "+X% Cutthroat Critical Strike Chance"
    }
   ]
  },
@@ -2347,11 +2347,11 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Rogue_Tag_Marksman_Tier3",
-    "text": "Damage Rogue Tag Marksman"
+    "text": "+X% Marksman Damage"
    },
    {
     "id": "Tempered_CritChance_Rogue_Tag_Marksman_Tier3",
-    "text": "CritChance Rogue Tag Marksman"
+    "text": "+X% Marksman Critical Strike Chance"
    }
   ]
  },
@@ -2368,7 +2368,7 @@
    },
    {
     "id": "Tempered_Resource_After_Tag_Rogue_Ultimate_Tier3",
-    "text": "Resource After Tag Rogue Ultimate"
+    "text": "Casting Rogue Ultimate Skills Restores +X Primary Resource"
    }
   ]
  },
@@ -2410,7 +2410,7 @@
    },
    {
     "id": "Tempered_Damage_Rogue_Tag_Shade_Tier3",
-    "text": "Damage Rogue Tag Shade"
+    "text": "+X% Shade Damage"
    }
   ]
  },
@@ -2423,7 +2423,7 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Rogue_Tag_Trap_Tier3",
-    "text": "Damage Rogue Tag Trap"
+    "text": "+X% Trap Damage"
    },
    {
     "id": "Tempered_ClassMechanic_Rogue_TrapArmTime_Tier3",
@@ -2431,7 +2431,7 @@
    },
    {
     "id": "Tempered_Damage_Rogue_Tag_Grenade_Tier3",
-    "text": "Damage Rogue Tag Grenade"
+    "text": "+X% Grenade Damage"
    }
   ]
  },
@@ -2444,15 +2444,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Rogue_Tag_Cutthroat_Tier3",
-    "text": "Damage Rogue Tag Cutthroat"
+    "text": "+X% Cutthroat Damage"
    },
    {
     "id": "Tempered_Damage_Rogue_Tag_Marksman_Tier3",
-    "text": "Damage Rogue Tag Marksman"
+    "text": "+X% Marksman Damage"
    },
    {
     "id": "Tempered_Damage_Rogue_Tag_Agility_Tier3",
-    "text": "Damage Rogue Tag Agility"
+    "text": "+X% Agility Damage"
    },
    {
     "id": "Tempered_Special_Skill_Rogue_ComboPoint_BonusDamage_Tier3",
@@ -2469,7 +2469,7 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Rogue_Agility_Tier3",
-    "text": "CDR Tag Rogue Agility"
+    "text": "X% Rogue Agility Cooldown Reduction"
    },
    {
     "id": "Tempered_CDR_Skill_Rogue_ShadowStep_Tier3",
@@ -2515,11 +2515,11 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Rogue_Subterfuge_Tier3",
-    "text": "CDR Tag Rogue Subterfuge"
+    "text": "X% Rogue Subterfuge Cooldown Reduction"
    },
    {
     "id": "Tempered_CDR_Tag_Rogue_Trap_Tier3",
-    "text": "CDR Tag Rogue Trap"
+    "text": "X% Rogue Trap Cooldown Reduction"
    },
    {
     "id": "Tempered_CDR_Skill_Rogue_PoisonTrap_Tier3",
@@ -2859,11 +2859,11 @@
   "affixes": [
    {
     "id": "Tempered_CritChance_Sorc_Tag_Frost_Tier3",
-    "text": "CritChance Sorc Tag Frost"
+    "text": "+X% Frost Critical Strike Chance"
    },
    {
     "id": "Tempered_Damage_Generic_to_Frozen_Tier3",
-    "text": "Damage Generic to Frozen"
+    "text": "+X% Damage to Frozen Enemies"
    }
   ]
  },
@@ -2901,15 +2901,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Sorc_Tag_Enchantment_Tier3",
-    "text": "Damage Sorc Tag Enchantment"
+    "text": "+X% Enchantment Damage"
    },
    {
     "id": "Tempered_Damage_Generic_to_Frozen_Tier3",
-    "text": "Damage Generic to Frozen"
+    "text": "+X% Damage to Frozen Enemies"
    },
    {
     "id": "Tempered_Damage_Sorc_Tag_Mastery_Tier3",
-    "text": "Damage Sorc Tag Mastery"
+    "text": "+X% Mastery Damage"
    }
   ]
  },
@@ -2922,19 +2922,19 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Sorc_DoT_Burn_Tier3",
-    "text": "Damage Sorc DoT Burn"
+    "text": "+X% Burn Damage Over Time"
    },
    {
     "id": "Tempered_Damage_Sorc_Tag_Frost_Tier3",
-    "text": "Damage Sorc Tag Frost"
+    "text": "+X% Frost Damage"
    },
    {
     "id": "Tempered_Damage_Sorc_Tag_Pyromancy_Tier3",
-    "text": "Damage Sorc Tag Pyromancy"
+    "text": "+X% Pyromancy Damage"
    },
    {
     "id": "Tempered_Damage_Sorc_Tag_Shock_Tier3",
-    "text": "Damage Sorc Tag Shock"
+    "text": "+X% Shock Damage"
    }
   ]
  },
@@ -3010,15 +3010,15 @@
   "affixes": [
    {
     "id": "Tempered_Duration_Generic_CC_Immobilize_Tier3",
-    "text": "Duration Generic CC Immobilize"
+    "text": "+X% Immobilize Duration"
    },
    {
     "id": "Tempered_Duration_Generic_CC_Stun_Tier3",
-    "text": "Duration Generic CC Stun"
+    "text": "+X% Stun Duration"
    },
    {
     "id": "Tempered_Duration_Generic_CC_FreezeFrozen_Tier3",
-    "text": "Duration Generic CC FreezeFrozen"
+    "text": "+X% Freeze Frozen Duration"
    }
   ]
  },
@@ -3371,19 +3371,19 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Centipede_Tier3",
-    "text": "Damage Spiritborn Tag Centipede"
+    "text": "+X% Centipede Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Eagle_Tier3",
-    "text": "Damage Spiritborn Tag Eagle"
+    "text": "+X% Eagle Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Gorilla_Tier3",
-    "text": "Damage Spiritborn Tag Gorilla"
+    "text": "+X% Gorilla Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Jaguar_Tier3",
-    "text": "Damage Spiritborn Tag Jaguar"
+    "text": "+X% Jaguar Damage"
    }
   ]
  },
@@ -3396,15 +3396,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Focus_Tier3",
-    "text": "Damage Spiritborn Tag Focus"
+    "text": "+X% Focus Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Mobility_Tier3",
-    "text": "Damage Spiritborn Tag Mobility"
+    "text": "+X% Mobility Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Potency_Tier3",
-    "text": "Damage Spiritborn Tag Potency"
+    "text": "+X% Potency Damage"
    }
   ]
  },
@@ -3417,15 +3417,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Defensive_Tier3",
-    "text": "Damage Spiritborn Tag Defensive"
+    "text": "+X% Defensive Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Gorilla_Tier3",
-    "text": "Damage Spiritborn Tag Gorilla"
+    "text": "+X% Gorilla Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Type_KnockDown_Tier3",
-    "text": "Damage Spiritborn Type KnockDown"
+    "text": "+X% Damage to Knock Down Enemies"
    }
   ]
  },
@@ -3438,11 +3438,11 @@
   "affixes": [
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Mobility_Tier3",
-    "text": "Damage Spiritborn Tag Mobility"
+    "text": "+X% Mobility Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Tag_Jaguar_Tier3",
-    "text": "Damage Spiritborn Tag Jaguar"
+    "text": "+X% Jaguar Damage"
    },
    {
     "id": "Tempered_Damage_Spiritborn_Type_Injured_Tier3",
@@ -3467,7 +3467,7 @@
    },
    {
     "id": "Tempered_CDR_Tag_Spiritborn_Potency_Tier3",
-    "text": "CDR Tag Spiritborn Potency"
+    "text": "X% Spiritborn Potency Cooldown Reduction"
    }
   ]
  },
@@ -3480,11 +3480,11 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Spiritborn_Focus_Tier3",
-    "text": "CDR Tag Spiritborn Focus"
+    "text": "X% Spiritborn Focus Cooldown Reduction"
    },
    {
     "id": "Tempered_Resource_After_Tag_Spiritborn_Ultimate_Tier3",
-    "text": "Resource After Tag Spiritborn Ultimate"
+    "text": "Casting Spiritborn Ultimate Skills Restores +X Primary Resource"
    }
   ]
  },
@@ -3526,7 +3526,7 @@
    },
    {
     "id": "Tempered_CDR_Tag_Spiritborn_Defensive_Tier3",
-    "text": "CDR Tag Spiritborn Defensive"
+    "text": "X% Spiritborn Defensive Cooldown Reduction"
    }
   ]
  },
@@ -3539,7 +3539,7 @@
   "affixes": [
    {
     "id": "Tempered_CDR_Tag_Spiritborn_Incarnate_Tier3",
-    "text": "CDR Tag Spiritborn Incarnate"
+    "text": "X% Spiritborn Incarnate Cooldown Reduction"
    }
   ]
  },
@@ -3816,15 +3816,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_War_Tag_Abyss_Tier3",
-    "text": "Damage War Tag Abyss"
+    "text": "+X% Abyss Damage"
    },
    {
     "id": "Tempered_Damage_War_Tag_Hellfire_Tier3",
-    "text": "Damage War Tag Hellfire"
+    "text": "+X% Hellfire Damage"
    },
    {
     "id": "Tempered_Damage_War_Occult_Tier3",
-    "text": "Damage War Occult"
+    "text": "+X% Occult Damage"
    }
   ]
  },
@@ -3837,15 +3837,15 @@
   "affixes": [
    {
     "id": "Tempered_Damage_War_Tag_Demonology_Tier3",
-    "text": "Damage War Tag Demonology"
+    "text": "+X% Demonology Damage"
    },
    {
     "id": "Tempered_Damage_War_Tag_Archfiend_Tier3",
-    "text": "Damage War Tag Archfiend"
+    "text": "+X% Archfiend Damage"
    },
    {
     "id": "Tempered_Damage_War_To_Eviscerated_Tier3",
-    "text": "Damage War To Eviscerated"
+    "text": "+X% Damage to Eviscerated Enemies"
    }
   ]
  },
@@ -3858,7 +3858,7 @@
   "affixes": [
    {
     "id": "Tempered_Damage_War_Tag_Sigil_Tier3",
-    "text": "Damage War Tag Sigil"
+    "text": "+X% Sigil Damage"
    },
    {
     "id": "Tempered_Damage_War_WhileShadowform_Tier3",
@@ -3879,7 +3879,7 @@
   "affixes": [
    {
     "id": "Tempered_Duration_Tag_War_Sigil_Tier3",
-    "text": "Duration Tag War Sigil"
+    "text": "+X% War Sigil Duration"
    }
   ]
  }

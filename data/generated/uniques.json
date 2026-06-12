@@ -321,7 +321,7 @@
   "power_text": "Corpse Explosion consumes up to X additional Corpses around the initial Corpse, gaining X damage and X Size per additional Corpse consumed.",
   "forced_affixes": [
    "+X% Chance for Corpse Explosion to Deal Double Damage",
-   "UNIQUE SkillRankBonus Necro Category Corpse Higher",
+   "+X to Corpse Higher Skills",
    "X Intelligence",
    "X Intelligence"
   ],
@@ -340,7 +340,7 @@
    "+X% Damage to Poultry",
    "X Strength",
    "+X% Barrier Generation",
-   "UNIQUE CritChance Against CCd Fear"
+   "+X% Critical Strike Chance Against Fear Enemies"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/62/3381494590.webp"
  },
@@ -637,7 +637,7 @@
    "+X% Chance to Cluck Thrice",
    "X Dexterity",
    "+X Maximum Life",
-   "Generic LuckyHit Daze"
+   "Lucky Hit: Up to a +X% Chance to Daze for 2 Seconds"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/142/175076750.webp"
  },
@@ -728,7 +728,7 @@
   "power_text": "Every X seconds, Pulverize forms a puddle that deals X of its damage as Poisoning damage over X seconds.\r\n\r\nPulverizing the puddle splashes an additional X of the puddle's total damage within the area and around it.",
   "forced_affixes": [
    "X All Stats",
-   "UNIQUE Damage Generic Type Poison GIGA",
+   "+X% GIGA Damage",
    "X% Resource Cost Reduction",
    "+X Willpower"
   ],
@@ -803,7 +803,7 @@
   "forced_affixes": [
    "Elite Kill Damage",
    "Elite Kill Movement Speed",
-   "S04 Resource On Kill Essence",
+   "X Essence On Kill",
    "S11 LifeOnKill Greater"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/246/3062826230.webp"
@@ -1391,7 +1391,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -1540,7 +1540,7 @@
   "forced_affixes": [
    "+X% Movement Speed",
    "Elite Kill Movement Speed",
-   "Resource Cost Reduction Sorcerer Lesser",
+   "X% Lesser Cost Reduction",
    "+X% Critical Strike Damage"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/246/1748194294.webp"
@@ -1653,7 +1653,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -1842,7 +1842,7 @@
   "forced_affixes": [
    "X Intelligence",
    "+X% Damage to Close Enemies",
-   "Damage to Stunned",
+   "+X% Damage to Stunned Enemies",
    "X Intelligence"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/38/4278057254.webp"
@@ -1998,7 +1998,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -2017,7 +2017,7 @@
    "X Willpower",
    "+X% Non-Physical Damage",
    "+X% Critical Strike Chance",
-   "UNIQUE SkillRankBonus Generic Category Core Higher"
+   "+X to Core Higher Skills"
   ],
   "icon_url": null
  },
@@ -2273,7 +2273,7 @@
   "power_text": "Casting Fire Bolt through your Firewall causes it to split into X bolts, each dealing X increased damage.",
   "forced_affixes": [
    "+X% Attack Speed",
-   "Damage to Burning Triple Unique",
+   "+X% Damage to Burning Triple Unique Enemies",
    "+X to Fire Bolt",
    "X Intelligence"
   ],
@@ -2379,7 +2379,7 @@
    "+X Maximum Resource",
    "+X Willpower",
    "X Willpower",
-   "S04 Resistance Single Lightning"
+   "+X Lightning Resistance"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/6/2581189638.webp"
  },
@@ -2441,7 +2441,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -2457,7 +2457,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -2476,7 +2476,7 @@
    "+X Maximum Resource",
    "X Willpower",
    "X Willpower",
-   "S04 Resistance Single Lightning"
+   "+X Lightning Resistance"
   ],
   "icon_url": null
  },
@@ -2490,7 +2490,7 @@
    "+X% Attack Speed",
    "X All Stats",
    "+X Life On Hit",
-   "UBERUNIQUE ResistanceMax Single Poison AndarielsVisage"
+   "+X Andariels Visage Resistance"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/173/4138623405.webp"
  },
@@ -2527,7 +2527,7 @@
    "+X% Critical Strike Chance",
    "+X% Lucky Hit Chance",
    "+X% Movement Speed",
-   "UBERUNIQUE SkillRankBonus Generic Category Core HeirOfPerdition"
+   "+X to Core Heir Of Perdition Skills"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/106/4198385514.webp"
  },
@@ -2761,7 +2761,7 @@
   "power_text": "If you have at least 2 Blue Pacts, double in size.",
   "forced_affixes": [
    "X All Stats",
-   "Damage Category Spenders",
+   "+X% Spenders Damage",
    "+X% Damage while Healthy",
    "X% Resource Generation"
   ],
@@ -2820,7 +2820,7 @@
   ],
   "power_text": "Lightning Storm gains 1 additional strike each time it grows and deals X bonus damage.",
   "forced_affixes": [
-   "Resistance Single Lightning",
+   "+X Lightning Resistance",
    "+X to Lightning Storm",
    "+X% Critical Strike Chance",
    "X Willpower"
@@ -2981,8 +2981,8 @@
   ],
   "power_text": "Casting Chain Lightning has a X chance to activate X to X additional times.",
   "forced_affixes": [
-   "Resource MaxMana",
-   "S04 Resistance Single Lightning",
+   "+X Maximum Max Mana",
+   "+X Lightning Resistance",
    "X% Damage Reduction",
    "+X to Chain Lightning"
   ],
@@ -2997,8 +2997,8 @@
   ],
   "power_text": "Casting Chain Lightning has a X chance to activate X to X additional times.",
   "forced_affixes": [
-   "Resource MaxMana",
-   "S04 Resistance Single Lightning",
+   "+X Maximum Max Mana",
+   "+X Lightning Resistance",
    "X% Damage Reduction",
    "+X to Chain Lightning"
   ],
@@ -3265,7 +3265,7 @@
    "+X% Attack Speed",
    "+X% Critical Strike Chance",
    "+X% Lucky Hit Chance",
-   "UBERUNIQUE SkillRankBonus Generic Category Core RingofStarlessSkies"
+   "+X to Core Ringof Starless Skies Skills"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/155/1903997083.webp"
  },
@@ -3743,7 +3743,7 @@
    "+X% Lucky Hit Chance",
    "+X% Critical Strike Chance",
    "+X% Critical Strike Damage",
-   "Damage Category Spenders"
+   "+X% Spenders Damage"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/155/1903997083.webp"
  },
