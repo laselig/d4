@@ -1,0 +1,47 @@
+{
+  "_comment": "Hand-verified game facts asserted by etl/validate.py. Positive: must hold. Negative: must NOT hold.",
+  "mythics": [
+    "Harlequin Crest", "Andariel's Visage", "Heir of Perdition", "The Cow King's Crown",
+    "Tyrael's Might", "Shroud of False Death", "Melted Heart of Selig", "Ring of Starless Skies",
+    "Doombringer", "The Grandfather", "Shattered Vow", "Nesekem, the Herald"
+  ],
+  "pool_contains": [
+    { "class": "sorcerer", "slot": "gloves", "affix": "AttackSpeed" },
+    { "class": "sorcerer", "slot": "gloves", "affix": "CritChance" },
+    { "class": "sorcerer", "slot": "boots", "affix": "Movement_Speed" },
+    { "class": "sorcerer", "slot": "amulet", "affix": "CooldownReductionCDR" },
+    { "class": "sorcerer", "slot": "helm", "affix": "Life" },
+    { "class": "barbarian", "slot": "chest", "affix": "CDR_Shouts" },
+    { "class": "rogue", "slot": "gloves", "affix": "CDR_Traps" }
+  ],
+  "pool_not_contains": [
+    { "class": "barbarian", "slot": "gloves", "affix": "SkillRankBonus_Sorc_Core_1_Fireball" },
+    { "class": "sorcerer", "slot": "boots", "affix": "AttackSpeed" },
+    { "class": "sorcerer", "slot": "ring1", "affix": "CoreStat_IntelligencePercent" }
+  ],
+  "unique_in_slot": [
+    { "class": "sorcerer", "slot": "helm", "unique": "Helm_Unique_Generic_002" },
+    { "class": "sorcerer", "slot": "w_main", "unique": "2HStaff_Unique_Sorc_100" },
+    { "class": "sorcerer", "slot": "w_off", "unique": "1HFocus_Unique_Sorc_101" },
+    { "class": "paladin", "slot": "w_main", "unique_item_type": "Flail" },
+    { "class": "paladin", "slot": "w_off", "unique_item_type": "Shield" }
+  ],
+  "temper_categories": {
+    "sorcerer": {
+      "gloves": ["Offensive", "Utility"],
+      "boots": ["Mobility", "Utility"],
+      "amulet": ["Offensive", "Defensive", "Utility", "Mobility", "Resource"],
+      "ring1": ["Offensive", "Resource"],
+      "helm": ["Defensive", "Utility"],
+      "w_main": ["Weapons", "Offensive"]
+    }
+  },
+  "temper_family_affixes": {
+    "Sorc_Mobility_Simple": ["Tempered_CDR_Skill_Sorc_Teleport_Tier3"]
+  },
+  "forbidden_in_rollable_substrings": ["UBERUNIQUE", "UNIQUE", "Tempered_", "INHERENT_", "S05_", "S10_", "S12_", "PTR_", "X2_"],
+  "fixture_subset": {
+    "_comment": "fixture rollable ids must exist in generated affixes; fixture uniques/aspects/tempers ids must exist in generated dicts",
+    "enabled": true
+  }
+}

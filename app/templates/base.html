@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D4 Build Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">D4 <span>Build Planner</span></h1>
+    <div class="topbar-right">
+      <label class="class-picker">
+        Class
+        <select id="class-select">
+          {% for cls in classes %}
+          <option value="{{ cls }}" {% if cls == state.cls %}selected{% endif %}>{{ cls | title }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button id="share-btn" class="ghost" type="button" title="Copy build link">Share</button>
+    </div>
+  </header>
+
+  <main id="planner">
+    {% include "doll.html" %}
+  </main>
+
+  <dialog id="slot-editor">
+    <div class="se-head">
+      <div class="se-title" id="se-title"></div>
+      <button class="se-close ghost" type="button" onclick="closeEditor()">✕</button>
+    </div>
+    <div class="se-body" id="se-body"></div>
+  </dialog>
+
+  <div id="toast" hidden></div>
+
+  <script>
+    window.__initialState = {{ state | tojson }};
+    window.__build = "{{ meta.build }}";
+  </script>
+</body>
+</html>

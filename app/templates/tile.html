@@ -1,0 +1,45 @@
+{% set sel = state.slots.get(slot.slot_id) %}
+{% set status = slot_status(sel) %}
+{% set locked_by = locked.get(slot.slot_id) %}
+<div class="tile {{ 'locked' if locked_by else status | lower }}"
+     id="tile-{{ slot.slot_id }}"
+     data-slot="{{ slot.slot_id }}"
+     {% if not locked_by %}
+     hx-post="/editor/{{ slot.slot_id }}" hx-target="#se-body" hx-swap="innerHTML"
+     hx-vals="js:{b: serializeBuild()}"
+     hx-on::after-request="openEditor('{{ slot.label }}')"
+     role="button" tabindex="0"
+     aria-label="{{ slot.label }}{% if sel %}: configured{% else %}: empty{% endif %}"
+     {% else %}
+     aria-disabled="true" title="Held by {{ locked_by }}. Clear Main Hand to equip an off-hand."
+     {% endif %}>
+  <div class="tile-icon">
+    {% if locked_by %}
+      <span class="lock">🔒</span>
+    {% elif status in ("UNIQUE", "MYTHIC") %}
+      <img src="{{ uniques[sel.unique_id].icon_url or '/static/placeholder.svg' }}"
+           alt="" loading="lazy" width="60" height="90"
+           onerror="this.src='/static/placeholder.svg'">
+    {% elif status.startswith("CRAFTED") %}
+      <img src="{{ slot.base_icon_url or '/static/placeholder.svg' }}"
+           alt="" loading="lazy" width="60" height="90" class="{{ 'dim' if status == 'CRAFTED_PARTIAL' }}"
+           onerror="this.src='/static/placeholder.svg'">
+      {% if sel.aspect_id %}<span class="aspect-badge" title="Aspect imprinted">⟡</span>{% endif %}
+    {% else %}
+      <span class="slot-silhouette">＋</span>
+    {% endif %}
+  </div>
+  <div class="tile-label">
+    {% if status in ("UNIQUE", "MYTHIC") %}
+      <span class="tile-name">{{ uniques[sel.unique_id].name }}</span>
+      {% if status == "MYTHIC" %}<span class="badge mythic-badge">MYTHIC</span>{% endif %}
+      {% if sel.temper %}<span class="pips">⚒</span>{% endif %}
+    {% elif status.startswith("CRAFTED") %}
+      <span class="tile-name">{{ slot.label }}</span>
+      <span class="pips">{% for i in range(4) %}{{ "◆" if i < (sel.affixes | length) else "◇" }}{% endfor %}{{ "⚒" if sel.temper }}</span>
+      {% if status == "CRAFTED_PARTIAL" %}<span class="warn-dot" title="Incomplete">!</span>{% endif %}
+    {% else %}
+      <span class="tile-name muted">{{ slot.label }}</span>
+    {% endif %}
+  </div>
+</div>

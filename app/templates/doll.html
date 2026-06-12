@@ -1,0 +1,22 @@
+<div class="doll" id="doll" data-class="{{ state.cls }}">
+  <section class="doll-col doll-left">
+    {% for slot in slots if slot.group == "armor" %}
+      {% include "tile.html" %}
+    {% endfor %}
+  </section>
+
+  <section class="doll-center">
+    <div class="silhouette {{ state.cls }}">
+      <span class="silhouette-class">{{ state.cls | title }}</span>
+    </div>
+  </section>
+
+  <section class="doll-col doll-right">
+    {% for slot in slots if slot.group in ("weapon", "offhand") %}
+      {% include "tile.html" %}
+    {% endfor %}
+    {% for slot in slots if slot.group == "jewelry" %}
+      {% include "tile.html" %}
+    {% endfor %}
+  </section>
+</div>
