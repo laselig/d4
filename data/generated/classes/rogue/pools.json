@@ -46,7 +46,6 @@
    "Helm_Unique_Generic_001",
    "Helm_Unique_Generic_002",
    "Helm_Unique_Generic_004",
-   "Helm_Unique_Generic_Boost_NoPowers",
    "Helm_Unique_Rogue_001",
    "Helm_Unique_Rogue_002",
    "Helm_Unique_Generic_003"
@@ -612,7 +611,6 @@
    "INHERENT_Thorns"
   ],
   "uniques": [
-   "Pants_Unique_Generic_Boost_NoPowers",
    "Pants_Unique_Rogue_100",
    "Pants_Unique_Rogue_004",
    "Pants_Unique_Rogue_001_x2",
@@ -876,7 +874,6 @@
    "1HSword_Unique_Generic_002",
    "1HDagger_Unique_Rogue_002",
    "1HSword_Unique_Generic_100",
-   "1HDagger_Unique_Generic_Boost_NoPowers1",
    "1HDagger_Unique_Rogue_001",
    "1HDagger_Unique_Rogue_003_x2",
    "1HSword_Unique_Rogue_001_x2",
@@ -1066,7 +1063,6 @@
    "1HSword_Unique_Generic_002",
    "1HDagger_Unique_Rogue_002",
    "1HSword_Unique_Generic_100",
-   "1HDagger_Unique_Generic_Boost_NoPowers1",
    "1HDagger_Unique_Rogue_001",
    "1HDagger_Unique_Rogue_003_x2",
    "1HSword_Unique_Rogue_001_x2",

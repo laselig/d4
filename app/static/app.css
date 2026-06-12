@@ -93,6 +93,8 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 .tile-icon { width: 48px; height: 64px; display: flex; align-items: center; justify-content: center; flex: none; position: relative; }
 .tile-icon img { max-width: 48px; max-height: 64px; object-fit: contain; filter: drop-shadow(0 2px 4px #000); }
 .tile-icon img.dim { opacity: .55; }
+.tile-icon img.ghost-icon { opacity: .22; filter: grayscale(.6) drop-shadow(0 2px 4px #000); }
+.tile:hover .tile-icon img.ghost-icon { opacity: .45; }
 .slot-silhouette { color: var(--empty); font-size: 1.4rem; }
 .aspect-badge { position: absolute; right: -4px; bottom: -4px; color: var(--gold); text-shadow: 0 0 6px #000; }
 .lock { font-size: 1.2rem; }

@@ -55,28 +55,6 @@
   "forced_affixes": [],
   "icon_url": null
  },
- "1HDagger_Unique_Generic_Boost_NoPowers1": {
-  "name": "Boost Dagger",
-  "item_type": "Dagger",
-  "rarity": "unique",
-  "classes": [
-   "sorcerer",
-   "druid",
-   "barbarian",
-   "rogue",
-   "necromancer",
-   "paladin",
-   "warlock"
-  ],
-  "power_text": "This is a test item used for max level boosts.",
-  "forced_affixes": [
-   "+X% Attack Speed",
-   "+X% Damage to Injured Enemies",
-   "+X% Overpower Critical Damage",
-   "Damage to HighLife"
-  ],
-  "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/232/2094985448.webp"
- },
  "1HDagger_Unique_Rogue_001": {
   "name": "Condemnation",
   "item_type": "Dagger",
@@ -808,22 +786,6 @@
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/246/3062826230.webp"
  },
- "2HScythe_Unique_Generic_Boost_NoPowers": {
-  "name": "Boost Scythe",
-  "item_type": "Scythe2H",
-  "rarity": "unique",
-  "classes": [
-   "necromancer"
-  ],
-  "power_text": "This is a test item used for max level boosts.",
-  "forced_affixes": [
-   "+X% Attack Speed",
-   "+X% Damage to Injured Enemies",
-   "+X% Overpower Critical Damage",
-   "Damage to HighLife"
-  ],
-  "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/134/3890975622.webp"
- },
  "2HScythe_Unique_Necro_100": {
   "name": "Bloodless Scream",
   "item_type": "Scythe2H",
@@ -879,23 +841,6 @@
    "Lucky Hit: Up to a 15% Chance to Restore +X% Primary Resource"
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/0/595234048.webp"
- },
- "2HStaff_Unique_Generic_Boost_NoPowers_8": {
-  "name": "Boost Staff",
-  "item_type": "Staff",
-  "rarity": "unique",
-  "classes": [
-   "sorcerer",
-   "druid"
-  ],
-  "power_text": "This is a test item used for max level boosts.",
-  "forced_affixes": [
-   "+X% Attack Speed",
-   "+X% Damage to Injured Enemies",
-   "+X% Overpower Critical Damage",
-   "Damage to HighLife"
-  ],
-  "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/253/595234045.webp"
  },
  "2HStaff_Unique_Sorc_002": {
   "name": "Staff of Endless Rage",
@@ -2531,20 +2476,6 @@
   ],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/106/4198385514.webp"
  },
- "Helm_Unique_Generic_Boost_NoPowers": {
-  "name": "Boost Helm",
-  "item_type": "Helm",
-  "rarity": "unique",
-  "classes": null,
-  "power_text": "This is a test item used for max level boosts.",
-  "forced_affixes": [
-   "X% Damage Reduction from Close Enemies",
-   "+X Resistance to All Elements",
-   "X% Damage Reduction from Distant Enemies",
-   "X Cooldown Reduction"
-  ],
-  "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/115/47060339.webp"
- },
  "Helm_Unique_Necro_100": {
   "name": "Deathless Visage",
   "item_type": "Helm",
@@ -2853,20 +2784,6 @@
   "power_text": "You deal X increased damage and gain X Primary Resource Regeneration while Unstoppable and for X seconds after.",
   "forced_affixes": [],
   "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/24/3684888856.webp"
- },
- "Pants_Unique_Generic_Boost_NoPowers": {
-  "name": "Boost Pants",
-  "item_type": "Legs",
-  "rarity": "unique",
-  "classes": null,
-  "power_text": "This is a test item used for max level boosts.",
-  "forced_affixes": [
-   "+X Resistance to All Elements",
-   "X% Damage Reduction from Close Enemies",
-   "X% Damage Reduction from Distant Enemies",
-   "+X Life per 5 Seconds"
-  ],
-  "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/138/3531699082.webp"
  },
  "Pants_Unique_Necro_100": {
   "name": "Blood Moon Breeches",

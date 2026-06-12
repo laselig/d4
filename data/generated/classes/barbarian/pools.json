@@ -46,7 +46,6 @@
    "Helm_Unique_Generic_001",
    "Helm_Unique_Generic_002",
    "Helm_Unique_Generic_004",
-   "Helm_Unique_Generic_Boost_NoPowers",
    "Helm_Unique_Generic_003",
    "Helm_Unique_Barb_100",
    "Helm_Unique_Barb_101_x1"
@@ -591,7 +590,6 @@
   ],
   "uniques": [
    "Pants_Unique_Barb_100",
-   "Pants_Unique_Generic_Boost_NoPowers",
    "Pants_Unique_Barb_101",
    "Pants_Unique_Generic_101",
    "Pants_Unique_Generic_100",

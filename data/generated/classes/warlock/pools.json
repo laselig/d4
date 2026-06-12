@@ -40,7 +40,6 @@
    "Helm_Unique_Generic_001",
    "Helm_Unique_Generic_002",
    "Helm_Unique_Generic_004",
-   "Helm_Unique_Generic_Boost_NoPowers",
    "Helm_Unique_Warlock_005",
    "Helm_Unique_Warlock_003",
    "Helm_Unique_Warlock_002",
@@ -537,7 +536,6 @@
   ],
   "uniques": [
    "Pants_Unique_Warlock_003",
-   "Pants_Unique_Generic_Boost_NoPowers",
    "Pants_Unique_Warlock_001",
    "Pants_Unique_Warlock_004",
    "Pants_Unique_Warlock_002",
@@ -779,7 +777,6 @@
    "2HSword_Unique_Generic_001",
    "2HSword_Unique_Warlock_001",
    "1HSword_Unique_Generic_100",
-   "1HDagger_Unique_Generic_Boost_NoPowers1",
    "2HAxe_Unique_Warlock_001",
    "1HSword_Unique_Warlock_001",
    "1HDagger_Unique_Warlock_001",

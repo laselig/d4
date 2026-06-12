@@ -39,8 +39,12 @@
            alt="" loading="lazy" width="60" height="90" class="{{ 'dim' if status == 'CRAFTED_PARTIAL' }}"
            onerror="this.src='/static/placeholder.svg'">
       {% if sel.aspect_id %}<span class="aspect-badge" title="Aspect imprinted">⟡</span>{% endif %}
+    {% elif slot.base_icon_url %}
+      <img src="{{ slot.base_icon_url }}" alt="" loading="lazy"
+           width="60" height="90" class="ghost-icon"
+           onerror="this.src='/static/placeholder.svg'">
     {% else %}
-      <span class="slot-silhouette">＋</span>
+      <span class="slot-silhouette">+</span>
     {% endif %}
   </div>
   <div class="tile-label">

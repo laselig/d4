@@ -2,14 +2,14 @@
  "source": "etl",
  "d4data_commit": "8a1ea07db594245d6f134ca131a451fa8d305645",
  "build": "3.0.3.72031",
- "generated_at": "2026-06-12T03:11:49+00:00",
+ "generated_at": "2026-06-12T03:16:26+00:00",
  "counts": {
   "affixes": 347,
-  "uniques": 318,
+  "uniques": 313,
   "mythics": 13,
   "aspects": 589,
   "tempers": 186,
   "classes": 8,
-  "formatter_bailouts": 30
+  "formatter_bailouts": 27
  }
 }
