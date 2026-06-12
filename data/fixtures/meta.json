@@ -1,0 +1,7 @@
+{
+  "source": "fixture",
+  "d4data_commit": "8a1ea07db594245d6f134ca131a451fa8d305645",
+  "build": "3.0.3.72031",
+  "generated_at": null,
+  "counts": { "affixes": 11, "uniques": 7, "aspects": 3, "tempers": 3, "classes": 1 }
+}

@@ -1,0 +1,31 @@
+{
+  "Sorc_Defensive_Cold": {
+    "name": "Frost Cage",
+    "category": "Defensive",
+    "classes": ["sorcerer"],
+    "affixes": [
+      { "id": "Tempered_CDR_Skill_Sorc_FrostNova_Tier3", "text": "+X% Frost Nova Cooldown Reduction" },
+      { "id": "Tempered_Duration_Skill_Sorc_IceArmor_Tier3", "text": "+X% Ice Armor Duration" },
+      { "id": "Tempered_CC_Sorc_ChillSlowAmount_Tier3", "text": "+X% Chill Slow Potency" },
+      { "id": "Tempered_PassiveRankBonus_Sorc_Cold_T2_N1_IcyVeil_Tier3", "text": "+X Ranks of Icy Veil" }
+    ]
+  },
+  "Sorc_Mobility_Simple": {
+    "name": "Sorcerer Motion",
+    "category": "Mobility",
+    "classes": ["sorcerer"],
+    "affixes": [
+      { "id": "Tempered_CDR_Skill_Sorc_Teleport_Tier3", "text": "+X% Teleport Cooldown Reduction" }
+    ]
+  },
+  "Sorc_Utility_Size_Fiery": {
+    "name": "Sorcerer Innovation — Fiery",
+    "category": "Utility",
+    "classes": ["sorcerer"],
+    "affixes": [
+      { "id": "Tempered_Size_Skill_Sorc_Incinerate_Tier3", "text": "+X% Incinerate Size" },
+      { "id": "Tempered_Size_Skill_Sorc_Meteor_Tier3", "text": "+X% Meteor Size" },
+      { "id": "Tempered_Size_Skill_Sorc_Firewall_Tier3", "text": "+X% Firewall Size" }
+    ]
+  }
+}

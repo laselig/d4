@@ -1,0 +1,23 @@
+{
+  "Asp_Legendary_Sorc_004": {
+    "name": "of Binding Embers",
+    "desc": "Flame Shield grants you Unhindered. Enemies you move through while Flame Shield is active are Immobilized.",
+    "labels": [16, 17, 29, 28, 26, 30],
+    "classes": ["sorcerer"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/128/1632509696.webp"
+  },
+  "Asp_Legendary_Sorc_006": {
+    "name": "Snowguard's",
+    "desc": "You take less damage while inside your own Blizzard and for a short time after leaving it.",
+    "labels": [16, 17, 30, 26],
+    "classes": ["sorcerer"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/63/3960619455.webp"
+  },
+  "Asp_Legendary_Sorc_017": {
+    "name": "Frostblitz",
+    "desc": "Frost Nova gains an additional charge but its Cooldown is increased.",
+    "labels": [16, 17, 30, 26],
+    "classes": ["sorcerer"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/97/3960619489.webp"
+  }
+}

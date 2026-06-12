@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "classes/<class>/slots.json",
+  "type": "object",
+  "required": ["class", "slots"],
+  "additionalProperties": false,
+  "properties": {
+    "class": { "type": "string", "minLength": 1 },
+    "slots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["slot_id", "label", "group", "item_types"],
+        "additionalProperties": false,
+        "properties": {
+          "slot_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "group": { "enum": ["armor", "jewelry", "weapon", "offhand"] },
+          "item_types": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "two_hand_types": { "type": "array", "items": { "type": "string" } },
+          "locks": { "type": "string" },
+          "locked_by": { "type": "string" },
+          "base_icon_url": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

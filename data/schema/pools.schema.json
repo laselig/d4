@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "classes/<class>/pools.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["rollable", "inherent", "uniques", "aspects", "tempers"],
+    "additionalProperties": false,
+    "properties": {
+      "rollable": { "type": "array", "items": { "type": "string" } },
+      "inherent": { "type": "array", "items": { "type": "string" } },
+      "uniques": { "type": "array", "items": { "type": "string" } },
+      "aspects": { "type": "array", "items": { "type": "string" } },
+      "tempers": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

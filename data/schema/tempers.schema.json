@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tempers.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["name", "category", "affixes"],
+    "additionalProperties": false,
+    "properties": {
+      "name": { "type": "string", "minLength": 1 },
+      "category": { "enum": ["Weapons", "Offensive", "Defensive", "Utility", "Mobility", "Resource"] },
+      "classes": { "type": ["array", "null"], "items": { "type": "string" } },
+      "affixes": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": ["id", "text"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string", "minLength": 1 },
+            "text": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

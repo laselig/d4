@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "uniques.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["name", "item_type", "rarity", "power_text", "forced_affixes", "icon_url"],
+    "additionalProperties": false,
+    "properties": {
+      "name": { "type": "string", "minLength": 1 },
+      "item_type": { "type": "string", "minLength": 1 },
+      "rarity": { "enum": ["unique", "mythic"] },
+      "classes": { "type": ["array", "null"], "items": { "type": "string" } },
+      "power_text": { "type": "string" },
+      "forced_affixes": { "type": "array", "items": { "type": "string" } },
+      "icon_url": { "type": ["string", "null"] }
+    }
+  }
+}

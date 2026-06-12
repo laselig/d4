@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "aspects.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["name", "desc", "labels", "icon_url"],
+    "additionalProperties": false,
+    "properties": {
+      "name": { "type": "string", "minLength": 1 },
+      "desc": { "type": ["string", "null"] },
+      "labels": { "type": "array", "items": { "type": "integer" }, "minItems": 1 },
+      "classes": { "type": ["array", "null"], "items": { "type": "string" } },
+      "icon_url": { "type": ["string", "null"] }
+    }
+  }
+}

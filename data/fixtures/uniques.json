@@ -1,0 +1,65 @@
+{
+  "Helm_Unique_Generic_002": {
+    "name": "Harlequin Crest",
+    "item_type": "Helm",
+    "rarity": "mythic",
+    "classes": null,
+    "power_text": "Gain 20% Damage Reduction. In addition, gain +4 Ranks to all Skills.",
+    "forced_affixes": ["+X Maximum Life", "+X% Cooldown Reduction", "+X Resource Generation", "+X All Stats"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/54/25610294.webp"
+  },
+  "Helm_Unique_Generic_003": {
+    "name": "Godslayer Crown",
+    "item_type": "Helm",
+    "rarity": "unique",
+    "classes": null,
+    "power_text": "When you damage an Elite with a Stun, Freeze or Immobilize, pull in surrounding enemies and deal increased damage to them.",
+    "forced_affixes": ["+X% Critical Strike Damage", "+X Maximum Life", "+X% Cooldown Reduction", "+X% Damage to Crowd Controlled Enemies"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/33/360960033.webp"
+  },
+  "Gloves_Unique_Generic_003": {
+    "name": "Frostburn",
+    "item_type": "Gloves",
+    "rarity": "unique",
+    "classes": null,
+    "power_text": "Lucky Hit: Up to a chance to Freeze enemies for 2 seconds.",
+    "forced_affixes": ["+X% Cold Damage", "+X% Lucky Hit Chance", "+X% Freeze Duration", "+X% Damage to Frozen Enemies"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/241/3180767857.webp"
+  },
+  "Amulet_Unique_Generic_100": {
+    "name": "Melted Heart of Selig",
+    "item_type": "Amulet",
+    "rarity": "mythic",
+    "classes": null,
+    "power_text": "Gain 60% Maximum Resource. In addition, when you take damage, drain Resource instead of Life.",
+    "forced_affixes": ["+X All Stats", "+X% Resource Generation", "+X Maximum Life", "+X% Movement Speed"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/111/2403703919.webp"
+  },
+  "1HWand_Unique_Sorc_101": {
+    "name": "The Oculus",
+    "item_type": "Wand",
+    "rarity": "unique",
+    "classes": ["sorcerer"],
+    "power_text": "Gain the effect of the Teleport Enchantment for free. When you Evade using Teleport Enchantment, you are taken to a random location.",
+    "forced_affixes": ["+X% Lucky Hit Chance", "+X Maximum Mana", "+X% Damage", "+X Intelligence"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/143/2266174607.webp"
+  },
+  "2HStaff_Unique_Sorc_100": {
+    "name": "Staff of Lam Esen",
+    "item_type": "Staff",
+    "rarity": "unique",
+    "classes": ["sorcerer"],
+    "power_text": "Charged Bolts pierce, but deal reduced damage.",
+    "forced_affixes": ["+X% Lightning Damage", "+X% Damage to Injured Enemies", "+X Ranks of Charged Bolt", "+X% Crackling Energy Damage"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/253/595234045.webp"
+  },
+  "1HFocus_Unique_Sorc_101": {
+    "name": "Okun's Catalyst",
+    "item_type": "Focus",
+    "rarity": "unique",
+    "classes": ["sorcerer"],
+    "power_text": "Frost Nova gains an additional charge and makes enemies Vulnerable for longer.",
+    "forced_affixes": ["+X% Vulnerable Damage", "+X% Cooldown Reduction", "+X% Freeze Duration", "+X Intelligence"],
+    "icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/160/3014663072.webp"
+  }
+}

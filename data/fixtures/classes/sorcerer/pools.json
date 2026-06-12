@@ -1,0 +1,72 @@
+{
+  "helm": {
+    "rollable": ["Life", "CooldownReductionCDR", "CoreStat_Intelligence", "CoreStats_All"],
+    "inherent": [],
+    "uniques": ["Helm_Unique_Generic_002", "Helm_Unique_Generic_003"],
+    "aspects": ["Asp_Legendary_Sorc_004", "Asp_Legendary_Sorc_006", "Asp_Legendary_Sorc_017"],
+    "tempers": ["Sorc_Defensive_Cold", "Sorc_Utility_Size_Fiery"]
+  },
+  "chest": {
+    "rollable": ["Life", "CoreStat_Intelligence", "CoreStats_All"],
+    "inherent": [],
+    "uniques": [],
+    "aspects": ["Asp_Legendary_Sorc_004", "Asp_Legendary_Sorc_006", "Asp_Legendary_Sorc_017"],
+    "tempers": ["Sorc_Defensive_Cold", "Sorc_Utility_Size_Fiery"]
+  },
+  "gloves": {
+    "rollable": ["AttackSpeed", "CritChance", "CoreStat_Intelligence", "CoreStats_All"],
+    "inherent": [],
+    "uniques": ["Gloves_Unique_Generic_003"],
+    "aspects": ["Asp_Legendary_Sorc_004"],
+    "tempers": ["Sorc_Utility_Size_Fiery"]
+  },
+  "pants": {
+    "rollable": ["Life", "CoreStat_Intelligence", "CoreStats_All"],
+    "inherent": [],
+    "uniques": [],
+    "aspects": ["Asp_Legendary_Sorc_004", "Asp_Legendary_Sorc_006", "Asp_Legendary_Sorc_017"],
+    "tempers": ["Sorc_Defensive_Cold", "Sorc_Utility_Size_Fiery"]
+  },
+  "boots": {
+    "rollable": ["Movement_Speed", "CoreStat_Intelligence", "CoreStats_All"],
+    "inherent": [],
+    "uniques": [],
+    "aspects": ["Asp_Legendary_Sorc_004"],
+    "tempers": ["Sorc_Mobility_Simple", "Sorc_Utility_Size_Fiery"]
+  },
+  "w_main": {
+    "rollable": ["CoreStat_Intelligence_Weapon", "CritDamage"],
+    "inherent": [],
+    "uniques": ["1HWand_Unique_Sorc_101", "2HStaff_Unique_Sorc_100"],
+    "aspects": [],
+    "tempers": []
+  },
+  "w_off": {
+    "rollable": ["CooldownReductionCDR", "CritChanceJewelry", "CoreStat_Intelligence"],
+    "inherent": [],
+    "uniques": ["1HFocus_Unique_Sorc_101"],
+    "aspects": [],
+    "tempers": ["Sorc_Defensive_Cold"]
+  },
+  "amulet": {
+    "rollable": ["CooldownReductionCDR", "CoreStat_IntelligencePercent", "Movement_Speed"],
+    "inherent": [],
+    "uniques": ["Amulet_Unique_Generic_100"],
+    "aspects": ["Asp_Legendary_Sorc_004", "Asp_Legendary_Sorc_006", "Asp_Legendary_Sorc_017"],
+    "tempers": ["Sorc_Defensive_Cold", "Sorc_Mobility_Simple", "Sorc_Utility_Size_Fiery"]
+  },
+  "ring1": {
+    "rollable": ["Life", "CritChanceJewelry", "CritDamage"],
+    "inherent": [],
+    "uniques": [],
+    "aspects": [],
+    "tempers": []
+  },
+  "ring2": {
+    "rollable": ["Life", "CritChanceJewelry", "CritDamage"],
+    "inherent": [],
+    "uniques": [],
+    "aspects": [],
+    "tempers": []
+  }
+}

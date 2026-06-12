@@ -1,0 +1,79 @@
+{
+  "Life": {
+    "name": "Maximum Life",
+    "text": "+X Maximum Life",
+    "template_raw": null,
+    "labels": [19, 30, 16, 15, 17],
+    "classes": null
+  },
+  "CooldownReductionCDR": {
+    "name": "Cooldown Reduction",
+    "text": "+X% Cooldown Reduction",
+    "template_raw": null,
+    "labels": [26, 16, 23, 15],
+    "classes": null
+  },
+  "CoreStat_Intelligence": {
+    "name": "Intelligence",
+    "text": "+X Intelligence",
+    "template_raw": null,
+    "labels": [16, 17, 28, 30, 29, 23],
+    "classes": null
+  },
+  "CoreStat_IntelligencePercent": {
+    "name": "Intelligence %",
+    "text": "+X% Intelligence",
+    "template_raw": null,
+    "labels": [26],
+    "classes": null
+  },
+  "CoreStats_All": {
+    "name": "All Stats",
+    "text": "+X All Stats",
+    "template_raw": null,
+    "labels": [29, 30, 28, 17, 16, 23],
+    "classes": null
+  },
+  "AttackSpeed": {
+    "name": "Attack Speed",
+    "text": "+X% Attack Speed",
+    "template_raw": null,
+    "labels": [28],
+    "classes": null
+  },
+  "CritChance": {
+    "name": "Critical Strike Chance",
+    "text": "+X% Critical Strike Chance",
+    "template_raw": null,
+    "labels": [28],
+    "classes": null
+  },
+  "CritChanceJewelry": {
+    "name": "Critical Strike Chance",
+    "text": "+X% Critical Strike Chance",
+    "template_raw": null,
+    "labels": [19, 23],
+    "classes": null
+  },
+  "CritDamage": {
+    "name": "Critical Strike Damage",
+    "text": "+X% Critical Strike Damage",
+    "template_raw": null,
+    "labels": [1, 10, 11, 6, 3, 7, 46, 13, 2, 12, 9, 19],
+    "classes": null
+  },
+  "CoreStat_Intelligence_Weapon": {
+    "name": "Intelligence",
+    "text": "+X Intelligence",
+    "template_raw": null,
+    "labels": [1, 10, 11, 6, 3, 7, 46, 13, 2, 12, 9],
+    "classes": null
+  },
+  "Movement_Speed": {
+    "name": "Movement Speed",
+    "text": "+X% Movement Speed",
+    "template_raw": null,
+    "labels": [26, 29],
+    "classes": null
+  }
+}
