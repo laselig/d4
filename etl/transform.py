@@ -297,10 +297,42 @@ def class_admits(classes: list[str] | None, cls: str) -> bool:
     return classes is None or cls in classes
 
 
+def base_icon_for(item_type: str, item_listing: list[str], cache: dict) -> str | None:
+    """Representative legendary-generic art for crafted tiles."""
+    if item_type in cache:
+        return cache[item_type]
+    canon = ALIASES.get(item_type, item_type)
+    stems = {"ChestArmor": "Chest", "Legs": "Pants", "OffHandTotem": "Totem",
+             "Axe2H": "Axe", "Mace2H": "Mace", "Sword2H": "Sword",
+             "Scythe2H": "Scythe"}.get(canon, canon)
+    url = None
+    patterns = [
+        re.compile(rf"(X\d_)?(1H|2H)?{stems}\w*_Legendary_Generic", re.IGNORECASE),
+        re.compile(rf"(X\d_)?(1H|2H)?{stems}\w*_Legendary_\w+", re.IGNORECASE),
+    ]
+    for pat in patterns:
+        for f in item_listing:
+            if pat.match(f) and not f.startswith("Merc_") and "test" not in f.lower():
+                try:
+                    url = resolve_icon(fetch("Item", f))
+                except FileNotFoundError:
+                    continue
+                if url:
+                    break
+        if url:
+            break
+    cache[item_type] = url
+    return url
+
+
 def build_class_files(affixes, uniques, aspects, tempers) -> dict:
     classes_out = {}
+    item_listing = listing("Item")
+    icon_cache: dict = {}
     for cls in CLASS_ORDER:
         slots = slots_for(cls)
+        for slot in slots:
+            slot["base_icon_url"] = base_icon_for(slot["item_types"][0], item_listing, icon_cache)
         pools = {}
         for slot in slots:
             labels = slot_label_set(slot)

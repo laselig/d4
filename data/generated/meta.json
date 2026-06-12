@@ -2,7 +2,7 @@
  "source": "etl",
  "d4data_commit": "8a1ea07db594245d6f134ca131a451fa8d305645",
  "build": "3.0.3.72031",
- "generated_at": "2026-06-12T03:00:22+00:00",
+ "generated_at": "2026-06-12T03:09:00+00:00",
  "counts": {
   "affixes": 347,
   "uniques": 318,

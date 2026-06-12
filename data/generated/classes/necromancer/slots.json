@@ -7,7 +7,8 @@
    "group": "armor",
    "item_types": [
     "Helm"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/33/360960033.webp"
   },
   {
    "slot_id": "chest",
@@ -15,7 +16,8 @@
    "group": "armor",
    "item_types": [
     "ChestArmor"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/249/1627205369.webp"
   },
   {
    "slot_id": "gloves",
@@ -23,7 +25,8 @@
    "group": "armor",
    "item_types": [
     "Gloves"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/233/2820920553.webp"
   },
   {
    "slot_id": "pants",
@@ -31,7 +34,8 @@
    "group": "armor",
    "item_types": [
     "Legs"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/24/3684888856.webp"
   },
   {
    "slot_id": "boots",
@@ -39,7 +43,8 @@
    "group": "armor",
    "item_types": [
     "Boots"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/169/1743829161.webp"
   },
   {
    "slot_id": "w_main",
@@ -63,7 +68,8 @@
     "Axe2H",
     "Scythe2H"
    ],
-   "locks": "w_off"
+   "locks": "w_off",
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/59/35197499.webp"
   },
   {
    "slot_id": "w_off",
@@ -75,7 +81,8 @@
     "Shield",
     "ShieldHTH"
    ],
-   "locked_by": "w_main"
+   "locked_by": "w_main",
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/157/3014663069.webp"
   },
   {
    "slot_id": "amulet",
@@ -83,7 +90,8 @@
    "group": "jewelry",
    "item_types": [
     "Amulet"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/173/3125733805.webp"
   },
   {
    "slot_id": "ring1",
@@ -91,7 +99,8 @@
    "group": "jewelry",
    "item_types": [
     "Ring"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/53/1903996981.webp"
   },
   {
    "slot_id": "ring2",
@@ -99,7 +108,8 @@
    "group": "jewelry",
    "item_types": [
     "Ring"
-   ]
+   ],
+   "base_icon_url": "https://wow.zamimg.com/d4/d4/texture/hash/53/1903996981.webp"
   }
  ]
 }

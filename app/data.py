@@ -11,7 +11,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DATA_DIR = ROOT / "data" / "fixtures"
+_GENERATED = ROOT / "data" / "generated"
+DEFAULT_DATA_DIR = _GENERATED if (_GENERATED / "meta.json").exists() else ROOT / "data" / "fixtures"
 
 
 @dataclass
